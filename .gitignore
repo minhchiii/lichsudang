@@ -1,0 +1,17 @@
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+*.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3886 @@
+[
+  {
+    "id": "Q001",
+    "question": "Đảng Cộng sản Việt Nam ra đời là sự kết hợp chặt chẽ của những yếu tố nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chủ nghĩa Mác – Lênin; Phong trào công nhân và Phong trào yêu nước"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chủ nghĩa Mác – Lênin; Phong trào dân tộc và Phong trào yêu nước"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chủ nghĩa Mác – Lênin; Phong trào công nhân và Cao trào cách mạng 1930 – 1931"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chủ nghĩa Mác – Lênin; Phong trào công nhân; Phong trào vô sản hóa"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 0,
+    "chapterTitle": "Chương nhập môn",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 34
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 11
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 200
+      }
+    ],
+    "explanation": "Theo Giáo trình Lịch sử Đảng Cộng sản Việt Nam (2021), quy luật ra đời và phát triển đặc thù của Đảng Cộng sản Việt Nam là sự kết hợp của ba yếu tố: chủ nghĩa Mác – Lênin với phong trào công nhân và phong trào yêu nước Việt Nam. Khác với nhiều đảng cộng sản ở phương Tây chỉ ra đời từ chủ nghĩa Mác – Lênin và phong trào công nhân, ở một nước thuộc địa nửa phong kiến như Việt Nam, phong trào yêu nước giữ vai trò nền tảng và hòa quyện chặt chẽ với phong trào công nhân. Các phương án còn lại sai vì thiếu yếu tố phong trào công nhân, hoặc đưa cao trào 1930 – 1931 (diễn ra sau khi Đảng đã thành lập) và phong trào vô sản hóa vào làm yếu tố hợp thành.",
+    "citation": {
+      "chapterSection": "Chương nhập môn, Mục II",
+      "printedPage": "18",
+      "pdfPage": 5,
+      "pageImages": [
+        "/textbook_pages/p018.webp"
+      ],
+      "verbatimQuote": "Quy luật ra đời và phát triển của Đảng là sự kết hợp chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước Việt Nam.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q002",
+    "question": "Đường lối của Đảng trong giai đoạn 1954 – 1964 xác định nhiệm vụ của cách mạng Việt Nam là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam"
+      },
+      {
+        "id": "opt_2",
+        "text": "Cách mạng ruộng đất trên phạm vi cả nước"
+      },
+      {
+        "id": "opt_3",
+        "text": "Cách mạng dân tộc dân chủ trên phạm vi cả nước"
+      },
+      {
+        "id": "opt_4",
+        "text": "Cách mạng XHCN trên phạm vi cả nước"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [
+      "DH-III"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 37
+      },
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 24
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 64
+      }
+    ],
+    "explanation": "Sau Hiệp định Giơnevơ (7/1954), đất nước tạm thời bị chia cắt làm hai miền với chế độ chính trị, xã hội khác nhau: miền Bắc được hoàn toàn giải phóng còn miền Nam trở thành thuộc địa kiểu mới của đế quốc Mỹ. Vì vậy, Đảng và Đại hội III (9/1960) đã xác định tiến hành đồng thời hai chiến lược cách mạng ở hai miền: đẩy mạnh cách mạng xã hội chủ nghĩa ở miền Bắc và tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam. Ba phương án nhiễu đều sai vì gộp chung một nhiệm vụ duy nhất trên phạm vi cả nước, không phản ánh đúng hoàn cảnh chia cắt hai miền giai đoạn 1954 – 1964.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "193",
+      "pdfPage": 92,
+      "pageImages": [
+        "/textbook_pages/p193.webp"
+      ],
+      "verbatimQuote": "Đại hội xác định nhiệm vụ của cách mạng Việt Nam trong giai đoạn mới là phải thực hiện đồng thời hai chiến lược cách mạng khác nhau ở hai miền: Một là, đẩy mạnh cách mạng xã hội chủ nghĩa ở miền Bắc; Hai là, tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam, thực hiện thống nhất nước nhà, hoàn thành độc lập và dân chủ trong cả nước.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q003",
+    "question": "Nội dung nào là sự bổ sung, phát triển của Luận cương chính trị 10/1930 so với Cương lĩnh chính trị đầu tiên?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cách mạng Đông Dương là cuộc cách mạng tư sản dân quyền do giai cấp công nhân lãnh đạo, tiến thẳng lên CNXH, bỏ qua giai đoạn phát triển TBCN"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đánh đổ đế quốc và phong kiến, giành độc lập dân tộc và ruộng đất cho dân cày; đưa Đông Dương tiến thẳng lên CSCN, có thể bỏ qua giai đoạn phát triển TBCN"
+      },
+      {
+        "id": "opt_3",
+        "text": "Giai cấp vô sản và nông dân là hai động lực chính của cách mạng, chú trọng tập hợp và đoàn kết với các giai cấp, tầng lớp khác trong xã hội chống kẻ thù chung"
+      },
+      {
+        "id": "opt_4",
+        "text": "Sự lãnh đạo của Đảng là nhân tố quyết định mọi thắng lợi của cách mạng Việt Nam và Đông Dương, lấy lợi ích của công nông là cơ sở của mọi chủ trương"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 9
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 195
+      }
+    ],
+    "explanation": "Luận cương chính trị tháng 10/1930 do Trần Phú khởi thảo đã cụ thể hóa phương hướng phát triển của cách mạng Đông Dương: lúc đầu là cuộc cách mạng tư sản dân quyền (có tính chất thổ địa và phản đế), sau đó tiếp tục phát triển, bỏ qua thời kỳ tư bản chủ nghĩa mà tranh đấu thẳng lên con đường xã hội chủ nghĩa dưới sự lãnh đạo của giai cấp công nhân. Phương án B sai vì nêu \"tiến thẳng lên CSCN\" (chủ nghĩa cộng sản) thay vì chủ nghĩa xã hội; phương án C sai vì hạn chế lớn của Luận cương là không chú trọng đoàn kết rộng rãi các giai cấp, tầng lớp ngoài công nông; phương án D không phải nội dung bổ sung đặc trưng của Luận cương 10/1930.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "76",
+      "pdfPage": 34,
+      "pageImages": [
+        "/textbook_pages/p076.webp"
+      ],
+      "verbatimQuote": "Về phương hướng chiến lược của cách mạng, Luận cương nêu rõ tính chất của cách mạng Đông Dương lúc đầu là một cuộc \"cách mạng tư sản dân quyền\", \"có tánh chất thổ địa và phản đế\". Sau đó sẽ tiếp tục \"phát triển, bỏ qua thời kỳ tư bổn mà tranh đấu thẳng lên con đường xã hội chủ nghĩa\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q004",
+    "question": "Trong các điểm sau, chỉ ra điểm khác nhau giữa Cương lĩnh chính trị đầu tiên của Đảng và Luận cương chính trị tháng 10/1930:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chủ trương tập hợp lực lượng cách mạng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Vai trò lãnh đạo cách mạng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Phương pháp cách mạng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Quan hệ giữa cách mạng Việt Nam với cách mạng thế giới"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 22
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 12
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 194
+      }
+    ],
+    "explanation": "Điểm khác nhau căn bản giữa Cương lĩnh chính trị đầu tiên (2/1930) và Luận cương chính trị (10/1930) nằm ở việc xác định mâu thuẫn chủ yếu, sắp xếp vị trí hai nhiệm vụ dân tộc - giai cấp và chủ trương tập hợp lực lượng cách mạng: Cương lĩnh chủ trương đại đoàn kết rộng rãi các giai cấp, tầng lớp yêu nước, còn Luận cương chỉ coi công nông là động lực và không đề ra chiến lược liên minh dân tộc rộng rãi. Ba điểm còn lại (vai trò lãnh đạo của Đảng Cộng sản, phương pháp bạo lực cách mạng của quần chúng, và mối quan hệ khăng khít với cách mạng vô sản thế giới) là những điểm thống nhất cơ bản giữa hai văn kiện.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "77",
+      "pdfPage": 34,
+      "pageImages": [
+        "/textbook_pages/p077.webp"
+      ],
+      "verbatimQuote": "Tuy nhiên, Luận cương đã không nêu rõ mâu thuẫn chủ yếu của xã hội Việt Nam thuộc địa, không nhấn mạnh nhiệm vụ giải phóng dân tộc, mà nặng về đấu tranh giai cấp và cách mạng ruộng đất; không đề ra được một chiến lược liên minh dân tộc và giai cấp rộng rãi trong cuộc đấu tranh chống đế quốc xâm lược và tay sai.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q005",
+    "question": "Mục tiêu đấu tranh được Đảng ta xác định trong giai đoạn 1939 – 1945 là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chống chế độ phản động thuộc địa, chống phát xít, chống chiến tranh, đòi tự do, dân chủ, cơm áo, hòa bình"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chống phát xít, chống chiến tranh, đánh đổ đế quốc tay sai, làm cho dân tộc được độc lập"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đánh đổ đế quốc và tay sai, giải phóng các dân tộc Đông Dương làm cho Đông Dương hoàn toàn độc lập"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chống đế quốc, phong kiến, mang lại độc lập cho dân tộc, ruộng đất cho người cày"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 3
+      }
+    ],
+    "explanation": "Khi Chiến tranh thế giới thứ hai bùng nổ (9/1939), Đảng kịp thời chuyển hướng chỉ đạo chiến lược qua các Hội nghị Trung ương 6 (11/1939) và Trung ương 8 (5/1941), đặt nhiệm vụ giải phóng dân tộc lên hàng đầu với mục tiêu đánh đổ đế quốc và tay sai, làm cho Đông Dương hoàn toàn độc lập. Phương án A là mục tiêu trực tiếp của phong trào dân chủ 1936 – 1939; phương án B trộn lẫn khẩu hiệu thời kỳ 1936 – 1939 (\"chống phát xít, chống chiến tranh\"); phương án D sai vì khẩu hiệu cách mạng ruộng đất (\"ruộng đất cho người cày\") được Đảng tạm gác lại trong giai đoạn 1939 – 1945.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "94",
+      "pdfPage": 43,
+      "pageImages": [
+        "/textbook_pages/p094.webp"
+      ],
+      "verbatimQuote": "Hội nghị chủ trương thành lập Mặt trận dân tộc thống nhất phản đế Đông Dương, tập hợp tất cả các dân tộc, các giai cấp, đảng phái và cá nhân yêu nước ở Đông Dương nhằm đánh đổ đế quốc Pháp và tay sai, giành lại độc lập hoàn toàn cho các dân tộc Đông Dương.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q006",
+    "question": "Các bài giảng của Nguyễn Ái Quốc trong lớp đào tạo, bồi dưỡng cho những người Việt Nam yêu nước tại Quảng Châu được Hội Liên hiệp các dân tộc bị áp bức ở Á Đông xuất bản thành cuốn sách nào sau đây?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Bản Yêu sách"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đường Kách mệnh"
+      },
+      {
+        "id": "opt_3",
+        "text": "Thanh niên"
+      },
+      {
+        "id": "opt_4",
+        "text": "Sách lược vắn tắt của Đảng"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 12
+      }
+    ],
+    "explanation": "Từ giữa năm 1925 đến tháng 4/1927, tại Quảng Châu (Trung Quốc), Hội Việt Nam Cách mạng Thanh niên mở các lớp huấn luyện chính trị do Nguyễn Ái Quốc trực tiếp giảng dạy, và các bài giảng đó được tập hợp xuất bản thành cuốn \"Đường Kách mệnh\" (năm 1927). Đây là cuốn sách chính trị đầu tiên của cách mạng Việt Nam, chuẩn bị trực tiếp về tư tưởng, lý luận và tổ chức cho việc thành lập Đảng. \"Bản Yêu sách\" được gửi tới Hội nghị Vécxây (1919), \"Thanh niên\" là tờ báo tuần san ra ngày 21/6/1925, còn \"Sách lược vắn tắt\" là văn kiện được thông qua tại Hội nghị thành lập Đảng (2/1930).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.2",
+      "printedPage": "57",
+      "pdfPage": 24,
+      "pageImages": [
+        "/textbook_pages/p057.webp"
+      ],
+      "verbatimQuote": "Các bài giảng của Nguyễn Ái Quốc trong các lớp đào tạo, bồi dưỡng cho những người Việt Nam yêu nước tại Quảng Châu, được Hội Liên hiệp các dân tộc bị áp bức ở Á Đông xuất bản thành cuốn Đường cách mệnh.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q007",
+    "question": "Phong trào nông dân Yên Thế (Bắc Giang) tiêu biểu cho khuynh hướng yêu nước theo hệ tư tưởng nào sau đây?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Khuynh hướng phong kiến"
+      },
+      {
+        "id": "opt_2",
+        "text": "Khuynh hướng nông dân"
+      },
+      {
+        "id": "opt_3",
+        "text": "Khuynh hướng vô sản"
+      },
+      {
+        "id": "opt_4",
+        "text": "Khuynh hướng tư sản"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 14
+      }
+    ],
+    "explanation": "Cuối thế kỷ XIX, đầu thế kỷ XX, phong trào nông dân Yên Thế (Bắc Giang) do Hoàng Hoa Thám lãnh đạo đã chiến đấu kiên cường chống thực dân Pháp suốt gần 30 năm. Tuy xuất phát từ nông dân nhưng phong trào vẫn mang nặng \"cốt cách phong kiến\", chưa thoát khỏi hệ tư tưởng phong kiến nên không thể mở rộng, liên kết thành một cuộc cách mạng giải phóng dân tộc toàn quốc. Khuynh hướng tư sản tiêu biểu là Phan Bội Châu, Phan Châu Trinh và Việt Nam Quốc dân Đảng, còn khuynh hướng vô sản xuất hiện từ những năm 1920 trở đi.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "45",
+      "pdfPage": 18,
+      "pageImages": [
+        "/textbook_pages/p045.webp"
+      ],
+      "verbatimQuote": "Vào những năm cuối thế kỷ XIX, đầu thế kỷ XX, ở vùng miền núi và trung du phía Bắc, phong trào nông dân Yên Thế (Bắc Giang) nổ ra dưới sự lãnh đạo của Hoàng Hoa Thám... Phong trào của Hoàng Hoa Thám vẫn mang nặng \"cốt cách phong kiến\", không có khả năng mở rộng hợp tác và thống nhất tạo thành một cuộc cách mạng giải phóng dân tộc, do vậy cũng bị thực dân Pháp đàn áp.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q008",
+    "question": "Chọn cụm từ đúng điền vào chỗ trống để hoàn chỉnh câu nói sau: “Nước Việt Nam có quyền hưởng ________ và sự thật đã thành một nước tự do độc lập. Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy” (Tuyên ngôn Độc lập - Hồ Chí Minh)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Độc lập, hòa bình và tự do"
+      },
+      {
+        "id": "opt_2",
+        "text": "Độc lập và tự do"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tự do và độc lập"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hòa bình, tự do và độc lập"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 16
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 23
+      }
+    ],
+    "explanation": "Ngày 2/9/1945 tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa, trong đó khẳng định đanh thép: \"Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thực đã thành một nước tự do và độc lập\". Cần chú ý trật tự nguyên văn của Hồ Chí Minh là \"tự do và độc lập\" (khớp với cụm \"tự do, độc lập ấy\" ở câu ngay sau), tránh nhầm với phương án B (\"Độc lập và tự do\") hoặc các phương án thêm từ \"hòa bình\".",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "118",
+      "pdfPage": 55,
+      "pageImages": [
+        "/textbook_pages/p118.webp"
+      ],
+      "verbatimQuote": "Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thực đã thành một nước tự do và độc lập. Toàn thể dân Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do và độc lập ấy.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q009",
+    "question": "Vì sao trong quá trình ra đi tìm đường cứu nước, Nguyễn Ái Quốc lại lựa chọn cho Việt Nam con đường cách mạng vô sản?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Vì đó là con đường giải phóng được dân tộc Việt Nam đang bị áp bức"
+      },
+      {
+        "id": "opt_2",
+        "text": "Vì đó là con đường giúp giai cấp nông dân của Việt Nam được giải phóng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Vì đó là con đường giải phóng được dân tộc, giải phóng giai cấp và giải phóng con người"
+      },
+      {
+        "id": "opt_4",
+        "text": "Vì đó là con đường giúp nhân dân Việt Nam đánh đổ được thực dân Pháp, đánh đổ địa chủ, phong kiến"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 17
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 21
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 9
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 197
+      }
+    ],
+    "explanation": "Qua khảo nghiệm thực tiễn các cuộc cách mạng tư sản (Mỹ, Pháp) và nghiên cứu Luận cương của V.I. Lênin (7/1920), Nguyễn Ái Quốc nhận thức rằng các cuộc cách mạng tư sản là \"cách mạng không đến nơi\" vì quần chúng lao động vẫn bị áp bức bóc lột. Chỉ có con đường cách mạng vô sản mới là con đường cách mạng triệt để, duy nhất đúng đắn giúp giải phóng dân tộc, gắn liền với giải phóng giai cấp, giải phóng xã hội và giải phóng con người. Các phương án A, B, D chỉ nêu một bộ phận mục tiêu chứ chưa phản ánh đầy đủ tính triệt để toàn diện đó.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.4",
+      "printedPage": "70",
+      "pdfPage": 31,
+      "pageImages": [
+        "/textbook_pages/p070.webp"
+      ],
+      "verbatimQuote": "Sự ra đời của Đảng Cộng sản Việt Nam với Cương lĩnh chính trị đầu tiên đã khẳng định sự lựa chọn con đường để giải phóng dân tộc Việt Nam là con đường cách mạng vô sản. Đây là con đường duy nhất đúng đắn giải phóng dân tộc, giải phóng giai cấp và giải phóng con người.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q010",
+    "question": "Vì sao trong phong trào 1930 – 1931, Nghệ An – Hà Tĩnh là nơi phong trào diễn ra mạnh nhất?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Là nơi có đội ngũ đảng viên đông đảo nhất trong toàn quốc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Là nơi có truyền thống đấu tranh anh hùng, có chi bộ Đảng hoạt động mạnh"
+      },
+      {
+        "id": "opt_3",
+        "text": "Là quê hương của chiến sĩ cộng sản kiên trung Nguyễn Ái Quốc"
+      },
+      {
+        "id": "opt_4",
+        "text": "Là địa phương bị thực dân Pháp khủng bố tàn khốc nhất"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 20
+      }
+    ],
+    "explanation": "Trong cao trào cách mạng 1930 – 1931, vùng nông thôn hai tỉnh Nghệ An và Hà Tĩnh bùng nổ nhiều cuộc biểu tình lớn của nông dân, lên đến đỉnh cao vào tháng 9/1930 khi bộ máy chính quyền địch nhiều nơi tan rã và các tổ chức đảng lãnh đạo ban chấp hành nông hội lập chính quyền Xôviết. Sức mạnh nổi dậy ở đây bắt nguồn từ truyền thống đấu tranh kiên cường của nhân dân kết hợp với hệ thống chi bộ Đảng cơ sở hoạt động tích cực, bám sát quần chúng. Các phương án A, C, D không phải là nguyên nhân quyết định làm phong trào Xôviết Nghệ - Tĩnh phát triển đến đỉnh cao.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "73",
+      "pdfPage": 32,
+      "pageImages": [
+        "/textbook_pages/p073.webp"
+      ],
+      "verbatimQuote": "Ở vùng nông thôn hai tỉnh Nghệ An và Hà Tĩnh nổ ra nhiều cuộc biểu tình lớn của nông dân... Các tổ chức đảng lãnh đạo ban chấp hành nông hội ở thôn, xã đứng ra quản lý mọi mặt đời sống xã hội ở nông thôn, thực hiện chuyên chính với kẻ thù, dân chủ với quần chúng nhân dân, làm chức năng, nhiệm vụ một chính quyền cách mạng dưới hình thức các ủy ban tự quản theo kiểu Xôviết.",
+      "status": "needs_verification",
+      "note": "Giáo trình tr. 73 mô tả cao trào tại Nghệ An - Hà Tĩnh do các tổ chức đảng địa phương lãnh đạo ban chấp hành nông hội, nhưng không nêu nguyên văn cụm từ 'truyền thống đấu tranh anh hùng'."
+    }
+  },
+  {
+    "id": "Q011",
+    "question": "Một trong những bài học kinh nghiệm quý báu mà Cách mạng Tháng Tám 1945 thành công đã để lại cho Đảng và nhân dân ta là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Trên cơ sở khối liên minh công nông, cần khơi dậy tinh thần dân tộc trong mọi tầng lớp nhân dân, tập hợp mọi lực lượng yêu nước trong mặt trận dân tộc thống nhất rộng rãi. Mặt trận dân tộc thống nhất phản đế Đông Dương là một điển hình thành công của Đảng về huy động lực lượng toàn dân tộc vùng dậy trong cao trào kháng Nhật cứu nước, tiến lên tổng khởi nghĩa giành chính quyền"
+      },
+      {
+        "id": "opt_2",
+        "text": "Trong cách mạng thuộc địa, cách mạng ruộng đất là nhiệm vụ quan trọng hàng đầu, nhiệm vụ giải phóng dân tộc thì tạm gác lại để có cách làm và bước đi phù hợp với tình hình trong nước và quốc tế"
+      },
+      {
+        "id": "opt_3",
+        "text": "Nắm vững quan điểm bạo lực cách mạng, ra sức xây dựng lực lượng chính trị và lực lượng vũ trang, kết hợp đấu tranh chính trị với đấu tranh vũ trang, chiến tranh du kích cục bộ và khởi nghĩa từng phần..."
+      },
+      {
+        "id": "opt_4",
+        "text": "Giương cao ngọn cờ giải phóng dân tộc, giải quyết đúng đắn mối quan hệ giữa hai nhiệm vụ độc lập dân tộc và cách mạng ruộng đất"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 21
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 193
+      }
+    ],
+    "explanation": "Bài học kinh nghiệm thứ nhất (về chỉ đạo chiến lược) của Cách mạng Tháng Tám năm 1945 được Giáo trình 2021 nêu rõ là: phải giương cao ngọn cờ giải phóng dân tộc, giải quyết đúng đắn mối quan hệ giữa hai nhiệm vụ độc lập dân tộc và cách mạng ruộng đất. Phương án A sai vì Mặt trận Việt Minh (chứ không phải Mặt trận dân tộc thống nhất phản đế Đông Dương) mới là điển hình thành công trong cao trào kháng Nhật cứu nước; phương án B đảo ngược thứ tự nhiệm vụ (giải phóng dân tộc mới là hàng đầu, ruộng đất tạm gác lại); phương án C là câu bị cắt dở dang của bài học thứ ba về phương pháp cách mạng (thiếu chủ trương chớp thời cơ tổng khởi nghĩa cả nông thôn và thành thị).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.4",
+      "printedPage": "123",
+      "pdfPage": 57,
+      "pageImages": [
+        "/textbook_pages/p123.webp"
+      ],
+      "verbatimQuote": "Thứ nhất, về chỉ đạo chiến lược: phải giương cao ngọn cờ giải phóng dân tộc, giải quyết đúng đắn mối quan hệ giữa hai nhiệm vụ độc lập dân tộc và cách mạng ruộng đất.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q012",
+    "question": "Trong các điểm sau, chỉ ra điểm giống nhau giữa Cương lĩnh chính trị đầu tiên của Đảng và Luận cương chính trị tháng 10/1930:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chủ trương tập hợp lực lượng cách mạng Đông Dương"
+      },
+      {
+        "id": "opt_2",
+        "text": "Mâu thuẫn của xã hội Việt Nam và cách giải quyết mâu thuẫn"
+      },
+      {
+        "id": "opt_3",
+        "text": "Nhiệm vụ cách mạng Việt Nam và cách mạng Đông Dương"
+      },
+      {
+        "id": "opt_4",
+        "text": "Quan hệ giữa cách mạng Việt Nam với cách mạng thế giới"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 26
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 196
+      }
+    ],
+    "explanation": "Cả Cương lĩnh chính trị đầu tiên (2/1930) và Luận cương chính trị (10/1930) đều khẳng định cách mạng nước ta là một bộ phận khăng khít của cách mạng vô sản thế giới, cần đoàn kết gắn bó với giai cấp vô sản thế giới (trước hết là vô sản Pháp) và các dân tộc bị áp bức. Ba phương án A, B, C đều là những điểm khác nhau giữa hai văn kiện: Cương lĩnh xác định mâu thuẫn dân tộc là chủ yếu, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu và tập hợp lực lượng toàn dân tộc; trong khi Luận cương nhấn mạnh mâu thuẫn giai cấp, coi thổ địa là cái cốt và chỉ dựa vào công nông.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "77",
+      "pdfPage": 34,
+      "pageImages": [
+        "/textbook_pages/p077.webp"
+      ],
+      "verbatimQuote": "Cách mạng Đông Dương là một bộ phận của cách mạng vô sản thế giới, vì thế giai cấp vô sản Đông Dương phải đoàn kết gắn bó với giai cấp vô sản thế giới, trước hết là giai cấp vô sản Pháp, và phải mật thiết liên hệ với phong trào cách mạng ở các nước thuộc địa và nửa thuộc địa.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q013",
+    "question": "Vì sao nói: Đảng Cộng sản Việt Nam ra đời tháng 2/1930 là một bước ngoặt vĩ đại của cách mạng Việt Nam?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Vì từ đây, cách mạng Việt Nam sẽ đoàn kết với cách mạng thế giới và trở thành một bộ phận khăng khít của cách mạng thế giới"
+      },
+      {
+        "id": "opt_2",
+        "text": "Vì từ đây, giai cấp công nhân và nhân dân lao động Việt Nam sẽ tham gia một cách tự giác vào sự nghiệp đấu tranh cách mạng của nhân dân thế giới"
+      },
+      {
+        "id": "opt_3",
+        "text": "Vì đây là sự chuẩn bị tất yếu đầu tiên có tính chất quyết định cho những bước phát triển nhảy vọt trong tiến trình lịch sử của dân tộc Việt Nam"
+      },
+      {
+        "id": "opt_4",
+        "text": "Vì đã chấm dứt tình trạng khủng hoảng về đường lối kéo dài mấy chục năm đầu thế kỷ XX và mở ra thời kỳ mới cho cách mạng Việt Nam"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 30
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 24
+      }
+    ],
+    "explanation": "Theo Giáo trình 2021 (tr. 68 và tr. 31), Đảng Cộng sản Việt Nam ra đời với Cương lĩnh chính trị đúng đắn đã chấm dứt sự khủng hoảng về đường lối cứu nước và giai cấp lãnh đạo kéo dài nhiều thập kỷ đầu thế kỷ XX, mở ra thời kỳ phát triển mới của cách mạng Việt Nam. Phương án A bẫy bằng cách lược bỏ chữ \"vô sản\" trong cụm \"cách mạng vô sản thế giới\"; phương án B nêu chưa đúng trọng tâm bước ngoặt lịch sử trong nước; phương án C nói về hệ quả chuẩn bị cho các bước phát triển về sau chứ không nêu trực tiếp nguyên nhân cốt lõi làm nên bước ngoặt (chấm dứt khủng hoảng đường lối).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.4",
+      "printedPage": "68-69",
+      "pdfPage": 30,
+      "pageImages": [
+        "/textbook_pages/p068.webp",
+        "/textbook_pages/p069.webp"
+      ],
+      "verbatimQuote": "Đảng Cộng sản Việt Nam ra đời đã chấm dứt sự khủng hoảng về đường lối cứu nước, đưa cách mạng Việt Nam sang một bước ngoặt lịch sử vĩ đại: cách mạng Việt Nam trở thành một bộ phận khăng khít của cách mạng vô sản thế giới.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q014",
+    "question": "Cuộc binh biến Đô Lương (13/01/1941) tại huyện Đô Lương – Nghệ An do ai chỉ huy?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Võ Văn Tần"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nguyễn Văn Cừ"
+      },
+      {
+        "id": "opt_3",
+        "text": "Lê Hồng Phong"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đội Cung"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 32
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 206
+      }
+    ],
+    "explanation": "Ngày 13/1/1941, cuộc binh biến của binh lính người Việt trong quân đội Pháp nổ ra tại đồn Chợ Rạng (Đô Lương, Nghệ An) do Đội Cung (Nguyễn Văn Cung) chỉ huy nhằm chống lại thực dân Pháp, nhưng nhanh chóng bị đàn áp. Cùng với khởi nghĩa Bắc Sơn (9/1940) và khởi nghĩa Nam Kỳ (11/1940), binh biến Đô Lương là \"những tiếng súng báo hiệu cho cuộc khởi nghĩa toàn quốc\". Các đồng chí Võ Văn Tần, Nguyễn Văn Cừ, Lê Hồng Phong là những lãnh đạo chủ chốt của Đảng thời kỳ 1930 – 1941, không trực tiếp chỉ huy binh biến Đô Lương.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "99",
+      "pdfPage": 45,
+      "pageImages": [
+        "/textbook_pages/p099.webp"
+      ],
+      "verbatimQuote": "Ngày 13/1/1941, một cuộc binh biến nổ ra ở đồn Chợ Rạng (Đô Lương, Nghệ An) do Đội Cung chỉ huy, nhưng cũng bị thực dân Pháp dập tắt nhanh chóng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q015",
+    "question": "Giai cấp nào là giai cấp cơ bản trong xã hội phong kiến Việt Nam?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Địa chủ và công nhân"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tư sản và công nhân"
+      },
+      {
+        "id": "opt_3",
+        "text": "Địa chủ và nông dân"
+      },
+      {
+        "id": "opt_4",
+        "text": "Nông dân và công nhân"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 33
+      }
+    ],
+    "explanation": "Dưới chế độ phong kiến Việt Nam trước khi thực dân Pháp xâm lược, hai giai cấp cơ bản cấu thành xã hội là giai cấp địa chủ và giai cấp nông dân. Khi Việt Nam trở thành thuộc địa nửa phong kiến của Pháp, giai cấp địa chủ bị phân hóa, đồng thời xuất hiện các giai cấp, tầng lớp mới là công nhân, tư sản và tiểu tư sản. Do đó, các phương án có \"công nhân\" hoặc \"tư sản\" (A, B, D) đều là sản phẩm của xã hội thuộc địa sau khi Pháp khai thác thuộc địa, không phải giai cấp cơ bản của xã hội phong kiến truyền thống.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "40",
+      "pdfPage": 16,
+      "pageImages": [
+        "/textbook_pages/p040.webp"
+      ],
+      "verbatimQuote": "Dưới chế độ phong kiến, giai cấp địa chủ và nông dân là hai giai cấp cơ bản trong xã hội, khi Việt Nam trở thành thuộc địa của Pháp, giai cấp địa chủ bị phân hóa.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q016",
+    "question": "Tổ chức Đông Dương Cộng sản Đảng được thành lập vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "1/1930"
+      },
+      {
+        "id": "opt_2",
+        "text": "9/1929"
+      },
+      {
+        "id": "opt_3",
+        "text": "6/1929"
+      },
+      {
+        "id": "opt_4",
+        "text": "12/1929"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 34
+      }
+    ],
+    "explanation": "Ngày 17/6/1929, đại biểu của các tổ chức cộng sản ở Bắc Kỳ họp tại số nhà 312, phố Khâm Thiên (Hà Nội), quyết định thành lập Đông Dương Cộng sản Đảng, thông qua Tuyên ngôn, Điều lệ và xuất bản báo Búa liềm. Trong năm 1929 còn có Đông Dương Cộng sản Liên đoàn ở Trung Kỳ (9/1929) và An Nam Cộng sản Đảng ở Nam Kỳ (11/1929). Mốc 1/1930 là thời điểm bắt đầu Hội nghị hợp nhất các tổ chức cộng sản tại Hồng Kông, còn 12/1929 là khi Nguyễn Ái Quốc đến Hồng Kông triệu tập Hội nghị hợp nhất.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.3",
+      "printedPage": "59",
+      "pdfPage": 25,
+      "pageImages": [
+        "/textbook_pages/p059.webp"
+      ],
+      "verbatimQuote": "Ngày 17/6/1929, đại biểu của các tổ chức cộng sản ở Bắc Kỳ họp tại số nhà 312, phố Khâm Thiên (Hà Nội), quyết định thành lập Đông Dương Cộng sản Đảng, thông qua Tuyên ngôn, Điều lệ; lấy cờ đỏ búa liềm là Đảng kỳ và quyết định xuất bản báo Búa liềm làm cơ quan ngôn luận.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q017",
+    "question": "Một trong những thành tựu to lớn mà Cách mạng Tháng Tám 1945 đã mang lại cho nhân dân Việt Nam là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đưa nhân dân ta từ thân phận nô lệ lên địa vị người chủ Đông Dương"
+      },
+      {
+        "id": "opt_2",
+        "text": "Lập nên nhà nước của nhân dân đầu tiên ở khu vực Châu Á"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chấm dứt sự tồn tại của chế độ quân chủ chuyên chế ngót bốn nghìn năm"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đập tan xiềng xích nô lệ của chủ nghĩa đế quốc trong gần một thế kỷ"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 35
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 192
+      }
+    ],
+    "explanation": "Thắng lợi của Cách mạng Tháng Tám năm 1945 đã đập tan xiềng xích nô lệ của chủ nghĩa đế quốc trong gần một thế kỷ (từ 1858 đến 1945), chấm dứt chế độ quân chủ chuyên chế hàng nghìn năm và lập nên nước Việt Nam Dân chủ Cộng hòa. Ba phương án A, B, C đều chứa lỗi sai về phạm vi hoặc con số: đưa nhân dân lên địa vị người chủ đất nước Việt Nam (chứ không phải \"người chủ Đông Dương\"), lập nên nhà nước của nhân dân đầu tiên ở Đông Nam Á (không phải toàn \"Châu Á\"), và chế độ quân chủ chuyên chế tồn tại hàng nghìn năm (không dùng mốc \"ngót bốn nghìn năm\").",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.4",
+      "printedPage": "122",
+      "pdfPage": 57,
+      "pageImages": [
+        "/textbook_pages/p122.webp"
+      ],
+      "verbatimQuote": "Cách mạng Tháng Tám năm 1945 đã đập tan xiềng xích nô lệ của chủ nghĩa đế quốc trong gần một thế kỷ, chấm dứt sự tồn tại của chế độ quân chủ chuyên chế hàng nghìn năm, lập nên nước Việt Nam Dân chủ Cộng hòa, nhà nước của nhân dân đầu tiên ở Đông Nam Á, giải quyết thành công vấn đề cơ bản của một cuộc cách mạng xã hội là vấn đề chính quyền.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q018",
+    "question": "Mặt trận Việt Minh được thành lập vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "19/5/1941"
+      },
+      {
+        "id": "opt_2",
+        "text": "10/5/1941"
+      },
+      {
+        "id": "opt_3",
+        "text": "14/8/1945"
+      },
+      {
+        "id": "opt_4",
+        "text": "16/8/1945"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 37
+      }
+    ],
+    "explanation": "Mặt trận Việt Nam Độc lập Đồng minh (gọi tắt là Mặt trận Việt Minh) được thành lập ngày 19/5/1941 theo quyết định của Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng (họp từ 10 đến 19/5/1941 tại Cao Bằng do Nguyễn Ái Quốc chủ trì). Mặt trận Việt Minh là khối đại đoàn kết toàn dân tộc rộng rãi nhằm đánh Pháp, đuổi Nhật, giành độc lập dân tộc. Mốc 10/5/1941 là ngày khai mạc Hội nghị Trung ương 8 (dễ nhầm), còn 14/8 và 16/8/1945 là thời điểm họp Hội nghị toàn quốc của Đảng và Đại hội Quốc dân Tân Trào.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "95",
+      "pdfPage": 43,
+      "pageImages": [
+        "/textbook_pages/p095.webp"
+      ],
+      "verbatimQuote": "Tháng 5/1941, Nguyễn Ái Quốc chủ trì Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng. Hội nghị khẳng định: \"Vấn đề chính là nhận định cuộc cách mạng trước mắt của Việt Nam là một cuộc cách mạng giải phóng dân tộc; lập Mặt trận Việt Minh, khẩu hiệu chính là: Đoàn kết toàn dân, chống Nhật, chống Pháp, tranh lại độc lập; hoãn cách mạng ruộng đất\".",
+      "status": "needs_verification",
+      "note": "Giáo trình tr. 95 ghi nhận Hội nghị Trung ương 8 họp tháng 5/1941 và chủ trương lập Mặt trận Việt Minh, nhưng không ghi cụ thể ngày bế mạc 19/5/1941."
+    }
+  },
+  {
+    "id": "Q019",
+    "question": "Nghị quyết Hội nghị Ban Chấp hành Trung ương Đảng tháng 11/1939 có ý nghĩa:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hoàn chỉnh chuyển hướng chỉ đạo chiến lược cách mạng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nhấn mạnh việc đặt nhiệm vụ giải phóng dân tộc lên hàng đầu"
+      },
+      {
+        "id": "opt_3",
+        "text": "Mở đầu chuyển hướng chỉ đạo chiến lược cách mạng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Bổ sung làm rõ việc đặt nhiệm vụ giải phóng dân tộc lên hàng đầu"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 38
+      }
+    ],
+    "explanation": "Hội nghị Ban Chấp hành Trung ương Đảng lần thứ 6 (11/1939) tại Bà Điểm (Hóc Môn, Gia Định) là sự kiện mở đầu chủ trương chuyển hướng chỉ đạo chiến lược của Đảng từ đấu tranh đòi dân sinh, dân chủ sang trực tiếp vận động giải phóng dân tộc. Cần phân biệt rõ các mốc: Hội nghị Trung ương 6 (11/1939) \"mở đầu\" chuyển hướng; Hội nghị Trung ương 7 (11/1940) tiếp tục khẳng định nhưng chưa thật dứt khoát; còn Hội nghị Trung ương 8 (5/1941) mới \"hoàn chỉnh\" chuyển hướng chỉ đạo chiến lược (phương án A là bẫy của Hội nghị 5/1941).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "94",
+      "pdfPage": 43,
+      "pageImages": [
+        "/textbook_pages/p094.webp"
+      ],
+      "verbatimQuote": "Hội nghị Ban Chấp hành Trung ương Đảng tháng 11/1939 đã đáp ứng đúng yêu cầu khách quan của lịch sử, đưa nhân dân bước vào thời kỳ trực tiếp vận động giải phóng dân tộc.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q020",
+    "question": "Nguyên nhân của mọi nguyên nhân dẫn tới thất bại của các phong trào yêu nước Việt Nam cuối thế kỷ XIX đầu thế kỷ XX là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Không nhận thấy vai trò giai cấp lãnh đạo, mục tiêu cách mạng thiếu đúng đắn rõ ràng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Do hạn chế bởi điều kiện lịch sử, các nhà yêu nước đương đại đó không nhận thấy tính chất thời đại thay đổi"
+      },
+      {
+        "id": "opt_3",
+        "text": "Thiếu một lý luận tiên phong soi đường, thiếu một đường lối cách mạng đúng đắn, thiếu một giai cấp tiên tiến lãnh đạo"
+      },
+      {
+        "id": "opt_4",
+        "text": "Các phong trào nổ ra tự phát, lẻ tẻ thiếu sự liên kết thống nhất tạo thành sức mạnh tổng hợp"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 40
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 7
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 203
+      }
+    ],
+    "explanation": "Các phong trào yêu nước chống Pháp cuối thế kỷ XIX đầu thế kỷ XX theo khuynh hướng phong kiến (Cần Vương, Yên Thế) và dân chủ tư sản (Phan Bội Châu, Phan Châu Trinh, Việt Nam Quốc dân Đảng) đều diễn ra anh dũng nhưng lần lượt thất bại. Nguyên nhân sâu xa và quyết định nhất là do thiếu một đường lối chính trị đúng đắn để giải quyết triệt để mâu thuẫn xã hội, thiếu một tổ chức cách mạng tiên phong và một giai cấp tiên tiến đủ sức lãnh đạo. Các phương án A, B, D chỉ phản ánh những biểu hiện cụ thể hoặc hệ quả chứ chưa khái quát đủ 3 yếu tố cốt lõi (lý luận, đường lối, giai cấp lãnh đạo).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "49",
+      "pdfPage": 20,
+      "pageImages": [
+        "/textbook_pages/p049.webp"
+      ],
+      "verbatimQuote": "Nguyên nhân thất bại của các phong trào đó là do thiếu đường lối chính trị đúng đắn để giải quyết triệt để những mâu thuẫn cơ bản, chủ yếu của xã hội, chưa có một tổ chức vững mạnh để tập hợp, giác ngộ và lãnh đạo toàn dân tộc, chưa xác định được phương pháp đấu tranh thích hợp để đánh đổ kẻ thù.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q021",
+    "question": "Tại Đại hội đại biểu lần thứ nhất của Đảng (3/1935), ai được bầu làm Tổng Bí thư của Đảng?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nguyễn Ái Quốc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Trần Phú"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tôn Đức Thắng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Lê Hồng Phong"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [
+      "DH-I"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 8
+      }
+    ],
+    "explanation": "Tháng 3/1935, Đại hội đại biểu lần thứ I của Đảng họp tại Ma Cao (Trung Quốc) đã bầu Ban Chấp hành Trung ương mới do đồng chí Lê Hồng Phong làm Tổng Bí thư. Đồng chí Nguyễn Ái Quốc lúc này được cử làm đại diện của Đảng bên cạnh Quốc tế Cộng sản. Cần phân biệt với Trần Phú (Tổng Bí thư đầu tiên của Đảng được bầu tại Hội nghị Trung ương 10/1930) và Tôn Đức Thắng (không giữ chức Tổng Bí thư).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "82",
+      "pdfPage": 37,
+      "pageImages": [
+        "/textbook_pages/p082.webp"
+      ],
+      "verbatimQuote": "Đại hội bầu Ban Chấp hành Trung ương do đồng chí Lê Hồng Phong làm Tổng Bí thư, bầu đoàn đại biểu đi dự Đại hội VII Quốc tế Cộng sản. Đồng chí Nguyễn Ái Quốc được cử làm đại diện của Đảng bên cạnh Quốc tế Cộng sản.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q022",
+    "question": "Thực dân Pháp nổ súng xâm lược Việt Nam vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "1868"
+      },
+      {
+        "id": "opt_2",
+        "text": "1878"
+      },
+      {
+        "id": "opt_3",
+        "text": "1858"
+      },
+      {
+        "id": "opt_4",
+        "text": "1848"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 27
+      }
+    ],
+    "explanation": "Sau quá trình điều tra thám sát và thâm nhập của các giáo sĩ, thương nhân, ngày 1/9/1858, thực dân Pháp nổ súng tấn công bán đảo Sơn Trà (Đà Nẵng), mở đầu cuộc chiến tranh xâm lược Việt Nam. Lúc này, triều đình phong kiến nhà Nguyễn đã lâm vào giai đoạn khủng hoảng trầm trọng nên từng bước thỏa hiệp qua các hiệp ước 1862, 1874, 1883 và đầu hàng hoàn toàn năm 1884. Các mốc 1848, 1868, 1878 đều là phương án nhiễu sai lệch về thời điểm mở đầu xâm lược.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "38",
+      "pdfPage": 15,
+      "pageImages": [
+        "/textbook_pages/p038.webp"
+      ],
+      "verbatimQuote": "Sau một quá trình điều tra thám sát lâu dài, thâm nhập kiên trì của các giáo sĩ và thương nhân Pháp, ngày 1/9/1858, thực dân Pháp nổ súng tấn công Đà Nẵng, từng bước xâm lược Việt Nam.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q023",
+    "question": "Mâu thuẫn cơ bản trong xã hội Việt Nam cuối thế kỷ XIX đầu thế kỷ XX là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nông dân với địa chủ phong kiến; Tư sản với công nhân"
+      },
+      {
+        "id": "opt_2",
+        "text": "Toàn thể dân tộc Việt Nam với đế quốc xâm lược; Tư sản với công nhân; Nông dân với tiểu tư sản, trí thức"
+      },
+      {
+        "id": "opt_3",
+        "text": "Toàn thể dân tộc Việt Nam với đế quốc xâm lược; Nông dân với địa chủ phong kiến"
+      },
+      {
+        "id": "opt_4",
+        "text": "Toàn thể dân tộc Việt Nam với đế quốc xâm lược; Tư sản với công nhân"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 31
+      }
+    ],
+    "explanation": "Dưới ách thống trị của thực dân Pháp và chế độ phong kiến tay sai, xã hội Việt Nam tồn tại hai mâu thuẫn cơ bản: mâu thuẫn dân tộc (giữa toàn thể dân tộc Việt Nam với đế quốc xâm lược và tay sai) và mâu thuẫn giai cấp (giữa giai cấp nông dân với giai cấp địa chủ phong kiến). Trong đó, mâu thuẫn giữa toàn thể dân tộc Việt Nam với thực dân Pháp và phong kiến phản động là mâu thuẫn chủ yếu nhất và ngày càng gay gắt. Các phương án A, B, D sai vì đưa mâu thuẫn tư sản – công nhân hoặc nông dân – tiểu tư sản vào làm mâu thuẫn cơ bản của xã hội thuộc địa nửa phong kiến.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "41-43",
+      "pdfPage": 16,
+      "pageImages": [
+        "/textbook_pages/p041.webp",
+        "/textbook_pages/p042.webp",
+        "/textbook_pages/p043.webp"
+      ],
+      "verbatimQuote": "Do vậy, ngoài mâu thuẫn giai cấp vốn có với giai cấp địa chủ, nông dân còn có mâu thuẫn sâu sắc với thực dân xâm lược... Những mâu thuẫn mới trong xã hội Việt Nam xuất hiện, trong đó, mâu thuẫn giữa toàn thể dân tộc Việt Nam với thực dân Pháp và phong kiến phản động trở thành mâu thuẫn chủ yếu nhất và ngày càng gay gắt.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q024",
+    "question": "Nguyễn Ái Quốc đã rút ra kết luận quan trọng: “Muốn cứu nước và giải phóng dân tộc, không có con đường nào khác con đường cách mạng vô sản” sau khi đọc tác phẩm nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "“Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa” của Lênin"
+      },
+      {
+        "id": "opt_2",
+        "text": "“Tuyên ngôn của Đảng Cộng sản” của C. Mác và Ph. Ăngghen"
+      },
+      {
+        "id": "opt_3",
+        "text": "“Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa” của C. Mác và Ph. Ăngghen"
+      },
+      {
+        "id": "opt_4",
+        "text": "“Tuyên ngôn của Đảng Cộng sản” của Lênin"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 32
+      },
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 7
+      }
+    ],
+    "explanation": "Tháng 7/1920, khi đang hoạt động tại Pháp, Nguyễn Ái Quốc đọc bản \"Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa\" của V.I. Lênin đăng trên báo L'Humanité (Nhân đạo). Những luận điểm của Lênin đã giải đáp bế tắc về đường lối cứu nước, giúp Người khẳng định con đường cách mạng vô sản là con đường duy nhất đúng để cứu nước và giải phóng dân tộc. Phương án C nhầm tác giả thành C. Mác và Ph. Ăngghen; phương án B là tác phẩm kinh điển năm 1848 của Mác – Ăngghen; phương án D ghép sai cả tên tác phẩm lẫn tác giả.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.2",
+      "printedPage": "51",
+      "pdfPage": 21,
+      "pageImages": [
+        "/textbook_pages/p051.webp"
+      ],
+      "verbatimQuote": "Tháng 7/1920, Người đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của V.I. Lênin đăng trên báo Humanité (Nhân đạo), số ra ngày 16 và 17/7/1920. Những luận điểm của V.I. Lênin về vấn đề dân tộc và thuộc địa đã giải đáp những vấn đề cơ bản và chỉ dẫn hướng phát triển của sự nghiệp cứu nước, giải phóng dân tộc.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q025",
+    "question": "Cuối năm 1929, ở Việt Nam xuất hiện những tổ chức cộng sản nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đông Dương Cộng sản Đảng, An Nam Cộng sản Đảng, Đông Dương Cộng sản Liên đoàn"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hội Việt Nam Cách mạng Thanh niên, Đông Dương Cộng sản Đảng, An Nam Cộng sản Đảng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hội Việt Nam Cách mạng Thanh niên, An Nam Cộng sản Đảng, Đông Dương Cộng sản Liên đoàn"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hội Việt Nam Cách mạng Thanh niên, Đông Dương Cộng sản Liên đoàn, Đông Dương Cộng sản Đảng"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 33
+      },
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 3
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 10
+      }
+    ],
+    "explanation": "Trong nửa cuối năm 1929, trên cả ba miền lần lượt ra đời ba tổ chức cộng sản: Đông Dương Cộng sản Đảng (6/1929 tại Bắc Kỳ), Đông Dương Cộng sản Liên đoàn (9/1929 tại Trung Kỳ) và An Nam Cộng sản Đảng (11/1929 tại Nam Kỳ). Sự ra đời của ba tổ chức này khẳng định bước phát triển về chất của phong trào yêu nước theo khuynh hướng vô sản. Ba phương án B, C, D đều sai vì đưa Hội Việt Nam Cách mạng Thanh niên (thành lập năm 1925, là tổ chức tiền thân chứ chưa phải chính đảng cộng sản) vào danh sách.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.3",
+      "printedPage": "59-60",
+      "pdfPage": 25,
+      "pageImages": [
+        "/textbook_pages/p059.webp",
+        "/textbook_pages/p060.webp"
+      ],
+      "verbatimQuote": "Ngày 17/6/1929, đại biểu của các tổ chức cộng sản ở Bắc Kỳ họp tại số nhà 312, phố Khâm Thiên (Hà Nội), quyết định thành lập Đông Dương Cộng sản Đảng... Tháng 11/1929, trên cơ sở các chi bộ cộng sản ở Nam Kỳ, An Nam Cộng sản Đảng được thành lập tại Khánh Hội, Sài Gòn... Tháng 9/1929, những người tiên tiến trong Tân Việt Cách mạng Đảng họp, ra Tuyên đạt khẳng định... đã chánh thức lập ra Đông Dương Cộng sản Liên đoàn.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q026",
+    "question": "Triều đình nhà Nguyễn đã đầu hàng hoàn toàn thực dân Pháp thông qua hiệp ước nào sau đây?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hiệp ước 1884"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hiệp ước 1862"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hiệp ước 1883"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hiệp ước 1874"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 1
+      }
+    ],
+    "explanation": "Trước cuộc xâm lược của thực dân Pháp bắt đầu từ năm 1858, triều đình nhà Nguyễn từng bước nhượng bộ qua các hiệp ước Nhâm Tuất (1862), Giáp Tuất (1874) và Quý Mùi / Hác-măng (1883). Đến ngày 6/6/1884, với việc ký Hiệp ước Patơnốt (Hiệp ước 1884), triều đình nhà Nguyễn đã đầu hàng hoàn toàn thực dân Pháp, đặt ách bảo hộ của Pháp trên toàn bộ lãnh thổ Việt Nam. Do đó, các mốc 1862, 1874, 1883 chỉ là những bước thỏa hiệp từng phần chứ chưa phải mốc đầu hàng hoàn toàn.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "38",
+      "pdfPage": 15,
+      "pageImages": [
+        "/textbook_pages/p038.webp"
+      ],
+      "verbatimQuote": "Trước hành động xâm lược của Pháp, triều đình nhà Nguyễn từng bước thỏa hiệp (Hiệp ước 1862, 1874, 1883) và đến ngày 6/6/1884 với Hiệp ước Patơnốt đã đầu hàng hoàn toàn thực dân Pháp, Việt Nam trở thành \"một xứ thuộc địa, dân ta là vong quốc nô, Tổ quốc ta bị giày xéo dưới gót sắt của kẻ thù hung ác\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q027",
+    "question": "Nguyễn Ái Quốc lựa chọn con đường giải phóng dân tộc theo khuynh hướng vô sản vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "1920"
+      },
+      {
+        "id": "opt_2",
+        "text": "1925"
+      },
+      {
+        "id": "opt_3",
+        "text": "1919"
+      },
+      {
+        "id": "opt_4",
+        "text": "1930"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 2
+      }
+    ],
+    "explanation": "Năm 1920 đánh dấu bước chuyển biến quyết định trong tư tưởng và lập trường chính trị của Nguyễn Ái Quốc: tháng 7/1920 Người đọc Luận cương của V.I. Lênin về vấn đề dân tộc và thuộc địa, và tháng 12/1920 tại Đại hội Tua (Tours), Người bỏ phiếu tán thành gia nhập Quốc tế III và tham gia sáng lập Đảng Cộng sản Pháp. Từ đây Người tìm ra con đường cứu nước theo khuynh hướng cách mạng vô sản. Năm 1919 là lúc gửi Bản Yêu sách 8 điểm; năm 1925 thành lập Hội Việt Nam Cách mạng Thanh niên; năm 1930 thành lập Đảng Cộng sản Việt Nam.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.2",
+      "printedPage": "51",
+      "pdfPage": 21,
+      "pageImages": [
+        "/textbook_pages/p051.webp"
+      ],
+      "verbatimQuote": "Tại Đại hội này, Nguyễn Ái Quốc đã bỏ phiếu tán thành Quốc tế III (Quốc tế Cộng sản do V.I. Lênin thành lập)... Với sự kiện này, Nguyễn Ái Quốc trở thành một trong những người sáng lập Đảng Cộng sản Pháp và là người cộng sản đầu tiên của Việt Nam, đánh dấu bước chuyển biến quyết định trong tư tưởng và lập trường chính trị của Nguyễn Ái Quốc.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q028",
+    "question": "Trước khi chủ nghĩa Mác – Lênin được truyền bá vào Việt Nam, phong trào yêu nước ở Việt Nam chịu ảnh hưởng của những hệ tư tưởng nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tư tưởng phong kiến; tư sản"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tư tưởng phong kiến; tôn giáo"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tư tưởng tư sản; lập hiến"
+      },
+      {
+        "id": "opt_4",
+        "text": "Tư tưởng canh tân; dân sinh"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 4
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 1
+      }
+    ],
+    "explanation": "Cuối thế kỷ XIX đầu thế kỷ XX, trước khi chủ nghĩa Mác – Lênin được Nguyễn Ái Quốc truyền bá vào Việt Nam, các phong trào yêu nước chống thực dân Pháp phát triển theo hai khuynh hướng chính là ngọn cờ phong kiến (phong trào Cần Vương, khởi nghĩa Yên Thế) và ngọn cờ dân chủ tư sản (xu hướng bạo động của Phan Bội Châu, xu hướng cải cách của Phan Châu Trinh và Việt Nam Quốc dân Đảng). Các phương án B, C, D không phản ánh đầy đủ hai hệ tư tưởng chủ đạo kế tiếp nhau này.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "48",
+      "pdfPage": 20,
+      "pageImages": [
+        "/textbook_pages/p048.webp"
+      ],
+      "verbatimQuote": "Vào những năm cuối thế kỷ XIX, đầu thế kỷ XX, tiếp tục truyền thống yêu nước, bất khuất kiên cường chống ngoại xâm, các phong trào yêu nước theo ngọn cờ phong kiến, ngọn cờ dân chủ tư sản của nhân dân Việt Nam đã diễn ra quyết liệt, liên tục và rộng khắp.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q029",
+    "question": "Đâu là giai cấp mới xuất hiện trong xã hội thuộc địa Việt Nam?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Công nhân; tư sản"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tư sản mại bản và tư sản dân tộc"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tư sản mại bản và công nhân"
+      },
+      {
+        "id": "opt_4",
+        "text": "Công nhân; tư sản dân tộc"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 5
+      }
+    ],
+    "explanation": "Chính sách khai thác thuộc địa của thực dân Pháp đã làm biến đổi cơ cấu giai cấp xã hội Việt Nam: bên cạnh hai giai cấp cũ bị phân hóa (địa chủ và nông dân), hai giai cấp mới đã ra đời là giai cấp công nhân (gắn liền với các cuộc khai thác thuộc địa) và giai cấp tư sản (xuất hiện muộn hơn, gồm hai bộ phận là tư sản mại bản và tư sản dân tộc), cùng tầng lớp tiểu tư sản. Phương án B chỉ nêu hai bộ phận nội bộ của giai cấp tư sản; các phương án C và D chỉ nêu phiến diện một bộ phận của giai cấp tư sản mà bỏ sót bộ phận còn lại.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "41-42",
+      "pdfPage": 16,
+      "pageImages": [
+        "/textbook_pages/p041.webp",
+        "/textbook_pages/p042.webp"
+      ],
+      "verbatimQuote": "Giai cấp công nhân Việt Nam được hình thành gắn với các cuộc khai thác thuộc địa, với việc thực dân Pháp thiết lập các nhà máy, xí nghiệp, công xưởng, khu đồn điền... Giai cấp tư sản Việt Nam xuất hiện muộn hơn giai cấp công nhân. Một bộ phận có lợi ích gắn liền với tư bản Pháp... trở thành tầng lớp tư sản mại bản. Một bộ phận là giai cấp tư sản dân tộc...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q030",
+    "question": "“Không thành công thì thành nhân” là khẩu hiệu đấu tranh của tổ chức nào sau đây?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Việt Nam Quốc dân Đảng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đông Dương Cộng sản Đảng"
+      },
+      {
+        "id": "opt_3",
+        "text": "An Nam Cộng sản Đảng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đông Dương Cộng sản Liên đoàn"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 6
+      }
+    ],
+    "explanation": "Việt Nam Quốc dân Đảng (thành lập tháng 12/1927 tại Bắc Kỳ do Nguyễn Thái Học lãnh đạo) theo khuynh hướng dân chủ tư sản, sử dụng phương pháp đấu tranh vũ trang manh động, ám sát cá nhân. Khi cuộc khởi nghĩa Yên Bái (2/1930) nổ ra với khẩu hiệu \"Không thành công thì thành nhân\", phong trào đã bộc lộ tính chất hấp tấp tiểu tư sản, non yếu và nhanh chóng thất bại. Ba tổ chức còn lại (B, C, D) đều là các tổ chức cộng sản theo khuynh hướng vô sản thành lập năm 1929.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "48",
+      "pdfPage": 20,
+      "pageImages": [
+        "/textbook_pages/p048.webp"
+      ],
+      "verbatimQuote": "Cuộc khởi nghĩa nổ ra ở một số tỉnh, chủ yếu và mạnh nhất là ở Yên Bái (2/1930), tuy oanh liệt nhưng nhanh chóng bị thất bại... Khẩu hiệu \"không thành công thì thành nhân\" biểu lộ tính chất hấp tấp tiểu tư sản, tính chất hăng hái nhất thời và đồng thời cũng biểu lộ tính chất không vững chắc, non yếu của phong trào tư sản.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q031",
+    "question": "“Luận cương Chính trị” của Đảng Cộng sản Đông Dương do ai khởi thảo và ra đời vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đồng chí Trần Phú khởi thảo vào tháng 10/1930"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đồng chí Trần Phú khởi thảo vào tháng 02/1930"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đồng chí Nguyễn Văn Cừ khởi thảo vào tháng 10/1930"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đồng chí Nguyễn Ái Quốc khởi thảo vào tháng 9/1930"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 8
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 212
+      }
+    ],
+    "explanation": "Từ ngày 14 đến 31/10/1930, Ban Chấp hành Trung ương họp Hội nghị lần thứ nhất tại Hương Cảng (Hồng Kông), quyết định đổi tên Đảng thành Đảng Cộng sản Đông Dương, bầu đồng chí Trần Phú làm Tổng Bí thư và thông qua Luận cương chính trị do Trần Phú khởi thảo. Cần phân biệt với tháng 2/1930 (thời điểm Nguyễn Ái Quốc soạn thảo Cương lĩnh chính trị đầu tiên gồm Chính cương vắn tắt và Sách lược vắn tắt). Các phương án C và D sai cả về tác giả lẫn mốc thời gian.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "75",
+      "pdfPage": 33,
+      "pageImages": [
+        "/textbook_pages/p075.webp"
+      ],
+      "verbatimQuote": "Từ ngày 14 đến ngày 31/10/1930, Ban Chấp hành Trung ương họp Hội nghị lần thứ nhất tại Hương Cảng tức Hồng Kông (Trung Quốc), quyết định đổi tên Đảng Cộng sản Việt Nam thành Đảng Cộng sản Đông Dương. Đồng chí Trần Phú được bầu làm Tổng Bí thư của Đảng. Hội nghị thông qua Luận cương chính trị của Đảng Cộng sản Đông Dương gồm các nội dung chính...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q032",
+    "question": "Sau 30 năm hoạt động cách mạng ở nước ngoài, lãnh tụ Nguyễn Ái Quốc đã trở về nước vào thời gian nào và làm việc ở đâu?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tháng 1/1941 tại Pác Bó – Cao Bằng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tháng 1/1940 tại Tân Trào – Tuyên Quang"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tháng 9/1945 tại Ba Đình – Hà Nội"
+      },
+      {
+        "id": "opt_4",
+        "text": "Tháng 12/1946 tại Việt Bắc"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 9
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 15
+      }
+    ],
+    "explanation": "Sau 30 năm bôn ba tìm đường cứu nước và hoạt động cách mạng ở nước ngoài (từ năm 1911), ngày 28/1/1941, lãnh tụ Nguyễn Ái Quốc vượt biên giới trở về Tổ quốc, dừng chân tại Pác Bó (Hà Quảng, Cao Bằng) để trực tiếp lãnh đạo phong trào cách mạng trong nước và chủ trì Hội nghị Trung ương 8 (5/1941). Các mốc 1/1940 tại Tân Trào, 9/1945 tại Ba Đình (thời điểm đọc Tuyên ngôn Độc lập), và 12/1946 tại Việt Bắc (mở đầu toàn quốc kháng chiến) đều không phải thời điểm Người về nước.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "95",
+      "pdfPage": 43,
+      "pageImages": [
+        "/textbook_pages/p095.webp"
+      ],
+      "verbatimQuote": "Sau 30 năm hoạt động ở nước ngoài, ngày 28/1/1941, lãnh tụ Nguyễn Ái Quốc về nước và dừng chân ở Cao Bằng. Tháng 5/1941, Nguyễn Ái Quốc chủ trì Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q033",
+    "question": "Phong trào cách mạng nào được coi là “Cuộc tổng diễn tập đầu tiên của Cách mạng Việt Nam”?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Phong trào cách mạng 1930 – 1931"
+      },
+      {
+        "id": "opt_2",
+        "text": "Phong trào Vô sản hóa (cuối 1928 – đầu 1929)"
+      },
+      {
+        "id": "opt_3",
+        "text": "Phong trào dân chủ 1936 – 1939"
+      },
+      {
+        "id": "opt_4",
+        "text": "Phong trào Xôviết Nghệ Tĩnh 1929"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 10
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 14
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 225
+      }
+    ],
+    "explanation": "Phong trào cách mạng 1930 – 1931 (với đỉnh cao là Xôviết Nghệ – Tĩnh) là cuộc đấu tranh cách mạng rộng lớn đầu tiên do Đảng Cộng sản Việt Nam vừa mới ra đời trực tiếp lãnh đạo, khẳng định trong thực tế quyền và năng lực lãnh đạo của giai cấp vô sản, rèn luyện đội ngũ cán bộ và liên minh công nông, mở đường cho thắng lợi về sau. Vì vậy trong học thuật thường gọi đây là cuộc tổng diễn tập đầu tiên chuẩn bị cho Cách mạng Tháng Tám 1945. Phong trào Vô sản hóa diễn ra trước khi thành lập Đảng, phong trào 1936 – 1939 là cuộc tổng diễn tập thứ hai, còn phương án D sai năm (1929 thay vì 1930 – 1931).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "74-75",
+      "pdfPage": 33,
+      "pageImages": [
+        "/textbook_pages/p074.webp",
+        "/textbook_pages/p075.webp"
+      ],
+      "verbatimQuote": "Mặc dù bị tổn thất nặng nề, nhưng phong trào cách mạng 1930 - 1931 có ý nghĩa lịch sử quan trọng đối với cách mạng Việt Nam, đã \"khẳng định trong thực tế quyền lãnh đạo và năng lực lãnh đạo cách mạng của giai cấp vô sản mà đại biểu là Đảng ta...\" Tinh thần anh dũng của nó luôn luôn nồng nàn trong tâm hồn quần chúng, và nó đã mở đường cho thắng lợi về sau.",
+      "status": "needs_verification",
+      "note": "Giáo trình tr. 74-75 khẳng định ý nghĩa lịch sử to lớn và vai trò mở đường cho thắng lợi về sau của phong trào 1930-1931, nhưng không dùng nguyên văn cụm từ 'cuộc tổng diễn tập đầu tiên'."
+    }
+  },
+  {
+    "id": "Q034",
+    "question": "Tại Hội nghị Ban Chấp hành Trung ương Đảng lần thứ tám (10–19/5/1941) đã xác định nhiệm vụ chủ yếu trước mắt của cách mạng Việt Nam lúc này là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nhiệm vụ giải phóng dân tộc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nhiệm vụ giải phóng giai cấp"
+      },
+      {
+        "id": "opt_3",
+        "text": "Nhiệm vụ giải phóng dân tộc, giải phóng giai cấp"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đánh đổ địa chủ phong kiến"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 11
+      }
+    ],
+    "explanation": "Hội nghị Trung ương lần thứ tám (5/1941) do Nguyễn Ái Quốc chủ trì đã nhấn mạnh mâu thuẫn cấp bách nhất lúc này là mâu thuẫn giữa dân tộc Việt Nam với đế quốc phát xít Pháp – Nhật, từ đó khẳng định dứt khoát nhiệm vụ trước mắt của cách mạng Việt Nam là một cuộc cách mạng giải phóng dân tộc. Hội nghị quyết định đặt quyền lợi dân tộc lên tối cao và tiếp tục tạm gác khẩu hiệu cách mạng ruộng đất (\"đánh đổ địa chủ, chia ruộng đất cho dân cày\"). Do đó các phương án B, C, D (giải phóng giai cấp, đánh đổ địa chủ phong kiến) đều không đúng với tinh thần Hội nghị Trung ương 8.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "95-96",
+      "pdfPage": 43,
+      "pageImages": [
+        "/textbook_pages/p095.webp",
+        "/textbook_pages/p096.webp"
+      ],
+      "verbatimQuote": "Hội nghị khẳng định: \"Vấn đề chính là nhận định cuộc cách mạng trước mắt của Việt Nam là một cuộc cách mạng giải phóng dân tộc...\" Cuộc cách mạng Đông Dương hiện tại không phải là cuộc cách mạng tư sản dân quyền, cuộc cách mạng phải giải quyết hai vấn đề: phản đế và điền địa nữa, mà là cuộc cách mạng chỉ phải giải quyết một vấn đề cần kíp \"dân tộc giải phóng\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q035",
+    "question": "Sau sự kiện Nhật nổ súng lật đổ Pháp để độc chiếm Đông Dương, ngày 12/3/1945, Ban Thường vụ Trung ương Đảng đã đề ra chủ trương chiến lược mới thông qua chỉ thị có tên là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "“Nhật – Pháp bắn nhau và hành động của chúng ta”"
+      },
+      {
+        "id": "opt_2",
+        "text": "“Nhật lật đổ Pháp và hành động của chúng ta”"
+      },
+      {
+        "id": "opt_3",
+        "text": "“Nhật đảo chính Pháp và hành động của chúng ta”"
+      },
+      {
+        "id": "opt_4",
+        "text": "“Nhật đánh đổ Pháp và hành động của chúng ta”"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 12
+      }
+    ],
+    "explanation": "Đêm 9/3/1945, Nhật nổ súng đảo chính lật đổ Pháp để độc chiếm Đông Dương. Ngay ngày 12/3/1945, Ban Thường vụ Trung ương Đảng họp tại Đình Bảng (Từ Sơn, Bắc Ninh) và ra bản Chỉ thị lịch sử mang tên \"Nhật - Pháp bắn nhau và hành động của chúng ta\". Chỉ thị vạch rõ bản chất cuộc đảo chính, xác định phát xít Nhật là kẻ thù cụ thể trước mắt và duy nhất, đồng thời phát động cao trào kháng Nhật cứu nước. Ba phương án B, C, D đều là biến thể sai tên gọi chính thức của bản Chỉ thị.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "106",
+      "pdfPage": 49,
+      "pageImages": [
+        "/textbook_pages/p106.webp"
+      ],
+      "verbatimQuote": "Ngày 12/3/1945, Ban Thường vụ Trung ương Đảng ra Chỉ thị Nhật - Pháp bắn nhau và hành động của chúng ta, chỉ rõ bản chất hành động của Nhật ngày 9/3/1945 là một cuộc đảo chính tranh giành lợi ích giữa Nhật và Pháp; xác định kẻ thù cụ thể, trước mắt và duy nhất của nhân dân Đông Dương sau cuộc đảo chính là phátxít Nhật.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q036",
+    "question": "Từ khi thực dân Pháp áp đặt chính sách cai trị, xã hội Việt Nam mang tính chất gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Thuộc địa, nửa phong kiến"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nửa thuộc địa, nửa phong kiến"
+      },
+      {
+        "id": "opt_3",
+        "text": "Thuộc địa, phụ thuộc"
+      },
+      {
+        "id": "opt_4",
+        "text": "Nửa thuộc địa, phong kiến"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 13
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 1
+      }
+    ],
+    "explanation": "Sau khi thực dân Pháp đặt ách thống trị hoàn toàn (từ 1884) và tiến hành các cuộc khai thác thuộc địa, Việt Nam mất chủ quyền độc lập và trở thành một nước thuộc địa; đồng thời Pháp vẫn duy trì bộ máy chính quyền phong kiến bản xứ làm tay sai và quan hệ bóc lột phong kiến ở nông thôn, tạo nên tính chất xã hội \"thuộc địa nửa phong kiến\". Cần tránh nhầm với \"nửa thuộc địa, nửa phong kiến\" (là tính chất xã hội Trung Quốc trước năm 1949, còn Việt Nam là thuộc địa hoàn toàn của Pháp).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.3",
+      "printedPage": "64",
+      "pdfPage": 28,
+      "pageImages": [
+        "/textbook_pages/p064.webp"
+      ],
+      "verbatimQuote": "Từ việc phân tích thực trạng và mâu thuẫn trong xã hội Việt Nam - một xã hội thuộc địa nửa phong kiến, mâu thuẫn giữa dân tộc Việt Nam trong đó có công nhân, nông dân với đế quốc ngày càng gay gắt cần phải giải quyết...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q037",
+    "question": "Một trong những đặc điểm cơ bản của giai cấp công nhân Việt Nam là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Ra đời trước giai cấp tư sản, trong cuộc khai thác thuộc địa lần thứ nhất của thực dân Pháp"
+      },
+      {
+        "id": "opt_2",
+        "text": "Ra đời sau giai cấp tư sản, khi nhà Nguyễn ký hiệp ước thừa nhận sự bảo hộ của Pháp ở Việt Nam"
+      },
+      {
+        "id": "opt_3",
+        "text": "Ra đời trước giai cấp tư sản, khi nhà Nguyễn ký hiệp ước thừa nhận sự bảo hộ của Pháp ở Việt Nam"
+      },
+      {
+        "id": "opt_4",
+        "text": "Ra đời sau giai cấp tư sản, trong cuộc khai thác thuộc địa lần thứ nhất của thực dân Pháp"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 14
+      }
+    ],
+    "explanation": "Từ năm 1897, thực dân Pháp tiến hành cuộc khai thác thuộc địa lần thứ nhất, lập các nhà máy, xí nghiệp, đồn điền và kéo theo sự hình thành giai cấp công nhân Việt Nam. Trong khi đó, giai cấp tư sản Việt Nam xuất hiện muộn hơn giai cấp công nhân (chỉ phát triển rõ từ sau Chiến tranh thế giới thứ nhất và cuộc khai thác thuộc địa lần thứ hai). Vì vậy, giai cấp công nhân Việt Nam có đặc điểm nổi bật là ra đời trước giai cấp tư sản dân tộc, không bị chủ nghĩa cải lương chi phối và sớm tiếp thu tư tưởng cách mạng vô sản.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "41-42",
+      "pdfPage": 16,
+      "pageImages": [
+        "/textbook_pages/p041.webp",
+        "/textbook_pages/p042.webp"
+      ],
+      "verbatimQuote": "Giai cấp công nhân Việt Nam được hình thành gắn với các cuộc khai thác thuộc địa, với việc thực dân Pháp thiết lập các nhà máy, xí nghiệp, công xưởng, khu đồn điền... Giai cấp tư sản Việt Nam xuất hiện muộn hơn giai cấp công nhân.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q038",
+    "question": "Công lao to lớn của Nguyễn Ái Quốc (Hồ Chí Minh) trong quá trình vận động thành lập Đảng Cộng sản Việt Nam được thể hiện ở nội dung nào sau đây?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chuẩn bị về tư tưởng, chính trị và tổ chức cho việc thành lập Đảng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tham gia thành lập Hội Liên hiệp thuộc địa và xuất bản Tạp chí Cộng sản"
+      },
+      {
+        "id": "opt_3",
+        "text": "Thành lập Hội Việt Nam Cách mạng Thanh niên và xuất bản báo Người cùng khổ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Xuất bản cuốn Đường Kách mệnh và thành lập Đông Dương Cộng sản Đảng"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 15
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 199
+      }
+    ],
+    "explanation": "Từ năm 1921 đến năm 1929, Nguyễn Ái Quốc đã trực tiếp chuẩn bị đầy đủ ba điều kiện cốt lõi cho sự ra đời của Đảng: về tư tưởng (viết báo Người cùng khổ, Bản án chế độ thực dân Pháp, tác phẩm Đường Kách mệnh...), về chính trị (hình thành hệ thống quan điểm cách mạng giải phóng dân tộc theo con đường vô sản) và về tổ chức (lập Hội Việt Nam Cách mạng Thanh niên, mở lớp huấn luyện cán bộ tại Quảng Châu). Ba phương án B, C, D sai chi tiết cụ thể: Người sáng lập báo Người cùng khổ ở Pháp (1922) chứ không phải cùng lúc lập Thanh niên ở Quảng Châu (1925), và không trực tiếp thành lập Đông Dương Cộng sản Đảng.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.2",
+      "printedPage": "52",
+      "pdfPage": 22,
+      "pageImages": [
+        "/textbook_pages/p052.webp"
+      ],
+      "verbatimQuote": "Chuẩn bị về tư tưởng, chính trị và tổ chức cho sự ra đời của Đảng: Về tư tưởng: Từ giữa năm 1921, tại Pháp, cùng một số nhà cách mạng của các nước thuộc địa khác, Nguyễn Ái Quốc tham gia thành lập Hội Liên hiệp thuộc địa, sau đó sáng lập tờ báo Le Paria (Người cùng khổ).",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q039",
+    "question": "Chỉ thị Kháng chiến kiến quốc đã xác định khẩu hiệu cách mạng Việt Nam sau Cách mạng Tháng Tám năm 1945 là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Dân tộc trên hết, Tổ quốc trên hết"
+      },
+      {
+        "id": "opt_2",
+        "text": "Dân tộc giải phóng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Ruộng đất cho dân cày"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đoàn kết dân tộc và thế giới"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 18
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 180
+      }
+    ],
+    "explanation": "Ngày 25/11/1945, Ban Chấp hành Trung ương Đảng ban hành Chỉ thị Kháng chiến kiến quốc nhằm định hướng bảo vệ chính quyền cách mạng non trẻ trước tình thế \"ngàn cân treo sợi tóc\". Chỉ thị xác định kẻ thù chính là thực dân Pháp xâm lược, mục tiêu cuộc cách mạng vẫn là \"dân tộc giải phóng\", và đề ra khẩu hiệu hành động là \"Dân tộc trên hết, Tổ quốc trên hết\". Phương án B là tên mục tiêu cuộc cách mạng chứ không phải khẩu hiệu; phương án C là khẩu hiệu ruộng đất; phương án D không có trong Chỉ thị.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1",
+      "printedPage": "131-132",
+      "pdfPage": 61,
+      "pageImages": [
+        "/textbook_pages/p131.webp",
+        "/textbook_pages/p132.webp"
+      ],
+      "verbatimQuote": "Chỉ thị phân tích sâu sắc sự biến đổi của tình hình thế giới và trong nước, nhất là tình hình Nam Bộ và xác định rõ: \"kẻ thù chính của ta lúc này là thực dân Pháp xâm lược phải tập trung ngọn lửa đấu tranh vào chúng\"; nêu rõ mục tiêu của cuộc cách mạng Đông Dương lúc này vẫn là \"dân tộc giải phóng\" và đề ra khẩu hiệu \"Dân tộc trên hết, Tổ quốc trên hết\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q040",
+    "question": "Văn kiện nào của Đảng đặt nhiệm vụ chống đế quốc lên hàng đầu?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Luận cương chính trị tháng 10/1930"
+      },
+      {
+        "id": "opt_2",
+        "text": "Thư của Trung ương gửi cho các cấp đảng bộ (12/1930)"
+      },
+      {
+        "id": "opt_3",
+        "text": "Nghị quyết Đại hội lần thứ nhất của Đảng (3/1935)"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chính cương vắn tắt, Sách lược vắn tắt (02/1930)"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 3
+      }
+    ],
+    "explanation": "Cương lĩnh chính trị đầu tiên của Đảng (gồm Chính cương vắn tắt và Sách lược vắn tắt do Nguyễn Ái Quốc soạn thảo, thông qua tháng 2/1930) xác định chống đế quốc và chống phong kiến là hai nhiệm vụ cơ bản, trong đó chống đế quốc, giành độc lập dân tộc được đặt ở vị trí hàng đầu. Ngược lại, Luận cương chính trị (10/1930) và Đại hội lần thứ I (3/1935) lại đặt nặng vấn đề đấu tranh giai cấp và cách mạng ruộng đất, chưa đặt nhiệm vụ giải phóng dân tộc lên hàng đầu.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.3",
+      "printedPage": "65",
+      "pdfPage": 28,
+      "pageImages": [
+        "/textbook_pages/p065.webp"
+      ],
+      "verbatimQuote": "Cương lĩnh đã xác định: Chống đế quốc và chống phong kiến là nhiệm vụ cơ bản để giành độc lập cho dân tộc và ruộng đất cho dân cày, trong đó chống đế quốc, giành độc lập cho dân tộc được đặt ở vị trí hàng đầu.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q041",
+    "question": "Cùng với việc đề ra chủ trương cụ thể, trước mắt để lãnh đạo phong trào dân chủ 1936 – 1939, Ban Chấp hành Trung ương Đảng đã bắt đầu nhận thức lại vấn đề gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Vấn đề giải phóng dân tộc và xây dựng chủ nghĩa xã hội"
+      },
+      {
+        "id": "opt_2",
+        "text": "Vấn đề giải phóng giai cấp và xây dựng chủ nghĩa cộng sản"
+      },
+      {
+        "id": "opt_3",
+        "text": "Mối quan hệ giữa hai nhiệm vụ phản đế và điền địa"
+      },
+      {
+        "id": "opt_4",
+        "text": "Vấn đề giải phóng dân tộc, giải phóng giai cấp và giải phóng con người"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 4
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 234
+      }
+    ],
+    "explanation": "Trong thời kỳ 1936 – 1939, thông qua các chỉ thị và văn kiện như \"Chung quanh vấn đề chiến sách mới\" (10/1936), Ban Chấp hành Trung ương Đảng đã đặt vấn đề nhận thức lại mối quan hệ giữa hai nhiệm vụ phản đế (giải phóng dân tộc) và điền địa (cách mạng ruộng đất). Đảng thẳng thắn phê phán quan điểm máy móc trong Luận cương 10/1930 và khẳng định cuộc dân tộc giải phóng không nhất định phải kết chặt với cuộc cách mạng điền địa. Các phương án A, B, D không phải nội dung nhận thức lại trọng tâm trong văn kiện tháng 10/1936.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.2",
+      "printedPage": "86",
+      "pdfPage": 39,
+      "pageImages": [
+        "/textbook_pages/p086.webp"
+      ],
+      "verbatimQuote": "Cùng với việc đề ra chủ trương cụ thể, trước mắt để lãnh đạo phong trào dân chủ 1936 - 1939, Ban Chấp hành Trung ương Đảng đặt vấn đề nhận thức lại mối quan hệ giữa hai nhiệm vụ phản đế và điền địa.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q042",
+    "question": "Một trong những chủ trương và sách lược của Trung ương Đảng trong việc đối phó với các lực lượng đế quốc sau Cách mạng Tháng Tám năm 1945 là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hoa – Việt thân thiện"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hoa – Việt hòa hảo"
+      },
+      {
+        "id": "opt_3",
+        "text": "Pháp – Việt thân thiện"
+      },
+      {
+        "id": "opt_4",
+        "text": "Pháp – Việt hòa hảo"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 5
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 181
+      }
+    ],
+    "explanation": "Sau Cách mạng Tháng Tám năm 1945, nước ta phải đối phó cùng lúc với nhiều kẻ thù ở cả hai miền: 20 vạn quân Tưởng Giới Thạch kéo vào miền Bắc và quân Pháp núp bóng quân Anh xâm lược miền Nam. Trong Chỉ thị Kháng chiến kiến quốc (25/11/1945), về ngoại giao Đảng nêu chủ trương \"Hoa - Việt thân thiện\" đối với quân Tưởng nhằm hòa hoãn, tránh xung đột ở miền Bắc để tập trung chống Pháp ở miền Nam (còn đối với Pháp nêu \"độc lập về chính trị, nhân nhượng về kinh tế\"). Các cụm từ ở B, C, D đều là phương án nhiễu chế tác sai.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1",
+      "printedPage": "132",
+      "pdfPage": 62,
+      "pageImages": [
+        "/textbook_pages/p132.webp"
+      ],
+      "verbatimQuote": "về ngoại giao phải đặc biệt chú ý \"làm cho nước mình ít kẻ thù và nhiều bạn đồng minh hơn hết\"; đối với Tàu Tưởng nêu chủ trương \"Hoa - Việt thân thiện\", đối với Pháp \"độc lập về chính trị, nhân nhượng về kinh tế\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q043",
+    "question": "“Phương hướng chiến lược” của cách mạng Việt Nam được đề ra trong Cương lĩnh chính trị đầu tiên do Nguyễn Ái Quốc soạn thảo là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chủ trương làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chủ trương làm tư sản dân quyền cách mạng và địa tô cách mạng để đi tới cộng sản chủ nghĩa"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chủ trương làm địa tô cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chủ trương làm tư sản dân quyền cách mạng để đi tới xã hội cộng sản"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 8
+      }
+    ],
+    "explanation": "Trong Cương lĩnh chính trị đầu tiên (Chánh cương vắn tắt và Sách lược vắn tắt, 2/1930) do Nguyễn Ái Quốc soạn thảo, phương hướng chiến lược của cách mạng Việt Nam được xác định là: \"chủ trương làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản\". Đường lối này gắn kết mục tiêu giải phóng dân tộc, giải phóng giai cấp và tiến lên chủ nghĩa cộng sản. Ba phương án B, C, D đều sai vì thay bằng \"địa tô cách mạng\" hoặc bỏ sót vế \"thổ địa cách mạng\".",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.3",
+      "printedPage": "64",
+      "pdfPage": 28,
+      "pageImages": [
+        "/textbook_pages/p064.webp"
+      ],
+      "verbatimQuote": "Cương lĩnh chính trị đầu tiên xác định mục tiêu chiến lược của cách mạng Việt Nam: Từ việc phân tích thực trạng và mâu thuẫn trong xã hội Việt Nam - một xã hội thuộc địa nửa phong kiến... đi đến xác định đường lối chiến lược của cách mạng Việt Nam \"chủ trương làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q044",
+    "question": "Việc thành lập Đảng Cộng sản Việt Nam (tháng 2/1930) là một bước ngoặt vô cùng quan trọng trong lịch sử cách mạng Việt Nam. Điều này chứng tỏ:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Giai cấp vô sản ta đã trưởng thành và đủ sức lãnh đạo cách mạng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Cách mạng Việt Nam đã trở thành một bộ phận khăng khít của cách mạng thế giới"
+      },
+      {
+        "id": "opt_3",
+        "text": "Cách mạng Việt Nam đã chấm dứt tình trạng khủng hoảng về đường lối kéo dài mấy chục năm đầu thế kỷ XX"
+      },
+      {
+        "id": "opt_4",
+        "text": "Giai cấp vô sản và nông dân Việt Nam đã trở thành lực lượng cách mạng to lớn"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 23
+      }
+    ],
+    "explanation": "Đánh giá về ý nghĩa sự kiện thành lập Đảng (2/1930), Chủ tịch Hồ Chí Minh đã khẳng định nguyên văn: \"Việc thành lập Đảng là một bước ngoặt vô cùng quan trọng trong lịch sử cách mạng Việt Nam ta. Nó chứng tỏ rằng giai cấp vô sản ta đã trưởng thành và đủ sức lãnh đạo cách mạng\". Phương án B thiếu từ \"vô sản\" trong \"cách mạng vô sản thế giới\"; phương án C nói về hệ quả giải quyết khủng hoảng đường lối chứ không phải luận điểm \"chứng tỏ...\" trích từ câu nói của Hồ Chí Minh; phương án D sai vì chưa nêu đúng vai trò trưởng thành và lãnh đạo của giai cấp vô sản.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.4",
+      "printedPage": "69",
+      "pdfPage": 30,
+      "pageImages": [
+        "/textbook_pages/p069.webp"
+      ],
+      "verbatimQuote": "Chủ tịch Hồ Chí Minh đã khẳng định: Chủ nghĩa Mác - Lênin kết hợp với phong trào công nhân và phong trào yêu nước đã dẫn tới việc thành lập Đảng, \"Việc thành lập Đảng là một bước ngoặt vô cùng quan trọng trong lịch sử cách mạng Việt Nam ta. Nó chứng tỏ rằng giai cấp vô sản ta đã trưởng thành và đủ sức lãnh đạo cách mạng\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q045",
+    "question": "Chọn cụm từ đúng điền vào dấu ba chấm để hoàn chỉnh câu nói sau: “Nước Việt Nam có quyền hưởng ________ và thật sự đã thành một nước tự do độc lập. Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần, lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy.” (Trích Tuyên ngôn Độc lập – Hồ Chí Minh)",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hòa bình, tự do và độc lập"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tự do và độc lập"
+      },
+      {
+        "id": "opt_3",
+        "text": "Độc lập và tự do"
+      },
+      {
+        "id": "opt_4",
+        "text": "Độc lập, hòa bình và tự do"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "kthp-2020-2021",
+        "examName": "KTHP 2020–2021",
+        "originalNumber": 34
+      }
+    ],
+    "explanation": "Trong bản Tuyên ngôn Độc lập đọc ngày 2/9/1945 tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh tuyên bố: \"Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thực đã thành một nước tự do và độc lập\". Cụm từ chính xác theo nguyên văn là \"tự do và độc lập\", tương ứng với cụm \"tự do, độc lập ấy\" ở vế sau. Cần tránh nhầm với \"Độc lập và tự do\" (C) hay các phương án có thêm từ \"hòa bình\" (A, D).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "118",
+      "pdfPage": 55,
+      "pageImages": [
+        "/textbook_pages/p118.webp"
+      ],
+      "verbatimQuote": "Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thực đã thành một nước tự do và độc lập. Toàn thể dân Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do và độc lập ấy.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q046",
+    "question": "“Phương hướng chiến lược” của cách mạng Việt Nam được đề ra trong Cương lĩnh chính trị đầu tiên do Nguyễn Ái Quốc soạn thảo là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chủ trương làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chủ trương làm tư sản dân quyền cách mạng để đi tới xã hội cộng sản"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chủ trương làm địa tô cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chủ trương làm tư sản dân quyền cách mạng và địa tô cách mạng để đi tới cộng sản chủ nghĩa"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "kthp-2020-2021",
+        "examName": "KTHP 2020–2021",
+        "originalNumber": 49
+      }
+    ],
+    "explanation": "Bản Cương lĩnh chính trị đầu tiên của Đảng (2/1930) do lãnh tụ Nguyễn Ái Quốc soạn thảo xác định phương hướng chiến lược của cách mạng Việt Nam là \"chủ trương làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản\". Điều này khẳng định con đường cách mạng Việt Nam là giải phóng dân tộc, giải phóng giai cấp gắn liền với định hướng xã hội chủ nghĩa và cộng sản chủ nghĩa. Các phương án B, C, D sai vì cắt mất vế \"thổ địa cách mạng\" hoặc thay bằng khái niệm sai lệch \"địa tô cách mạng\".",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.3",
+      "printedPage": "64",
+      "pdfPage": 28,
+      "pageImages": [
+        "/textbook_pages/p064.webp"
+      ],
+      "verbatimQuote": "đi đến xác định đường lối chiến lược của cách mạng Việt Nam \"chủ trương làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q047",
+    "question": "Đâu là giai cấp chiếm số lượng đông đảo nhất trong xã hội Việt Nam thuộc địa, nửa phong kiến?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Giai cấp nông dân"
+      },
+      {
+        "id": "opt_2",
+        "text": "Giai cấp công nhân"
+      },
+      {
+        "id": "opt_3",
+        "text": "Giai cấp tư sản"
+      },
+      {
+        "id": "opt_4",
+        "text": "Giai cấp địa chủ phong kiến"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 2
+      }
+    ],
+    "explanation": "Trong xã hội Việt Nam thuộc địa nửa phong kiến dưới ách thống trị của thực dân Pháp, giai cấp nông dân chiếm số lượng đông đảo nhất (khoảng hơn 90% dân số) và chịu cảnh áp bức, bóc lột nặng nề nhất của cả thực dân lẫn địa chủ phong kiến. Chính vì vậy nông dân là lực lượng cách mạng hùng hậu và là đồng minh tin cậy của giai cấp công nhân. Các giai cấp công nhân (chiếm khoảng trên 1,2% dân số vào cuối 1929), tư sản và địa chủ đều chiếm tỷ lệ nhỏ hơn rất nhiều.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "41",
+      "pdfPage": 16,
+      "pageImages": [
+        "/textbook_pages/p041.webp"
+      ],
+      "verbatimQuote": "Giai cấp nông dân chiếm số lượng đông đảo nhất (khoảng hơn 90% dân số), đồng thời là một giai cấp bị bóc lột nặng nề nhất.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q048",
+    "question": "Mâu thuẫn cơ bản và chủ yếu ở Việt Nam đầu thế kỷ XX là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Mâu thuẫn giữa dân tộc Việt Nam với đế quốc xâm lược và tay sai"
+      },
+      {
+        "id": "opt_2",
+        "text": "Mâu thuẫn giữa công nhân với tư sản"
+      },
+      {
+        "id": "opt_3",
+        "text": "Mâu thuẫn giữa công nhân, nông dân với đế quốc phong kiến"
+      },
+      {
+        "id": "opt_4",
+        "text": "Mâu thuẫn giữa nông dân với đế quốc phong kiến"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 3
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 202
+      }
+    ],
+    "explanation": "Dưới chính sách cai trị và khai thác thuộc địa của thực dân Pháp, xã hội Việt Nam tồn tại nhiều mâu thuẫn, trong đó mâu thuẫn giữa toàn thể dân tộc Việt Nam với thực dân (đế quốc) xâm lược và phong kiến tay sai phản động trở thành mâu thuẫn cơ bản và chủ yếu nhất, ngày càng gay gắt. Giải quyết mâu thuẫn chủ yếu này chính là nhiệm vụ giải phóng dân tộc hàng đầu của cách mạng Việt Nam. Các phương án B, C, D chỉ phản ánh từng cặp mâu thuẫn giai cấp bộ phận chứ không bao quát toàn thể dân tộc.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "43",
+      "pdfPage": 17,
+      "pageImages": [
+        "/textbook_pages/p043.webp"
+      ],
+      "verbatimQuote": "Những mâu thuẫn mới trong xã hội Việt Nam xuất hiện, trong đó, mâu thuẫn giữa toàn thể dân tộc Việt Nam với thực dân Pháp và phong kiến phản động trở thành mâu thuẫn chủ yếu nhất và ngày càng gay gắt.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q049",
+    "question": "Phong trào yêu nước nổ ra ở vùng miền núi và trung du phía Bắc vào cuối thế kỷ XIX đầu thế kỷ XX, nghĩa quân đã xây dựng lực lượng chiến đấu, lập căn cứ và đấu tranh kiên cường chống thực dân Pháp. Nhưng phong trào vẫn mang nặng “cốt cách phong kiến”, không có khả năng mở rộng hợp tác và thống nhất tạo thành một cuộc cách mạng giải phóng dân tộc. Đoạn mô tả trên đề cập đến phong trào yêu nước nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Phong trào nông dân Yên Thế"
+      },
+      {
+        "id": "opt_2",
+        "text": "Phong trào Cần Vương"
+      },
+      {
+        "id": "opt_3",
+        "text": "Phong trào Đông Du"
+      },
+      {
+        "id": "opt_4",
+        "text": "Phong trào Duy Tân"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 4
+      }
+    ],
+    "explanation": "Cuối thế kỷ XIX đầu thế kỷ XX, tại vùng miền núi và trung du phía Bắc (Bắc Giang), phong trào nông dân Yên Thế nổ ra dưới sự lãnh đạo của Hoàng Hoa Thám, kiên cường chiến đấu chống thực dân Pháp suốt gần 30 năm. Tuy nhiên, do mang nặng \"cốt cách phong kiến\" và hạn chế địa phương, phong trào không có khả năng mở rộng thống nhất thành một cuộc cách mạng giải phóng dân tộc và cuối cùng bị đàn áp. Phong trào Cần Vương mang tính chất chiếu chỉ vua Hàm Nghi toàn quốc, còn Đông Du và Duy Tân là các phong trào theo khuynh hướng dân chủ tư sản.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "45",
+      "pdfPage": 18,
+      "pageImages": [
+        "/textbook_pages/p045.webp"
+      ],
+      "verbatimQuote": "Vào những năm cuối thế kỷ XIX, đầu thế kỷ XX, ở vùng miền núi và trung du phía Bắc, phong trào nông dân Yên Thế (Bắc Giang) nổ ra dưới sự lãnh đạo của Hoàng Hoa Thám... Phong trào của Hoàng Hoa Thám vẫn mang nặng \"cốt cách phong kiến\", không có khả năng mở rộng hợp tác và thống nhất tạo thành một cuộc cách mạng giải phóng dân tộc, do vậy cũng bị thực dân Pháp đàn áp.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q050",
+    "question": "Chí sĩ yêu nước Phan Châu Trinh với xu hướng cải cách đã đưa ra khẩu hiệu đấu tranh nào sau đây?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "“Khai dân trí, chấn dân khí, hậu dân sinh”"
+      },
+      {
+        "id": "opt_2",
+        "text": "“Không thành công thì thành nhân”"
+      },
+      {
+        "id": "opt_3",
+        "text": "“Thà hy sinh tất cả chứ không chịu mất nước, không chịu làm nô lệ”"
+      },
+      {
+        "id": "opt_4",
+        "text": "“Dân quyền độc lập, dân chủ tự do, dân sinh hạnh phúc”"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 5
+      }
+    ],
+    "explanation": "Theo xu hướng cải cách dân chủ tư sản đầu thế kỷ XX, Phan Châu Trinh chủ trương \"bất bạo động, bạo động tắc tử\", đòi bãi bỏ chế độ quân chủ và nêu khẩu hiệu \"Khai dân trí, chấn dân khí, hậu dân sinh\" để nâng cao dân trí, mở mang thực nghiệp. Phương án B là khẩu hiệu của Việt Nam Quốc dân Đảng trong khởi nghĩa Yên Bái (2/1930); phương án C trích từ Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh (19/12/1946); phương án D là phương án nhiễu tự tạo.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "46",
+      "pdfPage": 19,
+      "pageImages": [
+        "/textbook_pages/p046.webp"
+      ],
+      "verbatimQuote": "Phan Châu Trinh cho rằng \"bất bạo động, bạo động tắc tử\"; phải \"khai dân trí, chấn dân khí, hậu dân sinh\", phải bãi bỏ chế độ quân chủ, thực hiện dân quyền, khai thông dân trí, mở mang thực nghiệp.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q051",
+    "question": "Ai là người lãnh đạo tổ chức Việt Nam Quốc dân Đảng (12/1927)?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nguyễn Thái Học"
+      },
+      {
+        "id": "opt_2",
+        "text": "Phan Bội Châu"
+      },
+      {
+        "id": "opt_3",
+        "text": "Phan Châu Trinh"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hoàng Hoa Thám"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 6
+      }
+    ],
+    "explanation": "Tháng 12/1927 tại Bắc Kỳ, trên cơ sở các tổ chức yêu nước của tiểu tư sản trí thức, Việt Nam Quốc dân Đảng được thành lập do Nguyễn Thái Học lãnh đạo với mục tiêu đánh đuổi Pháp, lập chế độ cộng hòa tư sản, và lãnh đạo cuộc khởi nghĩa Yên Bái (2/1930). Phan Bội Châu lãnh đạo phong trào Đông Du và Việt Nam Quang phục Hội; Phan Châu Trinh lãnh đạo phong trào Duy Tân; Hoàng Hoa Thám là thủ lĩnh phong trào nông dân Yên Thế.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "48",
+      "pdfPage": 20,
+      "pageImages": [
+        "/textbook_pages/p048.webp"
+      ],
+      "verbatimQuote": "Việt Nam Quốc dân Đảng do Nguyễn Thái Học lãnh đạo. Trên cơ sở các tổ chức yêu nước của tiểu tư sản trí thức, Việt Nam Quốc dân Đảng được chính thức thành lập tháng 12/1927 tại Bắc Kỳ.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q052",
+    "question": "Trong quá trình ra đi tìm đường cứu nước, khi nghiên cứu về các cuộc cách mạng lớn trên thế giới, Nguyễn Tất Thành đã rút ra kết luận cuộc “cách mạng đến nơi” là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cách mạng Tháng Mười Nga (1917)"
+      },
+      {
+        "id": "opt_2",
+        "text": "Cách mạng tư sản Pháp (1789)"
+      },
+      {
+        "id": "opt_3",
+        "text": "Cách mạng Mỹ (1776)"
+      },
+      {
+        "id": "opt_4",
+        "text": "Cách mạng tư sản Anh (1640)"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 7
+      }
+    ],
+    "explanation": "Trong quá trình tìm đường cứu nước, khi khảo sát các cuộc cách mạng tư sản tiêu biểu như Cách mạng Mỹ (1776) và Cách mạng Pháp (1789), Nguyễn Tất Thành nhận thấy đó là những cuộc \"cách mạng không đến nơi\" vì vẫn còn áp bức, bóc lột nhân dân lao động. Ngược lại, thắng lợi của Cách mạng Tháng Mười Nga năm 1917 đã đem lại tự do thực sự cho công nông, nên Người đánh giá đây là cuộc \"cách mạng đến nơi\". Các phương án B, C, D đều là cách mạng tư sản, không giải phóng triệt để người lao động.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.2",
+      "printedPage": "50",
+      "pdfPage": 21,
+      "pageImages": [
+        "/textbook_pages/p050.webp"
+      ],
+      "verbatimQuote": "Năm 1917, thắng lợi của Cách mạng Tháng Mười Nga đã tác động mạnh mẽ tới nhận thức của Nguyễn Tất Thành - đây là cuộc \"cách mạng đến nơi\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q053",
+    "question": "Nguyễn Ái Quốc đã rút ra kết luận quan trọng: “Muốn cứu nước và giải phóng dân tộc, không có con đường nào khác con đường cách mạng vô sản” sau khi đọc tác phẩm nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "“Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa” của Lênin"
+      },
+      {
+        "id": "opt_2",
+        "text": "“Tuyên ngôn của Đảng Cộng sản” của C. Mác và Ph. Ăngghen"
+      },
+      {
+        "id": "opt_3",
+        "text": "Cương lĩnh Chính trị đầu tiên của Đảng ngày 03/02/1930"
+      },
+      {
+        "id": "opt_4",
+        "text": "“Tuyên ngôn của Đảng Cộng sản” của Lênin"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 8
+      }
+    ],
+    "explanation": "Tháng 7/1920, Nguyễn Ái Quốc đọc \"Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa\" của V.I. Lênin đăng trên báo Nhân đạo (L'Humanité), từ đó tìm ra lời giải cho con đường giải phóng dân tộc Việt Nam theo cách mạng vô sản. Phương án B là văn kiện năm 1848 của C. Mác và Ph. Ăngghen; phương án C là văn kiện do chính Nguyễn Ái Quốc soạn thảo năm 1930 (sau đó 10 năm); phương án D ghi sai tên tác giả của \"Tuyên ngôn của Đảng Cộng sản\".",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.2",
+      "printedPage": "51",
+      "pdfPage": 21,
+      "pageImages": [
+        "/textbook_pages/p051.webp"
+      ],
+      "verbatimQuote": "Tháng 7/1920, Người đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của V.I. Lênin đăng trên báo Humanité (Nhân đạo), số ra ngày 16 và 17/7/1920. Những luận điểm của V.I. Lênin về vấn đề dân tộc và thuộc địa đã giải đáp những vấn đề cơ bản và chỉ dẫn hướng phát triển của sự nghiệp cứu nước, giải phóng dân tộc.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q054",
+    "question": "Ý nghĩa của Đại hội đại biểu lần thứ nhất của Đảng (3/1935) là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đánh dấu sự phục hồi hệ thống tổ chức của Đảng và phong trào cách mạng quần chúng, tạo điều kiện để bước vào một cao trào cách mạng mới"
+      },
+      {
+        "id": "opt_2",
+        "text": "Khẳng định vai trò lãnh đạo của Đảng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Là bước ngoặt vĩ đại trong lịch sử phát triển của dân tộc Việt Nam, trở thành nhân tố hàng đầu quyết định đưa cách mạng Việt Nam đến thắng lợi"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chứng tỏ giai cấp vô sản ta đã trưởng thành và đủ sức lãnh đạo cách mạng"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [
+      "DH-I"
+    ],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 13
+      }
+    ],
+    "explanation": "Tháng 3/1935, Đại hội đại biểu lần thứ I của Đảng họp tại Ma Cao (Trung Quốc) sau thời kỳ khủng bố trắng của thực dân Pháp (1931 – 1934). Ý nghĩa lịch sử quan trọng của Đại hội lần thứ I là đánh dấu sự phục hồi hệ thống tổ chức của Đảng từ Trung ương đến cơ sở và phong trào cách mạng quần chúng, tạo điều kiện bước vào cao trào cách mạng mới (1936 – 1939). Các phương án B, C, D là ý nghĩa của sự kiện thành lập Đảng Cộng sản Việt Nam (2/1930) và Quốc tế Cộng sản công nhận Đảng là chi bộ độc lập (4/1931).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "83",
+      "pdfPage": 37,
+      "pageImages": [
+        "/textbook_pages/p083.webp"
+      ],
+      "verbatimQuote": "Đại hội lần thứ I đánh dấu sự phục hồi hệ thống tổ chức của Đảng và phong trào cách mạng quần chúng, tạo điều kiện để bước vào một cao trào cách mạng mới.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q055",
+    "question": "Tại Hội nghị Ban Chấp hành Trung ương Đảng lần thứ tám (10–19/5/1941) do đồng chí Nguyễn Ái Quốc chủ trì đã xác định nhiệm vụ chủ yếu trước mắt của cách mạng Việt Nam lúc này là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nhiệm vụ giải phóng dân tộc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nhiệm vụ giải phóng giai cấp"
+      },
+      {
+        "id": "opt_3",
+        "text": "Nhiệm vụ giải phóng dân tộc, giải phóng giai cấp"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đánh đổ địa chủ phong kiến"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 16
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 209
+      }
+    ],
+    "explanation": "Hội nghị Trung ương 8 (5/1941) do Nguyễn Ái Quốc chủ trì đã hoàn chỉnh chủ trương chuyển hướng chỉ đạo chiến lược, xác định rõ cuộc cách mạng hiện tại chỉ giải quyết một vấn đề cần kíp là \"dân tộc giải phóng\", đặt quyền lợi dân tộc lên trên hết và tạm gác khẩu hiệu cách mạng ruộng đất. Nhờ giải quyết đúng đắn mối quan hệ dân tộc – giai cấp này, Đảng đã tập hợp được đông đảo lực lượng toàn dân trong Mặt trận Việt Minh. Các phương án B, C, D đều không phản ánh đúng chủ trương đặt nhiệm vụ giải phóng dân tộc lên hàng đầu của Hội nghị 5/1941.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "95-96",
+      "pdfPage": 43,
+      "pageImages": [
+        "/textbook_pages/p095.webp",
+        "/textbook_pages/p096.webp"
+      ],
+      "verbatimQuote": "Hội nghị khẳng định: \"Vấn đề chính là nhận định cuộc cách mạng trước mắt của Việt Nam là một cuộc cách mạng giải phóng dân tộc...\" Trung ương Đảng khẳng định: \"Chưa chủ trương làm cách mạng tư sản dân quyền mà chủ trương làm cách mạng giải phóng dân tộc\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q056",
+    "question": "Đội Việt Nam Tuyên truyền Giải phóng quân ra đời vào thời gian nào? Ở đâu? Do ai tổ chức?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "22/12/1944 – Cao Bằng – Võ Nguyên Giáp"
+      },
+      {
+        "id": "opt_2",
+        "text": "22/12/1943 – Lạng Sơn – Xích Thắng"
+      },
+      {
+        "id": "opt_3",
+        "text": "22/12/1944 – Tuyên Quang – Võ Nguyên Giáp"
+      },
+      {
+        "id": "opt_4",
+        "text": "22/12/1943 – Cao Bằng – Nguyễn Ái Quốc"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 17
+      }
+    ],
+    "explanation": "Thực hiện Chỉ thị của lãnh tụ Hồ Chí Minh về thành lập lực lượng vũ trang chủ lực, ngày 22/12/1944, Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập tại khu rừng thuộc tỉnh Cao Bằng, do đồng chí Võ Nguyên Giáp trực tiếp tổ chức và chỉ huy. Chỉ ba ngày sau khi ra đời, đội đã đánh thắng liên tiếp hai trận Phai Khắt (25/12/1944) và Nà Ngần (26/12/1944). Các phương án B, C, D sai về năm thành lập (1943 thay vì 1944), địa điểm (Lạng Sơn, Tuyên Quang thay vì Cao Bằng) hoặc người trực tiếp tổ chức.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "104",
+      "pdfPage": 48,
+      "pageImages": [
+        "/textbook_pages/p104.webp"
+      ],
+      "verbatimQuote": "Tiếp đó, Người ra Chỉ thị thành lập Đội Việt Nam tuyên truyền giải phóng quân, xác định nguyên tắc tổ chức, phương thức hoạt động và phương châm tác chiến của lực lượng vũ trang... Ngày 22/12/1944, Đội Việt Nam tuyên truyền giải phóng quân ra đời ở Cao Bằng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q057",
+    "question": "Nội dung chỉ thị “Nhật – Pháp bắn nhau và hành động của chúng ta” của Ban Thường vụ Trung ương Đảng ngày 12/03/1945 xác định ai là kẻ thù cụ thể trước mắt?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Thực dân Pháp"
+      },
+      {
+        "id": "opt_2",
+        "text": "Phát xít Nhật"
+      },
+      {
+        "id": "opt_3",
+        "text": "Cả thực dân Pháp và phát xít Nhật"
+      },
+      {
+        "id": "opt_4",
+        "text": "Thực dân Pháp, phát xít Nhật và bè lũ tay sai"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 19
+      }
+    ],
+    "explanation": "Ngày 9/3/1945, phát xít Nhật nổ súng đảo chính lật đổ thực dân Pháp, độc chiếm Đông Dương. Trong Chỉ thị \"Nhật - Pháp bắn nhau và hành động của chúng ta\" (12/3/1945), Ban Thường vụ Trung ương Đảng nhận định Pháp đã nhanh chóng đầu hàng, nên xác định kẻ thù cụ thể, trước mắt và duy nhất của nhân dân Đông Dương lúc này là phát xít Nhật, đồng thời thay khẩu hiệu \"Đánh đuổi phát xít Nhật - Pháp\" bằng \"Đánh đuổi phát xít Nhật\". Vì vậy các phương án A, C, D còn giữ thực dân Pháp là kẻ thù trực tiếp trước mắt đều sai.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "106",
+      "pdfPage": 49,
+      "pageImages": [
+        "/textbook_pages/p106.webp"
+      ],
+      "verbatimQuote": "Ngày 12/3/1945, Ban Thường vụ Trung ương Đảng ra Chỉ thị Nhật - Pháp bắn nhau và hành động của chúng ta, chỉ rõ bản chất hành động của Nhật ngày 9/3/1945 là một cuộc đảo chính tranh giành lợi ích giữa Nhật và Pháp; xác định kẻ thù cụ thể, trước mắt và duy nhất của nhân dân Đông Dương sau cuộc đảo chính là phátxít Nhật; thay khẩu hiệu \"Đánh đuổi phátxít Nhật - Pháp\" bằng khẩu hiệu \"Đánh đuổi phátxít Nhật\".",
+      "status": "verified"
+    },
+    "correctionNote": "Nguồn Ngân hàng 238 câu (Câu 19) đánh dấu *A (Thực dân Pháp) là sai; theo Giáo trình 2021 (tr. 106), Chỉ thị ngày 12/3/1945 xác định kẻ thù cụ thể, trước mắt và duy nhất sau cuộc đảo chính 9/3/1945 là phát xít Nhật."
+  },
+  {
+    "id": "Q058",
+    "question": "Sự kiện nào đã làm tiền đề cho cuộc Tổng khởi nghĩa Tháng Tám năm 1945?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cao trào kháng Nhật cứu nước"
+      },
+      {
+        "id": "opt_2",
+        "text": "Khởi nghĩa Bắc Sơn"
+      },
+      {
+        "id": "opt_3",
+        "text": "Khởi nghĩa Nam Kỳ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Binh biến Đô Lương"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 20
+      }
+    ],
+    "explanation": "Theo Chỉ thị \"Nhật - Pháp bắn nhau và hành động của chúng ta\" (12/3/1945), Đảng quyết định phát động một cao trào kháng Nhật, cứu nước mạnh mẽ từ giữa tháng 3/1945 làm tiền đề trực tiếp cho cuộc Tổng khởi nghĩa giành chính quyền. Trong cao trào này, chiến tranh du kích cục bộ và khởi nghĩa từng phần diễn ra sôi nổi, chuẩn bị sẵn sàng lực lượng và trận địa cho Tổng khởi nghĩa Tháng Tám 1945. Các sự kiện B, C, D diễn ra sớm hơn (1940 – 1941), là \"những tiếng súng báo hiệu\" đầu tiên chứ không phải cao trào tiền đề trực tiếp năm 1945.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "106",
+      "pdfPage": 49,
+      "pageImages": [
+        "/textbook_pages/p106.webp"
+      ],
+      "verbatimQuote": "Chỉ thị quyết định phát động một cao trào kháng Nhật, cứu nước mạnh mẽ làm tiền đề cho cuộc tổng khởi nghĩa, đồng thời sẵn sàng chuyển lên tổng khởi nghĩa khi có đủ điều kiện.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q059",
+    "question": "Thời cơ giành chính quyền trong cuộc Tổng khởi nghĩa Cách mạng Tháng Tám tồn tại trong thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Từ khi Nhật tuyên bố đầu hàng Đồng minh đến trước khi quân Đồng minh vào Đông Dương"
+      },
+      {
+        "id": "opt_2",
+        "text": "Kể từ khi Nhật tuyên bố đầu hàng Đồng minh vô điều kiện"
+      },
+      {
+        "id": "opt_3",
+        "text": "Trước khi quân Đồng minh kéo vào Đông Dương"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đáp án khác"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 21
+      }
+    ],
+    "explanation": "Thời cơ lịch sử \"ngàn năm có một\" của Tổng khởi nghĩa Tháng Tám năm 1945 chỉ tồn tại trong một khoảng thời gian rất ngắn ở nửa cuối tháng 8/1945: bắt đầu từ khi phát xít Nhật tuyên bố đầu hàng Đồng minh không điều kiện (15/8/1945) làm quân Nhật và chính quyền tay sai rệu rã, đến trước khi quân Đồng minh (quân Anh, quân Tưởng) kéo vào Đông Dương giải giáp quân Nhật. Hai phương án B và C chỉ nêu một đầu mốc thời gian nên chưa đầy đủ (nếu khởi nghĩa trước khi Nhật đầu hàng thì địch còn mạnh, nếu chậm sau khi quân Đồng minh vào thì gặp lực lượng cản trở mới).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "111",
+      "pdfPage": 51,
+      "pageImages": [
+        "/textbook_pages/p111.webp"
+      ],
+      "verbatimQuote": "Thời cơ giành chính quyền chỉ tồn tại trong thời gian từ khi Nhật tuyên bố đầu hàng Đồng minh đến trước khi quân Đồng minh vào Đông Dương, vào khoảng nửa cuối tháng 8/1945.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q060",
+    "question": "Hội nghị toàn quốc của Đảng họp vào thời gian nào? Ở đâu?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "14, 15/8/1945 – Tân Trào"
+      },
+      {
+        "id": "opt_2",
+        "text": "15, 16/8/1941 – Pác Bó"
+      },
+      {
+        "id": "opt_3",
+        "text": "16, 17/8/1945 – Đình Bảng"
+      },
+      {
+        "id": "opt_4",
+        "text": "18, 19/8/1945 – ATK"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 22
+      }
+    ],
+    "explanation": "Ngày 14 và 15/8/1945, Hội nghị toàn quốc của Đảng họp tại Tân Trào (Tuyên Quang) do lãnh tụ Hồ Chí Minh và Tổng Bí thư Trường Chinh chủ trì đã quyết định phát động toàn dân nổi dậy Tổng khởi nghĩa giành chính quyền trước khi quân Đồng minh vào Đông Dương. Ngay sau đó (16/8/1945), Đại hội Quốc dân cũng họp tại Tân Trào tán thành chủ trương Tổng khởi nghĩa và cử ra Ủy ban Dân tộc Giải phóng Việt Nam. Các phương án B, C, D sai cả về thời gian lẫn địa điểm (Đình Bảng là nơi họp Hội nghị Thường vụ tháng 3/1945).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "111",
+      "pdfPage": 51,
+      "pageImages": [
+        "/textbook_pages/p111.webp"
+      ],
+      "verbatimQuote": "Ngày 14 và 15/8/1945, Hội nghị toàn quốc của Đảng họp ở Tân Trào, do lãnh tụ Hồ Chí Minh và Tổng Bí thư Trường Chinh chủ trì, tập trung phân tích tình hình và dự đoán: \"Quân Đồng minh sắp vào nước ta và đế quốc Pháp lăm le khôi phục lại địa vị cũ ở Đông Dương\". Hội nghị quyết định phát động toàn dân nổi dậy tổng khởi nghĩa giành chính quyền từ tay phátxít Nhật trước khi quân Đồng minh vào Đông Dương.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q061",
+    "question": "Tài liệu nào sau đây được đánh giá như một văn kiện mang tính chất cương lĩnh quân sự đầu tiên của Đảng?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chỉ thị thành lập Đội Việt Nam Tuyên truyền Giải phóng quân"
+      },
+      {
+        "id": "opt_2",
+        "text": "Con đường giải phóng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Cách đánh du kích"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đường cách mệnh"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 24
+      }
+    ],
+    "explanation": "Cuối năm 1944, lãnh tụ Hồ Chí Minh ra Chỉ thị thành lập Đội Việt Nam Tuyên truyền Giải phóng quân, trong đó xác định rõ nguyên tắc tổ chức, phương thức hoạt động (vừa đánh vừa tuyên truyền) và phương châm tác chiến của lực lượng vũ trang cách mạng. Giáo trình 2021 đánh giá bản Chỉ thị này có giá trị như một cương lĩnh quân sự tóm tắt (đầu tiên) của Đảng. \"Đường Kách mệnh\" (1927) là tác phẩm chính trị tổng quát đầu tiên, còn \"Con đường giải phóng\" và \"Cách đánh du kích\" không phải tên văn kiện mang tính cương lĩnh quân sự này.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "104",
+      "pdfPage": 48,
+      "pageImages": [
+        "/textbook_pages/p104.webp"
+      ],
+      "verbatimQuote": "Tiếp đó, Người ra Chỉ thị thành lập Đội Việt Nam tuyên truyền giải phóng quân, xác định nguyên tắc tổ chức, phương thức hoạt động và phương châm tác chiến của lực lượng vũ trang. Bản Chỉ thị này có giá trị như một cương lĩnh quân sự tóm tắt của Đảng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q062",
+    "question": "Trong Tổng khởi nghĩa Cách mạng Tháng Tám năm 1945, nhân dân ta tại Thủ đô Hà Nội đã giành được chính quyền vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "19/8/1945"
+      },
+      {
+        "id": "opt_2",
+        "text": "23/8/1945"
+      },
+      {
+        "id": "opt_3",
+        "text": "25/8/1945"
+      },
+      {
+        "id": "opt_4",
+        "text": "28/8/1945"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 25
+      }
+    ],
+    "explanation": "Sáng ngày 19/8/1945, hàng vạn quần chúng cách mạng Thủ đô Hà Nội dưới sự lãnh đạo của Việt Minh và Thành ủy Hà Nội đã biến cuộc mít tinh tại Nhà hát Lớn thành biểu tình vũ trang, lần lượt chiếm Phủ Khâm sai, Tòa Thị chính, Trại Bảo an binh, Sở Cảnh sát và giành hoàn toàn chính quyền về tay nhân dân. Cần phân biệt ba mốc trọng điểm của Tổng khởi nghĩa: Hà Nội giành chính quyền ngày 19/8/1945; Thừa Thiên Huế ngày 23/8/1945 (B); Sài Gòn ngày 25/8/1945 (C); còn đến ngày 28/8/1945 hầu hết các địa phương trong cả nước giành được chính quyền.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "114",
+      "pdfPage": 53,
+      "pageImages": [
+        "/textbook_pages/p114.webp"
+      ],
+      "verbatimQuote": "Sáng ngày 19/8, Thủ đô Hà Nội tràn ngập cờ đỏ sao vàng. Quần chúng cách mạng xuống đường tập hợp thành đội ngũ, rầm rộ kéo đến quảng trường Nhà hát thành phố... Quần chúng cách mạng chia thành nhiều đoàn đi chiếm Phủ Khâm sai, Tòa Thị chính, Trại Bảo an binh, Sở Cảnh sát và các công sở của chính quyền thân Nhật... Chính quyền về tay nhân dân.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q063",
+    "question": "Quốc hội khóa I của Nhà nước Việt Nam Dân chủ Cộng hòa (nay là Nhà nước Cộng hòa Xã hội Chủ nghĩa Việt Nam) được họp phiên đầu tiên vào thời gian nào? Ở đâu?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "02/03/1946 – Nhà hát Lớn Hà Nội"
+      },
+      {
+        "id": "opt_2",
+        "text": "02/09/1946 – Quảng trường Ba Đình Hà Nội"
+      },
+      {
+        "id": "opt_3",
+        "text": "10/10/1946 – Căn cứ địa Việt Bắc"
+      },
+      {
+        "id": "opt_4",
+        "text": "02/11/1946 – Căn cứ địa Tân Trào"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 26
+      }
+    ],
+    "explanation": "Sau cuộc Tổng tuyển cử toàn quốc ngày 6/1/1946 bầu ra 333 đại biểu Quốc hội đầu tiên, ngày 2/3/1946, Quốc hội khóa I đã họp phiên đầu tiên tại Nhà hát Lớn Hà Nội, lập ra Chính phủ chính thức gồm 10 bộ do Hồ Chí Minh làm Chủ tịch và thành lập Ban dự thảo Hiến pháp. Sự kiện này khẳng định địa vị pháp lý vững chắc của Nhà nước Việt Nam Dân chủ Cộng hòa. Các mốc 02/09/1946 (kỷ niệm 1 năm Quốc khánh), 10/10/1946 và 02/11/1946 tại Việt Bắc hay Tân Trào đều sai.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1",
+      "printedPage": "134",
+      "pdfPage": 63,
+      "pageImages": [
+        "/textbook_pages/p134.webp"
+      ],
+      "verbatimQuote": "Bầu cử thành công đã bầu ra 333 đại biểu Quốc hội đầu tiên của Nhà nước Việt Nam Dân chủ Cộng hòa. Ngày 2/3/1946, Quốc hội khóa I đã họp phiên đầu tiên tại Nhà hát Lớn Hà Nội, lập ra Chính phủ chính thức, gồm 10 bộ...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q064",
+    "question": "Mục đích ra đời tờ báo Thanh niên của Hội Việt Nam Cách mạng Thanh niên do Nguyễn Ái Quốc sáng lập và trực tiếp chỉ đạo là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tuyên truyền tôn chỉ, mục đích của Hội, tuyên truyền chủ nghĩa Mác – Lênin và phương hướng phát triển của cuộc vận động giải phóng dân tộc Việt Nam"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tích cực tố cáo, lên án bản chất áp bức bóc lột, nô dịch của chủ nghĩa thực dân, kêu gọi nhân dân Đông Dương đứng lên đánh đuổi thực dân và tay sai"
+      },
+      {
+        "id": "opt_3",
+        "text": "Kêu gọi, thức tỉnh nhân dân bị áp bức đấu tranh giải phóng dân tộc, kêu gọi nông dân đoàn kết với tiểu tư sản trí thức đấu tranh giành chính quyền"
+      },
+      {
+        "id": "opt_4",
+        "text": "Tập hợp các thanh niên yêu nước theo tôn chỉ, mục đích của Hội, truyền bá chủ nghĩa Mác – Lênin, tư tưởng dân chủ tư sản tiến bộ vào Việt Nam và Đông Dương"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 191
+      }
+    ],
+    "explanation": "Ngày 21/6/1925, Hội Việt Nam Cách mạng Thanh niên xuất bản tờ báo Thanh niên (do Nguyễn Ái Quốc sáng lập và trực tiếp chỉ đạo), đánh dấu sự ra đời của báo chí cách mạng Việt Nam. Mục đích cốt lõi của tờ báo là tuyên truyền tôn chỉ, mục đích của Hội, truyền bá chủ nghĩa Mác – Lênin và vạch rõ phương hướng phát triển của cuộc vận động giải phóng dân tộc Việt Nam. Phương án B thực chất nói về báo Le Paria (Người cùng khổ); phương án C sai vì bỏ qua vai trò giai cấp công nhân; phương án D sai vì trộn thêm \"tư tưởng dân chủ tư sản\".",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.2",
+      "printedPage": "56",
+      "pdfPage": 24,
+      "pageImages": [
+        "/textbook_pages/p056.webp"
+      ],
+      "verbatimQuote": "Hội đã xuất bản tờ báo Thanh niên (do Nguyễn Ái Quốc sáng lập và trực tiếp chỉ đạo), tuyên truyền tôn chỉ, mục đích của Hội, tuyên truyền chủ nghĩa Mác - Lênin và phương hướng phát triển của cuộc vận động giải phóng dân tộc Việt Nam.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q065",
+    "question": "Nguyễn Ái Quốc đã triệu tập và chủ trì Hội nghị thành lập Đảng đầu năm 1930 với tư cách là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Phái viên của Quốc tế Cộng sản"
+      },
+      {
+        "id": "opt_2",
+        "text": "Phái viên của Ban Phương Đông"
+      },
+      {
+        "id": "opt_3",
+        "text": "Phái viên của Ban Đông Dương"
+      },
+      {
+        "id": "opt_4",
+        "text": "Phái viên của Đông Nam Á Cộng sản"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 198
+      }
+    ],
+    "explanation": "Cuối năm 1929, trước nhu cầu cấp bách thống nhất ba tổ chức cộng sản trong nước, với tư cách là phái viên của Quốc tế Cộng sản có đầy đủ quyền quyết định mọi vấn đề liên quan đến phong trào cách mạng ở Đông Dương, Nguyễn Ái Quốc đã từ Xiêm đến Hồng Kông (23/12/1929) triệu tập và chủ trì Hội nghị hợp nhất thành lập Đảng Cộng sản Việt Nam (6/1 – 7/2/1930). Các chức danh ở B, C, D đều không phải tư cách chính thức của Người tại Hội nghị hợp nhất này.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.3",
+      "printedPage": "61",
+      "pdfPage": 26,
+      "pageImages": [
+        "/textbook_pages/p061.webp"
+      ],
+      "verbatimQuote": "Trước nhu cầu cấp bách của phong trào cách mạng trong nước, với tư cách là phái viên của Quốc tế Cộng sản, ngày 23/12/1929, Nguyễn Ái Quốc đến Hồng Kông (Trung Quốc) triệu tập đại biểu của Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng đến họp tại Cửu Long (Hồng Kông) để tiến hành hội nghị hợp nhất các tổ chức cộng sản thành một chính đảng duy nhất của Việt Nam.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q066",
+    "question": "Dưới ách thống trị của thực dân Pháp, nền kinh tế của Việt Nam bị biến đổi như thế nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nền kinh tế què quặt, phát triển không bình thường, phụ thuộc nặng nề vào nền kinh tế chính quốc Pháp"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nền kinh tế thị trường theo kiểu tư bản nhưng phụ thuộc nặng nề vào kinh tế chính quốc Pháp"
+      },
+      {
+        "id": "opt_3",
+        "text": "Nền kinh tế tư bản chủ nghĩa nhưng phụ thuộc chặt chẽ vào nền kinh tế chính quốc Pháp"
+      },
+      {
+        "id": "opt_4",
+        "text": "Nền kinh tế công nông nghiệp nghèo nàn nhưng đã bước đầu có sự tiếp thu và ứng dụng các thành tựu khoa học"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 201
+      }
+    ],
+    "explanation": "Trong hai cuộc khai thác thuộc địa (1897 – 1914 và 1919 – 1929), mưu đồ của thực dân Pháp là biến Việt Nam và Đông Dương thành thị trường tiêu thụ hàng hóa của \"chính quốc\", đồng thời vơ vét tài nguyên và bóc lột sức lao động rẻ mạt. Hệ quả là nền kinh tế Việt Nam phát triển mất cân đối, què quặt, bị kìm hãm trong vòng lạc hậu và lệ thuộc nặng nề vào tư bản Pháp. Các phương án B, C, D sai vì gắn cho kinh tế thuộc địa tính chất \"kinh tế thị trường tư bản\" hoặc \"kinh tế tư bản chủ nghĩa\" phát triển bình thường.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "39",
+      "pdfPage": 15,
+      "pageImages": [
+        "/textbook_pages/p039.webp"
+      ],
+      "verbatimQuote": "Mưu đồ của thực dân Pháp nhằm biến Việt Nam nói riêng và Đông Dương nói chung thành thị trường tiêu thụ hàng hóa của \"chính quốc\", đồng thời ra sức vơ vét tài nguyên, bóc lột sức lao động rẻ mạt của người bản xứ, cùng nhiều hình thức thuế khóa nặng nề.",
+      "status": "needs_verification",
+      "note": "Giáo trình tr. 39 nêu rõ thực dân Pháp biến Việt Nam thành thị trường tiêu thụ của 'chính quốc' và vơ vét tài nguyên, nhưng không dùng nguyên văn cụm từ 'què quặt, phát triển không bình thường'."
+    }
+  },
+  {
+    "id": "Q067",
+    "question": "Hội nghị nào của Ban Chấp hành Trung ương Đảng đã hoàn chỉnh chủ trương chiến lược được đề ra từ Hội nghị 11/1939, khẳng định lại đường lối cách mạng giải phóng dân tộc đúng đắn trong Cương lĩnh chính trị đầu tiên của Đảng?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hội nghị Trung ương Đảng lần thứ 8 tháng 5/1941"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hội nghị Trung ương Đảng lần thứ 7 tháng 11/1940"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hội nghị Trung ương Đảng lần thứ 6 tháng 11/1939"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hội nghị toàn quốc của Đảng tháng 8/1945"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 204
+      }
+    ],
+    "explanation": "Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng (5/1941) do Nguyễn Ái Quốc chủ trì đã hoàn chỉnh chủ trương chuyển hướng chỉ đạo chiến lược được khởi đầu từ Hội nghị Trung ương 6 (11/1939), khắc phục triệt để những hạn chế của Luận cương 10/1930 và khẳng định lại đường lối giải phóng dân tộc đúng đắn trong Cương lĩnh chính trị đầu tiên. Cần phân biệt: Hội nghị 11/1939 (C) mở đầu chuyển hướng; Hội nghị 11/1940 (B) vẫn còn chưa dứt khoát; Hội nghị toàn quốc tháng 8/1945 (D) là hội nghị phát động Tổng khởi nghĩa.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "98",
+      "pdfPage": 45,
+      "pageImages": [
+        "/textbook_pages/p098.webp"
+      ],
+      "verbatimQuote": "Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng đã hoàn chỉnh chủ trương chiến lược được đề ra từ Hội nghị tháng 11/1939, khắc phục triệt để những hạn chế của Luận cương chính trị tháng 10/1930, khẳng định lại đường lối cách mạng giải phóng dân tộc đúng đắn trong Cương lĩnh chính trị đầu tiên của Đảng và lý luận cách mạng giải phóng dân tộc của Nguyễn Ái Quốc.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q068",
+    "question": "Cuộc khởi nghĩa nào sau đây được coi là bước phát triển của đấu tranh vũ trang vì mục tiêu giành độc lập dân tộc?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Khởi nghĩa Bắc Sơn"
+      },
+      {
+        "id": "opt_2",
+        "text": "Khởi nghĩa Nam Kỳ"
+      },
+      {
+        "id": "opt_3",
+        "text": "Binh biến Đô Lương"
+      },
+      {
+        "id": "opt_4",
+        "text": "Cao trào kháng Nhật cứu nước"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 205
+      }
+    ],
+    "explanation": "Ngày 27/9/1940, nhân việc quân Pháp ở Lạng Sơn bị Nhật tiến đánh phải rút chạy qua đường Bắc Sơn – Thái Nguyên, nhân dân Bắc Sơn dưới sự lãnh đạo của đảng bộ địa phương đã nổi dậy khởi nghĩa, chiếm đồn Mỏ Nhài, làm chủ châu lỵ và thành lập Đội du kích Bắc Sơn. Giáo trình 2021 khẳng định Khởi nghĩa Bắc Sơn là \"bước phát triển của đấu tranh vũ trang vì mục tiêu giành độc lập\". Khởi nghĩa Nam Kỳ (11/1940) và binh biến Đô Lương (1/1941) tuy có ý nghĩa báo hiệu nhưng bị đàn áp và tổn thất nặng; còn cao trào kháng Nhật cứu nước (1945) là cao trào khởi nghĩa từng phần tiền đề cho Tổng khởi nghĩa.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "99",
+      "pdfPage": 45,
+      "pageImages": [
+        "/textbook_pages/p099.webp"
+      ],
+      "verbatimQuote": "Đội du kích Bắc Sơn được thành lập. Khởi nghĩa Bắc Sơn là bước phát triển của đấu tranh vũ trang vì mục tiêu giành độc lập.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q069",
+    "question": "Năm 1943, Đảng công bố bản “Đề cương về văn hóa Việt Nam”, xác định văn hóa cũng là một trận địa cách mạng, chủ trương xây dựng nền văn hóa mới theo nguyên tắc nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Dân tộc, khoa học và đại chúng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Dân tộc, khoa học và hiện đại"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tiên tiến, đậm đà bản sắc dân tộc"
+      },
+      {
+        "id": "opt_4",
+        "text": "Văn hóa, khoa học, công nghệ"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 207
+      }
+    ],
+    "explanation": "Năm 1943, Đảng Cộng sản Đông Dương công bố bản Đề cương về văn hóa Việt Nam (do Tổng Bí thư Trường Chinh khởi thảo), coi văn hóa là một trong ba mặt trận (chính trị, kinh tế, văn hóa) và đề ra ba nguyên tắc vận động xây dựng nền văn hóa mới là: Dân tộc, khoa học và đại chúng. Phương án C (\"tiên tiến, đậm đà bản sắc dân tộc\") là định hướng văn hóa thời kỳ đổi mới từ Hội nghị Trung ương 5 khóa VIII (1998), dễ gây nhầm lẫn nếu không chú ý mốc năm 1943.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "101",
+      "pdfPage": 46,
+      "pageImages": [
+        "/textbook_pages/p101.webp"
+      ],
+      "verbatimQuote": "Năm 1943, Đảng công bố bản Đề cương về văn hóa Việt Nam, xác định văn hóa cũng là một trận địa cách mạng, chủ trương xây dựng một nền văn hóa mới theo ba nguyên tắc: dân tộc, khoa học và đại chúng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q070",
+    "question": "Tên gọi của các tổ chức quần chúng trong Mặt trận Việt Minh là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cứu quốc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Phản đế"
+      },
+      {
+        "id": "opt_3",
+        "text": "Giải phóng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Dân chủ"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 208
+      }
+    ],
+    "explanation": "Tại Hội nghị Trung ương lần thứ tám (5/1941), Đảng chủ trương lập Mặt trận Việt Minh nhằm thu hút mọi giới đồng bào yêu nước vào trận địa đấu tranh giành độc lập, trong đó các hội quần chúng (công nhân, nông dân, thanh niên, phụ nữ, văn hóa...) đều thống nhất mang tên gọi chung là hội \"Cứu quốc\" (như Công nhân cứu quốc, Nông dân cứu quốc, Phụ nữ cứu quốc...). Các tên gọi Phản đế, Dân chủ gắn với mặt trận các thời kỳ 1930 – 1931, 1939 – 1941 và 1936 – 1939.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "97",
+      "pdfPage": 44,
+      "pageImages": [
+        "/textbook_pages/p097.webp"
+      ],
+      "verbatimQuote": "Các tổ chức quần chúng trong Mặt trận Việt Minh đều mang tên \"cứu quốc\". Trong việc xây dựng các đoàn thể cứu quốc, \"điều cốt yếu là không phải những hội viên phải hiểu chủ nghĩa cộng sản, mà điều cốt yếu hơn hết là họ có tinh thần cứu quốc và muốn tranh đấu cứu quốc\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q071",
+    "question": "Tại Hội nghị Ban Chấp hành Trung ương Đảng lần thứ 8 (10–19/5/1941), Trung ương Đảng đã bầu ai làm Tổng Bí thư?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Trường Chinh"
+      },
+      {
+        "id": "opt_2",
+        "text": "Lê Duẩn"
+      },
+      {
+        "id": "opt_3",
+        "text": "Nguyễn Văn Cừ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hà Huy Tập"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 210
+      }
+    ],
+    "explanation": "Tại Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng (5/1941) họp ở Cao Bằng dưới sự chủ trì của Nguyễn Ái Quốc, Trung ương đã bầu đồng chí Trường Chinh làm Tổng Bí thư của Đảng. Cần phân biệt các đời Tổng Bí thư thời kỳ 1930 – 1945: Trần Phú (1930 – 1931), Lê Hồng Phong (1935 – 1936), Hà Huy Tập (1936 – 1938), Nguyễn Văn Cừ (1938 – 1940) và Trường Chinh (từ tháng 5/1941); còn Lê Duẩn giữ chức Bí thư thứ nhất / Tổng Bí thư từ năm 1960.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "95",
+      "pdfPage": 43,
+      "pageImages": [
+        "/textbook_pages/p095.webp"
+      ],
+      "verbatimQuote": "Tháng 5/1941, Nguyễn Ái Quốc chủ trì Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng... Trung ương bầu đồng chí Trường Chinh làm Tổng Bí thư.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q072",
+    "question": "Nội dung nào sau đây nằm trong Cương lĩnh chính trị đầu tiên của Đảng?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đánh đổ đế quốc chủ nghĩa Pháp và bọn phong kiến, làm cho nước Nam hoàn toàn độc lập"
+      },
+      {
+        "id": "opt_2",
+        "text": "Làm cách mệnh tư sản dân quyền tiến lên CNXH, bỏ qua giai đoạn phát triển TBCN"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chỉ có giải phóng giai cấp vô sản thì mới giải phóng được Đông Dương và đưa Đông Dương đi lên CNXH"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đảng có vững cách mệnh mới thành công, cách mệnh có thành công thì nhân dân mới được tự do, đất nước được độc lập"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 211
+      }
+    ],
+    "explanation": "Cương lĩnh chính trị đầu tiên (2/1930) xác định nhiệm vụ chủ yếu trước mắt của cách mạng Việt Nam là: \"Đánh đổ đế quốc chủ nghĩa Pháp và bọn phong kiến, làm cho nước Nam được hoàn toàn độc lập\". Phương án B là nội dung bổ sung của Luận cương chính trị tháng 10/1930 (phạm vi \"Đông Dương\", bỏ qua TBCN lên CNXH); phương án C sai vì đề cao một chiều giai cấp và phạm vi Đông Dương; phương án D trích dẫn ý trong tác phẩm Đường Kách mệnh (1927), không phải nội dung của Cương lĩnh 2/1930.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.3",
+      "printedPage": "65",
+      "pdfPage": 28,
+      "pageImages": [
+        "/textbook_pages/p065.webp"
+      ],
+      "verbatimQuote": "Nhiệm vụ chủ yếu trước mắt của cách mạng Việt Nam được xác định là: \"Đánh đổ đế quốc chủ nghĩa Pháp và bọn phong kiến, làm cho nước Nam được hoàn toàn độc lập\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q073",
+    "question": "Đại hội đại biểu lần thứ nhất của Đảng họp tại đâu? Khi nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tháng 3/1935 tại Ma Cao (Trung Quốc)"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tháng 10/1930 tại Hương Cảng (Trung Quốc)"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tháng 02/1930 tại Hương Cảng (Trung Quốc)"
+      },
+      {
+        "id": "opt_4",
+        "text": "Tháng 5/1941 tại Pác Bó (Cao Bằng)"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [
+      "DH-I"
+    ],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 213
+      }
+    ],
+    "explanation": "Sau khi hệ thống tổ chức Đảng được phục hồi (đầu năm 1935), tháng 3/1935, Đại hội đại biểu lần thứ I của Đảng Cộng sản Đông Dương đã họp tại Ma Cao (Trung Quốc), đề ra ba nhiệm vụ trước mắt và bầu Lê Hồng Phong làm Tổng Bí thư. Cần phân biệt với ba sự kiện còn lại: tháng 2/1930 tại Hương Cảng là Hội nghị thành lập Đảng; tháng 10/1930 tại Hương Cảng là Hội nghị Trung ương lần thứ nhất thông qua Luận cương; tháng 5/1941 tại Pác Bó (Cao Bằng) là Hội nghị Trung ương lần thứ tám.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "82",
+      "pdfPage": 37,
+      "pageImages": [
+        "/textbook_pages/p082.webp"
+      ],
+      "verbatimQuote": "Tháng 3/1935, Đại hội đại biểu lần thứ I của Đảng họp ở Ma Cao (Trung Quốc), đề ra ba nhiệm vụ trước mắt: 1) Củng cố và phát triển Đảng; 2) Đẩy mạnh cuộc vận động tập hợp quần chúng; 3) Mở rộng tuyên truyền chống đế quốc, chống chiến tranh, ủng hộ Liên Xô và ủng hộ cách mạng Trung Quốc...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q074",
+    "question": "Lần đầu tiên nhân dân Việt Nam kỷ niệm Ngày Quốc tế Lao động vào năm nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "1930"
+      },
+      {
+        "id": "opt_2",
+        "text": "1941"
+      },
+      {
+        "id": "opt_3",
+        "text": "1945"
+      },
+      {
+        "id": "opt_4",
+        "text": "1931"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 214
+      }
+    ],
+    "explanation": "Ngay sau khi Đảng Cộng sản Việt Nam ra đời (2/1930), phong trào đấu tranh của công nông bùng lên mạnh mẽ. Từ tháng 5/1930, phong trào phát triển thành cao trào: ngày 1/5/1930, lần đầu tiên nhân dân Việt Nam kỷ niệm Ngày Quốc tế Lao động với hàng loạt cuộc bãi công của công nhân và biểu tình của nông dân khắp cả nước. Các mốc 1931, 1941, 1945 đều diễn ra sau sự kiện mở đầu cao trào năm 1930.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "72",
+      "pdfPage": 32,
+      "pageImages": [
+        "/textbook_pages/p072.webp"
+      ],
+      "verbatimQuote": "Từ tháng 5/1930, phong trào phát triển thành cao trào. Ngày 1/5/1930, nhân dân Việt Nam kỷ niệm Ngày Quốc tế Lao động với những hình thức đấu tranh phong phú.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q075",
+    "question": "Phong trào cách mạng 1930 – 1931 bị thực dân Pháp đàn áp khốc liệt từ khi nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cuối năm 1930"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đầu năm 1930"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đầu năm 1931"
+      },
+      {
+        "id": "opt_4",
+        "text": "Cuối năm 1931"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 215
+      }
+    ],
+    "explanation": "Sau khi chính quyền Xôviết Nghệ – Tĩnh ra đời vào tháng 9/1930 (đỉnh cao của phong trào 1930 – 1931), từ cuối năm 1930, thực dân Pháp tập trung mọi lực lượng tiến hành đàn áp khốc liệt, kết hợp khủng bố trắng bằng vũ lực với thủ đoạn chính trị buộc dân cày đầu thú, rước cờ vàng. Sang đầu năm 1931, hàng nghìn chiến sĩ cộng sản bị bắt hoặc hy sinh, đến tháng 4/1931 toàn bộ Ban Chấp hành Trung ương bị bắt. Vì vậy mốc bắt đầu đợt đàn áp khốc liệt quy mô lớn là cuối năm 1930.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "74",
+      "pdfPage": 33,
+      "pageImages": [
+        "/textbook_pages/p074.webp"
+      ],
+      "verbatimQuote": "Chính quyền Xôviết ra đời và là đỉnh cao của phong trào cách mạng. Từ cuối năm 1930, thực dân Pháp tập trung mọi lực lượng đàn áp khốc liệt, kết hợp thủ đoạn bạo lực với những thủ đoạn chính trị như cưỡng bức dân cày ra đầu thú, tổ chức rước cờ vàng, nhận thẻ quy thuận...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q076",
+    "question": "Sau 30 năm hoạt động cách mạng ở nước ngoài, lãnh tụ Nguyễn Ái Quốc đã trở về nước vào thời gian nào và làm việc ở đâu?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tháng 01/1941 – Pác Bó, Cao Bằng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tháng 02/1941 – Pác Bó, Cao Bằng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tháng 03/1941 – Pác Bó, Cao Bằng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Tháng 04/1941 – Pác Bó, Cao Bằng"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 216
+      }
+    ],
+    "explanation": "Ngày 28/1/1941 (tức mồng 2 Tết Tân Tỵ), sau 30 năm bôn ba tìm đường cứu nước và hoạt động ở nước ngoài (từ năm 1911), lãnh tụ Nguyễn Ái Quốc về đến Tổ quốc và dừng chân làm việc tại Pác Bó (tỉnh Cao Bằng) để trực tiếp chỉ đạo cách mạng Việt Nam. Mốc thời gian chính xác là tháng 01/1941, nên các phương án 02/1941, 03/1941, 04/1941 đều sai về tháng trở về nước.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "95",
+      "pdfPage": 43,
+      "pageImages": [
+        "/textbook_pages/p095.webp"
+      ],
+      "verbatimQuote": "Sau 30 năm hoạt động ở nước ngoài, ngày 28/1/1941, lãnh tụ Nguyễn Ái Quốc về nước và dừng chân ở Cao Bằng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q077",
+    "question": "Trong Tổng khởi nghĩa Cách mạng Tháng Tám năm 1945, nhân dân ta tại Thừa Thiên Huế đã giành được chính quyền vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "23/8/1945"
+      },
+      {
+        "id": "opt_2",
+        "text": "19/8/1945"
+      },
+      {
+        "id": "opt_3",
+        "text": "25/8/1945"
+      },
+      {
+        "id": "opt_4",
+        "text": "28/8/1945"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 217
+      }
+    ],
+    "explanation": "Trong Tổng khởi nghĩa Tháng Tám 1945, ngày 23/8/1945, Ủy ban khởi nghĩa Thừa Thiên Huế huy động quần chúng từ các huyện ngoại thành kết hợp với nhân dân nội thành Huế xuống đường biểu dương lực lượng, chiếm các công sở và giành chính quyền nhanh chóng, làm tê liệt hoàn toàn bộ máy chính quyền tay sai. Cần phân biệt ba mốc thắng lợi tại ba thành phố lớn: Hà Nội ngày 19/8/1945 (B), Huế ngày 23/8/1945 (A), và Sài Gòn ngày 25/8/1945 (C).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "115",
+      "pdfPage": 53,
+      "pageImages": [
+        "/textbook_pages/p115.webp"
+      ],
+      "verbatimQuote": "Ngày 23/8, Ủy ban khởi nghĩa Thừa Thiên Huế huy động quần chúng từ các huyện đã giành được chính quyền ở ngoại thành, kết hợp với nhân dân trong nội thành Huế xuống đường biểu dương lực lượng. Bộ máy chính quyền và quân đội Nhật hoàn toàn tê liệt. Quần chúng lần lượt chiếm các công sở không vấp phải sức kháng cự nào.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q078",
+    "question": "Trong Tổng khởi nghĩa Cách mạng Tháng Tám năm 1945, nhân dân ta tại Sài Gòn đã giành được chính quyền vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "25/8/1945"
+      },
+      {
+        "id": "opt_2",
+        "text": "19/8/1945"
+      },
+      {
+        "id": "opt_3",
+        "text": "23/8/1945"
+      },
+      {
+        "id": "opt_4",
+        "text": "28/8/1945"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 218
+      }
+    ],
+    "explanation": "Được tin Hà Nội (19/8) và Tân An giành chính quyền, đêm 24/8/1945 lực lượng khởi nghĩa các tỉnh xung quanh kéo về Sài Gòn và sáng 25/8/1945, hơn 1 triệu người biểu tình tuần hành thị uy, chiếm các công sở, giành chính quyền nhanh chóng tại Sài Gòn. Ba đô thị lớn giành chính quyền lần lượt là Hà Nội (19/8), Huế (23/8) và Sài Gòn (25/8), tạo hiệu ứng quyết định thắng lợi trên cả nước (cơ bản hoàn thành vào 28/8).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "115",
+      "pdfPage": 53,
+      "pageImages": [
+        "/textbook_pages/p115.webp"
+      ],
+      "verbatimQuote": "Đêm 24/8, các lực lượng khởi nghĩa với gậy tầm vông, giáo mác, từ các tỉnh xung quanh rầm rập kéo về Sài Gòn. Sáng 25/8, hơn 1 triệu người biểu tình tuần hành thị uy. Quân khởi nghĩa chiếm các công sở. Cuộc khởi nghĩa thành công nhanh chóng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q079",
+    "question": "Bản Chương trình hành động của Đảng Cộng sản Đông Dương được công bố khi nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "6/1932"
+      },
+      {
+        "id": "opt_2",
+        "text": "3/1932"
+      },
+      {
+        "id": "opt_3",
+        "text": "12/1931"
+      },
+      {
+        "id": "opt_4",
+        "text": "7/1931"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 219
+      }
+    ],
+    "explanation": "Thực hiện chỉ thị của Quốc tế Cộng sản nhằm khôi phục tổ chức Đảng và phong trào cách mạng sau đợt khủng bố trắng 1931, đồng chí Lê Hồng Phong cùng Ban Chỉ huy ở ngoài đã xây dựng và công bố bản \"Chương trình hành động của Đảng Cộng sản Đông Dương\" vào ngày 15/6/1932. Văn kiện vạch ra những nhiệm vụ đấu tranh trước mắt và chủ trương xây dựng lại tổ chức Đảng bí mật vững chắc. Các mốc 7/1931, 12/1931 và 3/1932 đều không phải thời điểm công bố chính thức (15/6/1932).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "81",
+      "pdfPage": 36,
+      "pageImages": [
+        "/textbook_pages/p081.webp"
+      ],
+      "verbatimQuote": "Chương trình hành động của Đảng Cộng sản Đông Dương (15/6/1932) vạch ra nhiệm vụ đấu tranh trước mắt để khôi phục hệ thống tổ chức của Đảng và phong trào cách mạng, đặc biệt cần phải \"gây dựng một đoàn thể bí mật, có kỷ luật nghiêm ngặt, cứng như sắt, vững như đồng, tức Đảng Cộng sản để hướng đạo quần chúng trên con đường giai cấp chiến đấu\".",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q080",
+    "question": "Văn kiện nào của Đảng nhấn mạnh vấn đề thổ địa là cái cốt của cách mạng tư sản dân quyền?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Luận cương chính trị của Đảng Cộng sản Đông Dương"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chính cương của Đảng Lao động Việt Nam"
+      },
+      {
+        "id": "opt_3",
+        "text": "Sơ thảo lịch sử phong trào cộng sản Đông Dương"
+      },
+      {
+        "id": "opt_4",
+        "text": "Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 220
+      }
+    ],
+    "explanation": "Trong Luận cương chính trị tháng 10/1930 của Đảng Cộng sản Đông Dương (do Trần Phú khởi thảo), bên cạnh xác định hai nhiệm vụ chiến lược là chống phong kiến và chống đế quốc, văn kiện đã nhấn mạnh nguyên văn: \"Vấn đề thổ địa là cái cốt của cách mạng tư sản dân quyền\", coi đó là cơ sở để Đảng giành quyền lãnh đạo dân cày. Chính cương Đảng Lao động Việt Nam (1951) thuộc thời kỳ kháng chiến chống Pháp; \"Sơ thảo lịch sử phong trào cộng sản Đông Dương\" (1933) là tác phẩm của Hà Huy Tập; còn Cương lĩnh chính trị đầu tiên (2/1930) đặt nhiệm vụ chống đế quốc lên hàng đầu.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "76",
+      "pdfPage": 34,
+      "pageImages": [
+        "/textbook_pages/p076.webp"
+      ],
+      "verbatimQuote": "Luận cương nhấn mạnh: \"Vấn đề thổ địa là cái cốt của cách mạng tư sản dân quyền\", là cơ sở để Đảng giành quyền lãnh đạo dân cày.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q081",
+    "question": "Hội nghị lần thứ nhất Ban Chấp hành Trung ương (tháng 10/1930) do ai chủ trì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Trần Phú"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hồ Chí Minh"
+      },
+      {
+        "id": "opt_3",
+        "text": "Lê Duẩn"
+      },
+      {
+        "id": "opt_4",
+        "text": "Trường Chinh"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 221
+      }
+    ],
+    "explanation": "Từ ngày 14 đến 31/10/1930, Ban Chấp hành Trung ương họp Hội nghị lần thứ nhất tại Hương Cảng (Hồng Kông, Trung Quốc) dưới sự chủ trì của đồng chí Trần Phú – người soạn thảo dự thảo Luận cương chính trị và được Hội nghị bầu làm Tổng Bí thư đầu tiên của Đảng. Lúc này Nguyễn Ái Quốc (Hồ Chí Minh) đang công tác cho Quốc tế Cộng sản, còn Trường Chinh và Lê Duẩn đảm nhận vai trò lãnh đạo cao nhất của Đảng ở các giai đoạn sau (1941 và 1960).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "75",
+      "pdfPage": 33,
+      "pageImages": [
+        "/textbook_pages/p075.webp"
+      ],
+      "verbatimQuote": "Từ ngày 14 đến ngày 31/10/1930, Ban Chấp hành Trung ương họp Hội nghị lần thứ nhất tại Hương Cảng tức Hồng Kông (Trung Quốc), quyết định đổi tên Đảng Cộng sản Việt Nam thành Đảng Cộng sản Đông Dương. Đồng chí Trần Phú được bầu làm Tổng Bí thư của Đảng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q082",
+    "question": "Ai là người soạn thảo bản Luận cương chính trị tháng 10/1930?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Trần Phú"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nguyễn Ái Quốc"
+      },
+      {
+        "id": "opt_3",
+        "text": "Lê Hồng Phong"
+      },
+      {
+        "id": "opt_4",
+        "text": "Trường Chinh"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 222
+      }
+    ],
+    "explanation": "Sau khi về nước hoạt động và được bổ sung vào Ban Chấp hành Trung ương lâm thời, đồng chí Trần Phú đã trực tiếp khởi thảo dự án \"Luận cương chính trị của Đảng Cộng sản Đông Dương\" để trình bày và được thông qua tại Hội nghị Trung ương lần thứ nhất (10/1930). Cần phân biệt rõ: Nguyễn Ái Quốc soạn thảo Cương lĩnh chính trị đầu tiên (2/1930); Trần Phú soạn thảo Luận cương chính trị (10/1930); Lê Hồng Phong chủ trì Chương trình hành động (1932) và Đại hội I (1935); Trường Chinh khởi thảo Đề cương về văn hóa Việt Nam (1943) và Chính cương Đảng Lao động Việt Nam (1951).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "75",
+      "pdfPage": 33,
+      "pageImages": [
+        "/textbook_pages/p075.webp"
+      ],
+      "verbatimQuote": "Từ ngày 14 đến ngày 31/10/1930, Ban Chấp hành Trung ương họp Hội nghị lần thứ nhất tại Hương Cảng tức Hồng Kông (Trung Quốc)... Đồng chí Trần Phú được bầu làm Tổng Bí thư của Đảng. Hội nghị thông qua Luận cương chính trị của Đảng Cộng sản Đông Dương...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q083",
+    "question": "Ai được bầu làm Tổng Bí thư đầu tiên của Đảng?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Trần Phú"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nguyễn Ái Quốc"
+      },
+      {
+        "id": "opt_3",
+        "text": "Lê Hồng Phong"
+      },
+      {
+        "id": "opt_4",
+        "text": "Trường Chinh"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 223
+      }
+    ],
+    "explanation": "Tại Hội nghị thành lập Đảng (2/1930) mới cử ra Ban Chấp hành Trung ương lâm thời (do Trịnh Đình Cửu phụ trách). Đến Hội nghị Ban Chấp hành Trung ương lần thứ nhất (10/1930) tại Hương Cảng, Đảng chính thức bầu đồng chí Trần Phú làm Tổng Bí thư đầu tiên của Đảng. Sau khi Trần Phú hy sinh (1931), các Tổng Bí thư kế tiếp lần lượt là Lê Hồng Phong (1935), Hà Huy Tập (1936), Nguyễn Văn Cừ (1938) và Trường Chinh (1941).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "75",
+      "pdfPage": 33,
+      "pageImages": [
+        "/textbook_pages/p075.webp"
+      ],
+      "verbatimQuote": "Từ ngày 14 đến ngày 31/10/1930, Ban Chấp hành Trung ương họp Hội nghị lần thứ nhất tại Hương Cảng tức Hồng Kông (Trung Quốc), quyết định đổi tên Đảng Cộng sản Việt Nam thành Đảng Cộng sản Đông Dương. Đồng chí Trần Phú được bầu làm Tổng Bí thư của Đảng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q084",
+    "question": "Tổ chức mặt trận đầu tiên nhằm tập hợp đoàn kết các giai cấp, tầng lớp dân tộc trong sự nghiệp giải phóng dân tộc là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hội Phản đế đồng minh"
+      },
+      {
+        "id": "opt_2",
+        "text": "Mặt trận Nhân dân phản đế Đông Dương"
+      },
+      {
+        "id": "opt_3",
+        "text": "Mặt trận Việt Minh"
+      },
+      {
+        "id": "opt_4",
+        "text": "Mặt trận Dân tộc Giải phóng miền Nam Việt Nam"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 224
+      }
+    ],
+    "explanation": "Sau Hội nghị Trung ương tháng 10/1930, ngày 18/11/1930, Ban Thường vụ Trung ương Đảng ban hành Chỉ thị về việc thành lập \"Hội Phản đế đồng minh\" – đây là tổ chức mặt trận dân tộc thống nhất đầu tiên do Đảng chủ trương thành lập nhằm tập hợp, đoàn kết các giai cấp, tầng lớp nhân dân chống đế quốc giải phóng dân tộc. Các mặt trận ở B (1936), C (1941) và D (1960) đều được thành lập ở những giai đoạn lịch sử về sau.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "78",
+      "pdfPage": 35,
+      "pageImages": [
+        "/textbook_pages/p078.webp"
+      ],
+      "verbatimQuote": "Ngày 18/11/1930, Thường vụ Trung ương Đảng ban hành Chỉ thị Về vấn đề thành lập \"Hội Phản đế đồng minh\", là tổ chức mặt trận đầu tiên để tập hợp, đoàn kết các giai cấp, tầng lớp dân tộc, khẳng định vai trò của nhân dân trong sự nghiệp giải phóng dân tộc.",
+      "status": "verified"
+    }
+  }
+]

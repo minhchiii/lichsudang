@@ -1,0 +1,573 @@
+{
+  "source": "at20_2025",
+  "source_dir": "Đề thi/Cuối kỳ 2025 - AT20/Trắc nghiệm 2025 AT20/",
+  "exam_title": "LỊCH SỬ ĐẢNG. A20C8D7. BỘ 1",
+  "total_questions": 40,
+  "note": "Số hóa trực tiếp từ 13 ảnh chụp màn hình. Không lấy radio button xanh thí sinh tích làm đáp án (source_marked_answer = null).",
+  "questions": [
+    {
+      "source": "at20_2025",
+      "number": 1,
+      "stem": "Lý do nào là quan trọng nhất để Đảng ta chủ trương khi thì tạm thời hòa hoãn với Tưởng để chống Pháp, khi thì hoà hoãn với Pháp để đuổi Tưởng?",
+      "options": [
+        { "label": "A", "text": "Tưởng có nhiều âm mưu chống phá cách mạng." },
+        { "label": "B", "text": "Thực dân Pháp được sự giúp đỡ, hậu thuẫn của Anh, quay trở lại xâm lược Việt Nam lần thứ hai." },
+        { "label": "C", "text": "Tưởng dùng bọn tay sai Việt quốc, Việt cách để phá cách mạng từ bên trong." },
+        { "label": "D", "text": "Chính quyền Việt Nam Dân chủ Cộng hòa còn non trẻ, không thể một lúc chống 2 kẻ thù mạnh" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 2,
+      "stem": "Đại hội Đảng toàn quốc lần thứ VIII (1996) đề ra mục tiêu “đưa nước ta cơ bản trở thành một nước công nghiệp” vào năm nào?",
+      "options": [
+        { "label": "A", "text": "Năm 2025" },
+        { "label": "B", "text": "Năm 2020" },
+        { "label": "C", "text": "Năm 2030" },
+        { "label": "D", "text": "Năm 2045" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 3,
+      "stem": "Mục tiêu đấu tranh được Đảng ta xác định trong giai đoạn 1939-1945 là:",
+      "options": [
+        { "label": "A", "text": "Chống chế độ phản động thuộc địa, chống phát xít, chống chiến tranh, đòi tự do, dân chủ, cơm áo, hòa bình" },
+        { "label": "B", "text": "Chống phát xít, chống chiến tranh, đánh đổ đế quốc tay sai, làm cho dân tộc được độc lập" },
+        { "label": "C", "text": "Đánh đổ đế quốc và tay sai, giải phóng các dân tộc Đông Dương làm cho Đông Dương hoàn toàn độc lập" },
+        { "label": "D", "text": "Chống đế quốc, phong kiến, mang lại độc lập cho dân tộc, ruộng đất cho người cày" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 4,
+      "stem": "Nguyên nhân cơ bản nhất quyết định sự thắng lợi cuộc kháng chiến chống thực dân Pháp (1945-1954)?",
+      "options": [
+        { "label": "A", "text": "Có hậu phương vững chắc và khối đoàn kết toàn dân." },
+        { "label": "B", "text": "Sự lãnh đạo sáng suốt của Đảng đứng đầu là Chủ tịch Hồ Chí Minh với đường lối chính trị, quân sự, kháng chiến đúng đắn." },
+        { "label": "C", "text": "Tình đoàn kết chiến đấu của nhân dân 3 nước Đông Dương và sự ủng hộ của nhân dân tiến bộ thế giới." },
+        { "label": "D", "text": "Dân tộc Việt Nam có truyền thống yêu nước, đấu tranh bất khuất kiên cường" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 5,
+      "stem": "Chiến lược phát triển khoa học và công nghệ, giáo dục và đào tạo đã được Đảng đề ra từ năm nào?",
+      "options": [
+        { "label": "A", "text": "1986" },
+        { "label": "B", "text": "1996" },
+        { "label": "C", "text": "2016" },
+        { "label": "D", "text": "2006" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 6,
+      "stem": "Chiến lược Chiến tranh cục bộ của đế quốc Mỹ ở miền Nam diễn ra trong thời gian nào?",
+      "options": [
+        { "label": "A", "text": "1960-1965" },
+        { "label": "B", "text": "1968-1973" },
+        { "label": "C", "text": "1965-1968" },
+        { "label": "D", "text": "1954-1960" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 7,
+      "stem": "Ý nghĩa lớn nhất của việc miền Bắc đánh bại chiến tranh phá hoại lần thứ nhất của đế quốc Mỹ là gì?",
+      "options": [
+        { "label": "A", "text": "Làm lung lay ý chí xâm lược của đế quốc Mỹ, bảo vệ vững chắc hậu phương lớn cho tiền tuyến lớn miền Nam" },
+        { "label": "B", "text": "Đánh bại âm mưu phá hoại miền Bắc của đế quốc Mỹ, thể hiện quyết tâm đánh thắng giặc Mỹ của quân dân ta." },
+        { "label": "C", "text": "Đánh bại âm mưu phá hoại miền Bắc của đế quốc Mỹ, miền Bắc tiếp tục làm nhiệm vụ của hậu phương lớn" },
+        { "label": "D", "text": "Làm lung lay ý chí xâm lược của đế quốc Mỹ, buộc Mỹ phải tuyên bố chấm dứt không điều kiện việc ném bom miền Bắc" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 8,
+      "stem": "Đại hội Đảng toàn quốc lần thứ hai diễn ra khi nào và ở đâu?",
+      "options": [
+        { "label": "A", "text": "03/1951, tại Chiêm Hóa, Tuyên Quang" },
+        { "label": "B", "text": "03/1951, tại Tân Trào, Tuyên Quang" },
+        { "label": "C", "text": "02/1951, tại Tân Trào, Tuyên Quang" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": true,
+      "repair_reasons": ["missing_option_D_offscreen"]
+    },
+    {
+      "source": "at20_2025",
+      "number": 9,
+      "stem": "Vì sao Đảng quyết định mở chiến dịch Biên giới 1950?",
+      "options": [
+        { "label": "A", "text": "Tiêu diệt một bộ phận sinh lực địch, khai thông biên giới, mở đường liên lạc quốc tế giữa Việt Nam và Trung Quốc với các nước dân chủ thế giới" },
+        { "label": "B", "text": "Tiêu diệt một bộ phận sinh lực địch, tạo điều kiện để thúc đẩy cuộc kháng chiến của Việt Nam tiến lên một bước." },
+        { "label": "C", "text": "Tiêu diệt một bộ phận sinh lực địch, khai thông biên giới Việt - Trung, mở rộng và củng cố căn cứ địa cách mạng" },
+        { "label": "D", "text": "Tiêu diệt một bộ phận sinh lực địch, tạo điều kiện để thúc đẩy cuộc kháng chiến, tiến tới đánh bại kế hoạch Rơve." }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 10,
+      "stem": "Bốn nhóm chính sách xã hội nào đã được khẳng định trong đường lối đổi mới toàn diện do đại hội VI đề ra?",
+      "options": [
+        { "label": "A", "text": "An sinh xã hội, kế hoạch hóa dân số, giải quyết việc làm cho người lao động; thực hiện công bằng xã hội, bảo đảm an toàn xã hội, khôi phục trật tự, kỷ cương trong mọi lĩnh vực xã hội; chăm lo đáp ứng các nhu cầu giáo dục, văn hóa, bảo vệ và tăng cường sức khỏe của nhân dân; xây dựng chính sách bảo trợ xã hội" },
+        { "label": "B", "text": "Kế hoạch hóa dân số, giải quyết việc làm cho người lao động; thực hiện công bằng xã hội trong từng bước phát triển, bảo đảm an toàn xã hội, khôi phục trật tự, kỷ cương trong mọi lĩnh vực xã hội; chăm lo đáp ứng các nhu cầu giáo dục, văn hóa, bảo vệ và tăng cường sức khỏe của nhân dân; xây dựng chính sách bảo trợ xã hội" },
+        { "label": "C", "text": "An sinh xã hội, giải quyết việc làm cho người lao động; thực hiện công bằng xã hội, bảo đảm an toàn xã hội, khôi phục trật tự, kỷ cương trong mọi lĩnh vực xã hội; chăm lo đáp ứng các nhu cầu giáo dục, văn hóa, bảo vệ và tăng cường sức khỏe của nhân dân; xây dựng chính sách bảo trợ xã hội" },
+        { "label": "D", "text": "Kế hoạch hóa dân số, giải quyết việc làm cho người lao động; thực hiện công bằng xã hội, bảo đảm an toàn xã hội, khôi phục trật tự, kỷ cương trong mọi lĩnh vực xã hội; chăm lo đáp ứng các nhu cầu giáo dục, văn hóa, bảo vệ và tăng cường sức khỏe của nhân dân; xây dựng chính sách bảo trợ xã hội" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 11,
+      "stem": "Ngay sau khi quyết định chọn chiến dịch Điện Biên Phủ là trận quyết chiến, chiến lược, ban đầu TW Đảng đã xác định phương châm:",
+      "options": [
+        { "label": "A", "text": "Đánh chắc tiến chắc" },
+        { "label": "B", "text": "Đánh nhanh thắng nhanh" },
+        { "label": "C", "text": "Đánh nhanh, thắng chắc" },
+        { "label": "D", "text": "Đánh chắc thắng chắc" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 12,
+      "stem": "Các bài giảng của Nguyễn Ái Quốc trong lớp đào tạo, bồi dưỡng cho những người Việt Nam yêu nước tại Quảng Châu được Hội Liên hiệp các dân tộc bị áp bức ở Á Đông xuất bản thành cuốn sách nào sau đây?",
+      "options": [
+        { "label": "A", "text": "Bản Yêu sách" },
+        { "label": "B", "text": "Đường Kách mệnh" },
+        { "label": "C", "text": "Thanh niên" },
+        { "label": "D", "text": "Sách lược vắn tắt của Đảng" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 13,
+      "stem": "Ý nghĩa cơ bản nhất của chiến thắng lịch sử Điện Biên Phủ 1954 là gì?",
+      "options": [
+        { "label": "A", "text": "Được ghi vào lịch sử dân tộc như một Bạch Đằng, một Chi Lăng, một Đống Đa của thế kỷ XX" },
+        { "label": "B", "text": "Cổ vũ các dân tộc bị áp bức đứng lên tự đấu tranh giải phóng mình" },
+        { "label": "C", "text": "Góp phần làm tan rã hệ thống thuộc địa của chủ nghĩa đế quốc" },
+        { "label": "D", "text": "Thắng lợi lớn nhất, oanh liệt nhất tiêu biểu cho tinh thần chiến đấu anh hùng, bất khuất của dân tộc Việt Nam" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 14,
+      "stem": "Phong trào nông dân Yên Thế (Bắc Giang) tiêu biểu cho khuynh hướng yêu nước theo hệ tư tưởng nào sau đây?",
+      "options": [
+        { "label": "A", "text": "Khuynh hướng phong kiến" },
+        { "label": "B", "text": "Khuynh hướng nông dân" },
+        { "label": "C", "text": "Khuynh hướng vô sản" },
+        { "label": "D", "text": "Khuynh hướng tư sản" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 15,
+      "stem": "Đường lối kháng chiến toàn diện của Việt Nam diễn ra trên các mặt trận: Quân sự, chính trị, kinh tế, ngoại giao. Vậy [mặt trận nào...]",
+      "options": [
+        { "label": "A", "text": "Chính trị." },
+        { "label": "B", "text": "Quân sự." },
+        { "label": "C", "text": "Ngoại giao" },
+        { "label": "D", "text": "Kinh tế." }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": true,
+      "repair_reasons": ["stem_clipped_after_vay"]
+    },
+    {
+      "source": "at20_2025",
+      "number": 16,
+      "stem": "Chọn cụm từ đúng điền vào dấu ba chấm để hoàn chỉnh câu nói sau: “Nước Việt Nam có quyền hưởng ________ và sự thật đã thành một nước tự do độc lập. Toàn thể Dân tộc Việt Nam quyết đem tất cả tinh thần lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy” (Tuyên ngôn Độc lập - Hồ Chí Minh)",
+      "options": [
+        { "label": "A", "text": "Độc lập, hòa bình và tự do" },
+        { "label": "B", "text": "Độc lập và tự do" },
+        { "label": "C", "text": "Tự do và độc lập" },
+        { "label": "D", "text": "Hòa bình, tự do và độc lập" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 17,
+      "stem": "Vì sao trong quá trình ra đi tìm đường cứu nước Nguyễn Ái Quốc lại lựa chọn cho Việt Nam con đường cách mạng vô sản?",
+      "options": [
+        { "label": "A", "text": "Vì đó là con đường giải phóng được dân tộc Việt Nam đang bị áp bức" },
+        { "label": "B", "text": "Vì đó là con đường giúp giai cấp nông dân của Việt Nam được giải phóng" },
+        { "label": "C", "text": "Vì đó là con đường giải phóng được dân tộc, giải phóng giai cấp và giải phóng con người" },
+        { "label": "D", "text": "Vì đó là con đường giúp nhân dân Việt Nam đánh đổ được thực dân Pháp, đánh đổ địa chủ, phong kiến" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 18,
+      "stem": "Đại hội đại biểu toàn quốc lần thứ IV của Đảng xác định nhiệm vụ trung tâm của cả thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+      "options": [
+        { "label": "A", "text": "Đẩy mạnh công nghiệp hóa xã hội chủ nghĩa" },
+        { "label": "B", "text": "Đẩy mạnh hiện đại hóa cộng sản chủ nghĩa" },
+        { "label": "C", "text": "Đẩy mạnh hiện đại hóa xã hội chủ nghĩa" },
+        { "label": "D", "text": "Đẩy mạnh công nghiệp hóa cộng sản chủ nghĩa" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 19,
+      "stem": "Khái quát cao những thành tựu của đất nước qua 35 năm đổi mới dưới sự lãnh đạo của Đảng, Văn kiện Đại hội đại biểu toàn quốc lần thứ XIII khẳng định nào dưới đây?",
+      "options": [
+        { "label": "A", "text": "Đất nước ta chưa bao giờ có được tiềm lực, vị thế, cơ đồ và uy tín quốc tế như ngày nay" },
+        { "label": "B", "text": "Đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay" },
+        { "label": "C", "text": "Đất nước ta chưa bao giờ có được uy tín, tiềm lực, vị thế và cơ đồ quốc tế như ngày nay" },
+        { "label": "D", "text": "Đất nước ta chưa bao giờ có được tiềm lực, cơ đồ, vị thế và uy tín quốc tế như ngày nay" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 20,
+      "stem": "Vì sao trong phong trào 1930-1931, Nghệ An - Hà Tĩnh là nơi phong trào diễn ra mạnh nhất?",
+      "options": [
+        { "label": "A", "text": "Là nơi có đội ngũ Đảng viên đông đảo nhất trong toàn quốc" },
+        { "label": "B", "text": "Là nơi có truyền thống đấu tranh anh hùng, có chi bộ Đảng hoạt động mạnh" },
+        { "label": "C", "text": "Là quê hương của chiến sĩ cộng sản kiên trung Nguyễn Ái Quốc" },
+        { "label": "D", "text": "Là địa phương bị thực dân Pháp khủng bố tàn khốc nhất" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 21,
+      "stem": "Một trong những bài học kinh nghiệm quý báu mà Cách mạng Tháng Tám 1945 thành công đã để lại cho Đảng và nhân dân ta là:",
+      "options": [
+        { "label": "A", "text": "Trên cơ sở khối liên minh công nông, cần khơi dậy tinh thần dân tộc trong mọi tầng lớp nhân dân, tập hợp mọi lực lượng yêu nước trong mặt trận dân tộc thống nhất rộng rãi. Mặt trận dân tộc thống nhất phản đế Đông Dương là một điển hình thành công của Đảng về huy động lực lượng toàn dân tộc vùng dậy trong cao trào kháng Nhật cứu nước, tiến lên tổng khởi nghĩa giành chính quyền" },
+        { "label": "B", "text": "Trong cách mạng thuộc địa, cách mạng ruộng đất là nhiệm vụ quan trọng hàng đầu, nhiệm vụ giải phóng dân tộc thì khó khăn [clipped] có cách làm và bước đi phù hợp với tình hình trong nước và quốc tế" },
+        { "label": "C", "text": "Nắm vững quan điểm bạo lực cách mạng, ra sức xây dựng lực lượng chính trị và lực lượng vũ trang, kết hợp đấu tranh chính trị với đấu tranh vũ trang, chiến tranh du kích cục bộ và khởi nghĩa từng phần..." },
+        { "label": "D", "text": "Giương cao ngọn cờ giải phóng dân tộc, giải quyết đúng đắn mối quan hệ giữa hai nhiệm vụ độc lập dân tộc và cách mạng ruộng đất" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": true,
+      "repair_reasons": ["option_B_edge_clipped"]
+    },
+    {
+      "source": "at20_2025",
+      "number": 22,
+      "stem": "Dự thảo Đề cương đường lối cách mạng Việt Nam ở miền Nam do đồng chí Lê Duẩn soạn thảo nêu rõ chế độ thống [trị của Mỹ - Diệm ở miền Nam] như thế nào?",
+      "options": [
+        { "label": "A", "text": "Dã man, tàn bạo, hiếu chiến" },
+        { "label": "B", "text": "Tàn bạo, phát xít, hiếu chiến" },
+        { "label": "C", "text": "Độc ác, tàn bạo, hiếu chiến" },
+        { "label": "D", "text": "Độc tài, phát xít, hiếu chiến" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": true,
+      "repair_reasons": ["stem_edge_clipped"]
+    },
+    {
+      "source": "at20_2025",
+      "number": 23,
+      "stem": "Nhiệm vụ hàng đầu của nhân dân ta trong quá trình kháng chiến chống thực dân Pháp là gì?",
+      "options": [
+        { "label": "A", "text": "Quét sạch ngoại xâm" },
+        { "label": "B", "text": "Thống nhất đất nước" },
+        { "label": "C", "text": "Chống đế quốc giành độc lập dân tộc" },
+        { "label": "D", "text": "Bài trừ nội phản" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 24,
+      "stem": "Vì sao Chính phủ Việt Nam Dân chủ Cộng hòa ký với Pháp bản Hiệp định sơ bộ 6-3-1946?",
+      "options": [
+        { "label": "A", "text": "Thực dân Pháp ồ ạt tấn công, tăng cường khiêu khích và lấn chiếm" },
+        { "label": "B", "text": "Tập trung đánh Tưởng, đuổi Tưởng về nước" },
+        { "label": "C", "text": "Tưởng rút quân về nước để đối phó với cách mạng Trung Quốc do Đảng Cộng sản Trung Quốc lãnh đạo" },
+        { "label": "D", "text": "Lực lượng còn yếu so với Pháp, tránh đụng độ nhiều kẻ thù một lúc." }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 25,
+      "stem": "Hội nghị nào của Ban Chấp hành Trung ương Đảng khoá II đã thông qua Nghị quyết về Đường lối cách mạng miền Nam?",
+      "options": [
+        { "label": "A", "text": "Hội nghị lần thứ 15" },
+        { "label": "B", "text": "Hội nghị lần thứ 12" },
+        { "label": "C", "text": "Hội nghị lần thứ 14" },
+        { "label": "D", "text": "Hội nghị lần thứ 16" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 26,
+      "stem": "Trong các điểm sau, chỉ ra điểm giống nhau giữa Cương lĩnh chính trị đầu tiên của Đảng và Luận cương chính trị tháng 10/1930?",
+      "options": [
+        { "label": "A", "text": "Chủ trương tập hợp lực lượng cách mạng Đông Dương" },
+        { "label": "B", "text": "Mâu thuẫn của xã hội Việt Nam và cách giải quyết mâu thuẫn" },
+        { "label": "C", "text": "Nhiệm vụ cách mạng Việt Nam và cách mạng Đông Dương" },
+        { "label": "D", "text": "Quan hệ giữa cách mạng Việt Nam với cách mạng thế giới" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 27,
+      "stem": "Thắng lợi này chứng minh sự trưởng thành của Quân đội nhân dân Việt Nam và cuộc kháng chiến từ thế phòng ngự sang thế tiến công, đó là ý nghĩa lịch sử của chiến dịch nào?",
+      "options": [
+        { "label": "A", "text": "Chiến dịch Điện Biên Phủ 1954" },
+        { "label": "B", "text": "Chiến dịch Biên giới 1950" },
+        { "label": "C", "text": "Chiến dịch Tây Bắc 1952" },
+        { "label": "D", "text": "Chiến dịch Việt Bắc 1947" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 28,
+      "stem": "Tại Đại hội đại biểu toàn quốc lần thứ VII, ai được bầu làm Tổng Bí thư của Đảng?",
+      "options": [
+        { "label": "A", "text": "Nguyễn Văn Linh" },
+        { "label": "B", "text": "Nông Đức Mạnh" },
+        { "label": "C", "text": "Đỗ Mười" },
+        { "label": "D", "text": "Lê Duẩn" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 29,
+      "stem": "Hội nghị nào được coi là bước đột phá thứ hai trong quá trình tìm tòi, đổi mới kinh tế của Đảng?",
+      "options": [
+        { "label": "A", "text": "Hội nghị Trung ương 7 (12/1984)" },
+        { "label": "B", "text": "Hội nghị Trung ương 6 (8/1979)" },
+        { "label": "C", "text": "Hội nghị Bộ Chính trị (8/1986)" },
+        { "label": "D", "text": "Hội nghị Trung ương 8 khóa V (6/1985)" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 30,
+      "stem": "Vì sao nói: Đảng Cộng sản Việt Nam ra đời tháng 2/1930, là một bước ngoặt vĩ đại của cách mạng Việt Nam?",
+      "options": [
+        { "label": "A", "text": "Vì từ đây, cách mạng Việt Nam sẽ đoàn kết với cách mạng thế giới và trở thành một bộ phận khăng khít của cách mạng thế giới" },
+        { "label": "B", "text": "Vì đây là sự chuẩn bị tất yếu đầu tiên có tính chất quyết định cho những bước phát triển nhảy vọt trong tiến trình lịch sử của dân tộc Việt Nam" },
+        { "label": "C", "text": "Vì đã chấm dứt tình trạng khủng hoảng về đường lối kéo dài mấy chục năm đầu thế kỷ XX và mở ra thời kỳ mới cho cách mạng Việt Nam" },
+        { "label": "D", "text": "Vì từ đây, giai cấp công nhân và nhân dân lao động Việt Nam sẽ tham gia một cách tự giác vào sự nghiệp đấu tranh cách mạng của [clipped]" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": true,
+      "repair_reasons": ["option_D_edge_clipped"]
+    },
+    {
+      "source": "at20_2025",
+      "number": 31,
+      "stem": "Đâu là đặc trưng tổng quát về mục tiêu xây dựng chủ nghĩa xã hội ở Việt Nam đã được bổ sung trong báo cáo chính trị của Đại hội VIII?",
+      "options": [
+        { "label": "A", "text": "Có nền văn hóa tiên tiến đậm đà bản sắc dân tộc" },
+        { "label": "B", "text": "Các dân tộc trong nước bình đẳng, đoàn kết và giúp đỡ lẫn nhau cùng tiến bộ" },
+        { "label": "C", "text": "Dân giàu, nước mạnh, xã hội công bằng, văn minh" },
+        { "label": "D", "text": "Do nhân dân lao động làm chủ" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": true,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 32,
+      "stem": "Cuộc binh biến Đô Lương (13/01/1941) tại huyện Đô Lương – Nghệ An do ai chỉ huy?",
+      "options": [
+        { "label": "A", "text": "Võ Văn Tần" },
+        { "label": "B", "text": "Nguyễn Văn Cừ" },
+        { "label": "C", "text": "Lê Hồng Phong" },
+        { "label": "D", "text": "Đội Cung" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 33,
+      "stem": "Giai cấp nào là giai cấp cơ bản trong xã hội phong kiến Việt Nam?",
+      "options": [
+        { "label": "A", "text": "Địa chủ và công nhân" },
+        { "label": "B", "text": "Tư sản và công nhân" },
+        { "label": "C", "text": "Địa chủ và nông dân" },
+        { "label": "D", "text": "Nông dân và công nhân" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 34,
+      "stem": "Tổ chức Đông Dương Cộng sản Đảng được thành lập vào thời gian nào?",
+      "options": [
+        { "label": "A", "text": "1/1930" },
+        { "label": "B", "text": "9/1929" },
+        { "label": "C", "text": "6/1929" },
+        { "label": "D", "text": "12/1929" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 35,
+      "stem": "Một trong những thành tựu to lớn mà Cách mạng Tháng Tám 1945 đã mang lại cho nhân dân Việt Nam là:",
+      "options": [
+        { "label": "A", "text": "Đưa nhân dân ta từ thân phận nô lệ lên địa vị người chủ Đông Dương" },
+        { "label": "B", "text": "Lập nên nhà nước của nhân dân đầu tiên ở khu vực Châu Á" },
+        { "label": "C", "text": "Chấm dứt sự tồn tại của chế độ quân chủ chuyên chế ngót bốn nghìn năm" },
+        { "label": "D", "text": "Đập tan xiềng xích nô lệ của chủ nghĩa đế quốc trong gần một thế kỷ" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 36,
+      "stem": "Đại hội XIII đã xác định ba mốc mục tiêu cụ thể trong định hướng phát triển đất nước, đó là:",
+      "options": [
+        { "label": "A", "text": "2025, 2030, 2045" },
+        { "label": "B", "text": "2025, 2035, 2055" },
+        { "label": "C", "text": "2025, 2030, 2035" },
+        { "label": "D", "text": "2030, 2040, 2050" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 37,
+      "stem": "Mặt trận Việt Minh được thành lập vào thời gian nào?",
+      "options": [
+        { "label": "A", "text": "19/5/1941" },
+        { "label": "B", "text": "10/5/1941" },
+        { "label": "C", "text": "14/8/1945" },
+        { "label": "D", "text": "16/8/1945" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 38,
+      "stem": "Nghị quyết hội nghị BCH trung ương Đảng tháng 11/1939 có ý nghĩa:",
+      "options": [
+        { "label": "A", "text": "hoàn chỉnh chuyển hướng chỉ đạo chiến lược cách mạng" },
+        { "label": "B", "text": "nhấn mạnh việc đặt nhiệm vụ giải phóng dân tộc lên hàng đầu." },
+        { "label": "C", "text": "mở đầu chuyển hướng chỉ đạo chiến lược cách mạng" },
+        { "label": "D", "text": "bổ sung làm rõ việc đặt nhiệm vụ giải phóng dân tộc lên hàng đầu." }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 39,
+      "stem": "Vì sao Đại hội lần II (1951) của Đảng đánh dấu một mốc quan trọng trong quá trình lãnh đạo và trưởng thành của Đảng?",
+      "options": [
+        { "label": "A", "text": "Đưa Đảng tiếp tục hoạt động cách mạng" },
+        { "label": "B", "text": "Đưa Đảng ra hoạt động công khai và đổi tên Đảng thành Đảng Lao động Việt Nam" },
+        { "label": "C", "text": "Đảng tiếp tục lãnh đạo cuộc kháng chiến" },
+        { "label": "D", "text": "Đảng đã hoạt động công khai" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    },
+    {
+      "source": "at20_2025",
+      "number": 40,
+      "stem": "Nguyên nhân của mọi nguyên nhân dẫn tới thất bại của các phong trào yêu nước Việt Nam cuối thế kỷ XIX đầu thế kỷ XX là:",
+      "options": [
+        { "label": "A", "text": "Không nhận thấy vai trò giai cấp lãnh đạo, mục tiêu cách mạng thiếu đúng đắn rõ ràng" },
+        { "label": "B", "text": "Do hạn chế bởi điều kiện lịch sử, các nhà yêu nước đương đại đó không nhận thấy tính chất thời đại thay đổi." },
+        { "label": "C", "text": "Thiếu một lý luận tiên phong soi đường, thiếu một đường lối cách mạng đúng đắn, thiếu một giai cấp tiên tiến lãnh đạo." },
+        { "label": "D", "text": "Các phong trào nổ ra tự phát, lẻ tẻ thiếu sự liên kết thống nhất tạo thành sức mạnh tổng hợp" }
+      ],
+      "source_marked_answer": null,
+      "edge_restored": false,
+      "needs_repair": false
+    }
+  ]
+}

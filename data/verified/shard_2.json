@@ -1,0 +1,3838 @@
+[
+  {
+    "id": "Q085",
+    "question": "Phong trào cách mạng 1930 - 1931 phát triển đến đỉnh cao tại địa phương nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nghệ An, Hà Tĩnh"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hà Tĩnh, Quảng Bình"
+      },
+      {
+        "id": "opt_3",
+        "text": "Thanh Hóa, Nghệ An"
+      },
+      {
+        "id": "opt_4",
+        "text": "Thanh Hóa, Hà Tĩnh"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 226
+      }
+    ],
+    "explanation": "Trong phong trào cách mạng 1930 - 1931, vùng nông thôn hai tỉnh Nghệ An và Hà Tĩnh nổ ra nhiều cuộc biểu tình quyết liệt của nông dân, làm tan rã bộ máy chính quyền đế quốc và tay sai ở nhiều nơi. Tại đây, các ủy ban tự quản theo kiểu Xôviết ra đời, đánh dấu đỉnh cao của cao trào cách mạng 1930 - 1931. Các tỉnh như Thanh Hóa hay Quảng Bình không phải là trung tâm Xôviết đỉnh cao như Nghệ - Tĩnh.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "73-74",
+      "pdfPage": 32,
+      "pageImages": [
+        "/textbook_pages/p073.webp",
+        "/textbook_pages/p074.webp"
+      ],
+      "verbatimQuote": "Ở vùng nông thôn hai tỉnh Nghệ An và Hà Tĩnh nổ ra nhiều cuộc biểu tình lớn của nông dân. Tháng 9/1930, phong trào cách mạng phát triển đến đỉnh cao với những hình thức đấu tranh ngày càng quyết liệt. Chính quyền Xôviết ra đời và là đỉnh cao của phong trào cách mạng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q086",
+    "question": "Tại Đại hội đại biểu toàn quốc lần thứ nhất của Đảng (3/1935), ai được bầu làm Tổng Bí thư?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Lê Hồng Phong"
+      },
+      {
+        "id": "opt_2",
+        "text": "Trần Phú"
+      },
+      {
+        "id": "opt_3",
+        "text": "Trường Chinh"
+      },
+      {
+        "id": "opt_4",
+        "text": "Lê Duẩn"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [
+      "DH-I"
+    ],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 227
+      }
+    ],
+    "explanation": "Tháng 3/1935, Đại hội đại biểu lần thứ I của Đảng họp tại Ma Cao (Trung Quốc) đã bầu Ban Chấp hành Trung ương do đồng chí Lê Hồng Phong làm Tổng Bí thư. Trần Phú là Tổng Bí thư đầu tiên được bầu tại Hội nghị Trung ương tháng 10/1930 và đã hy sinh năm 1931. Trường Chinh được bầu làm Tổng Bí thư tại Hội nghị Trung ương 8 (5/1941), còn Lê Duẩn giữ cương vị này từ Đại hội III (1960).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.1",
+      "printedPage": "82",
+      "pdfPage": 37,
+      "pageImages": [
+        "/textbook_pages/p082.webp"
+      ],
+      "verbatimQuote": "Tháng 3/1935, Đại hội đại biểu lần thứ I của Đảng họp ở Ma Cao (Trung Quốc)... Đại hội bầu Ban Chấp hành Trung ương do đồng chí Lê Hồng Phong làm Tổng Bí thư, bầu đoàn đại biểu đi dự Đại hội VII Quốc tế Cộng sản.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q087",
+    "question": "Mục tiêu cụ thể trước mắt của cách mạng thời kỳ 1936 - 1939 là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tự do, dân chủ, cơm áo và hòa bình"
+      },
+      {
+        "id": "opt_2",
+        "text": "Độc lập dân tộc"
+      },
+      {
+        "id": "opt_3",
+        "text": "Ruộng đất cho dân cày"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đông Dương độc lập"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 228
+      }
+    ],
+    "explanation": "Thực hiện chủ trương của Đại hội VII Quốc tế Cộng sản, Hội nghị Ban Chấp hành Trung ương Đảng tháng 7/1936 xác định nhiệm vụ trước mắt của thời kỳ 1936 - 1939 là chống phát xít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai, đòi tự do, dân chủ, cơm áo và hòa bình. Các khẩu hiệu chiến lược như độc lập dân tộc hay ruộng đất cho dân cày tạm gác lại để tập hợp mặt trận dân chủ rộng rãi.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.2",
+      "printedPage": "85",
+      "pdfPage": 38,
+      "pageImages": [
+        "/textbook_pages/p085.webp"
+      ],
+      "verbatimQuote": "Hội nghị xác định nhiệm vụ trước mắt là chống phátxít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai, đòi tự do, dân chủ, cơm áo và hòa bình;",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q088",
+    "question": "Đối tượng của cách mạng Việt Nam trong giai đoạn 1936 - 1939 là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Một bộ phận đế quốc xâm lược và tay sai"
+      },
+      {
+        "id": "opt_2",
+        "text": "Bọn đế quốc xâm lược và tay sai"
+      },
+      {
+        "id": "opt_3",
+        "text": "Địa chủ phong kiến và tay sai"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đế quốc, phong kiến và tay sai"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 229
+      }
+    ],
+    "explanation": "Trong cao trào dân chủ 1936 - 1939, Đảng chủ trương phân hóa kẻ thù, chưa đánh đổ toàn bộ đế quốc Pháp và phong kiến mà chĩa mũi nhọn vào kẻ thù nguy hiểm trước mắt là bọn phản động thuộc địa và tay sai (một bộ phận đế quốc xâm lược và tay sai). Khi Chiến tranh thế giới thứ hai bùng nổ (9/1939), đối tượng cách mạng mới chuyển sang đánh đổ toàn bộ đế quốc và tay sai để giải phóng dân tộc.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.2",
+      "printedPage": "85",
+      "pdfPage": 38,
+      "pageImages": [
+        "/textbook_pages/p085.webp"
+      ],
+      "verbatimQuote": "Hội nghị xác định nhiệm vụ trước mắt là chống phátxít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai, đòi tự do, dân chủ, cơm áo và hòa bình;",
+      "status": "verified"
+    },
+    "correctionNote": "Đề gốc bank-238 câu 229 bị lỗi OCR đảo năm thành '1939-1936'; đã chuẩn hóa thành '1936 - 1939' khớp bối cảnh và đáp án."
+  },
+  {
+    "id": "Q089",
+    "question": "Trong cao trào dân chủ 1936 - 1939, Đảng chủ trương tập hợp những lực lượng nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Mọi lực lượng dân tộc và một bộ phận người Pháp ở Đông Dương"
+      },
+      {
+        "id": "opt_2",
+        "text": "Công nhân và nông dân và một bộ phận người Việt ở nước ngoài"
+      },
+      {
+        "id": "opt_3",
+        "text": "Cả dân tộc Việt Nam và một bộ phận người Pháp phản đối Pháp xâm lược Đông Dương"
+      },
+      {
+        "id": "opt_4",
+        "text": "Công nhân, nông dân, tiểu tư sản, tư sản, địa chủ và người Việt Nam ở Pháp"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 230
+      }
+    ],
+    "explanation": "Trong giai đoạn 1936 - 1939, Đảng chủ trương lập mặt trận rộng rãi bao gồm mọi giai cấp, đảng phái, đoàn thể chính trị, tín ngưỡng tôn giáo khác nhau, các dân tộc ở Đông Dương và cả một bộ phận người Pháp tiến bộ ở Đông Dương chống phát xít. Các phương án khác thu hẹp lực lượng hoặc nêu sai mục tiêu đối với người Pháp trong giai đoạn đòi dân sinh, dân chủ này.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.2",
+      "printedPage": "85",
+      "pdfPage": 38,
+      "pageImages": [
+        "/textbook_pages/p085.webp"
+      ],
+      "verbatimQuote": "“lập Mặt trận nhân dân phản đế rộng rãi chính để bao gồm các giai cấp, các đảng phái, các đoàn thể chính trị và tín ngưỡng tôn giáo khác nhau, các dân tộc ở xứ Đông Dương để cùng nhau tranh đấu để đòi những điều dân chủ đơn sơ”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q090",
+    "question": "Hội nghị Ban Chấp hành Trung ương Đảng họp tháng 7/1936 chủ trương thành lập mặt trận nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Mặt trận nhân dân phản đế Đông Dương"
+      },
+      {
+        "id": "opt_2",
+        "text": "Mặt trận Dân chủ Đông Dương"
+      },
+      {
+        "id": "opt_3",
+        "text": "Mặt trận Dân tộc thống nhất phản đế Đông Dương"
+      },
+      {
+        "id": "opt_4",
+        "text": "Mặt trận Phản đế đồng minh Đông Dương"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 231
+      }
+    ],
+    "explanation": "Tại Hội nghị ngày 26/7/1936 ở Thượng Hải, Ban Chấp hành Trung ương Đảng chủ trương thành lập Mặt trận nhân dân phản đế rộng rãi (Mặt trận nhân dân phản đế Đông Dương). Đến Hội nghị Trung ương tháng 3/1938, mặt trận này mới được đổi tên thành Mặt trận Dân chủ Đông Dương; còn Mặt trận Dân tộc thống nhất phản đế Đông Dương được thành lập tại Hội nghị tháng 11/1939.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.2",
+      "printedPage": "85",
+      "pdfPage": 38,
+      "pageImages": [
+        "/textbook_pages/p085.webp"
+      ],
+      "verbatimQuote": "Ngày 26/7/1936, Ban Chấp hành Trung ương Đảng họp Hội nghị tại Thượng Hải (Trung Quốc)... “lập Mặt trận nhân dân phản đế rộng rãi chính để bao gồm các giai cấp, các đảng phái, các đoàn thể chính trị và tín ngưỡng tôn giáo khác nhau, các dân tộc ở xứ Đông Dương để cùng nhau tranh đấu để đòi những điều dân chủ đơn sơ”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q091",
+    "question": "Cho biết hình thức tổ chức và đấu tranh giai đoạn 1936 - 1939 là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Công khai, hợp pháp, nửa công khai, nửa hợp pháp"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nửa công khai, nửa hợp pháp"
+      },
+      {
+        "id": "opt_3",
+        "text": "Bí mật, bất hợp pháp"
+      },
+      {
+        "id": "opt_4",
+        "text": "Công khai, hợp pháp"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 232
+      }
+    ],
+    "explanation": "Tận dụng điều kiện thuận lợi khi Chính phủ Mặt trận nhân dân Pháp ban bố một số quyền tự do dân chủ, Hội nghị Trung ương tháng 7/1936 chủ trương chuyển từ hình thức bí mật, bất hợp pháp sang các hình thức tổ chức và đấu tranh công khai, hợp pháp, nửa công khai, nửa hợp pháp kết hợp với bí mật, bất hợp pháp. Các phương án còn lại đều thiếu phiến diện vì chỉ nêu một phần hình thức đấu tranh.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.2",
+      "printedPage": "85-86",
+      "pdfPage": 38,
+      "pageImages": [
+        "/textbook_pages/p085.webp",
+        "/textbook_pages/p086.webp"
+      ],
+      "verbatimQuote": "Hội nghị chủ trương chuyển hình thức tổ chức bí mật, không hợp pháp sang các hình thức tổ chức và đấu tranh công khai, nửa công khai, hợp pháp, nửa hợp pháp, kết hợp với bí mật, bất hợp pháp.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q092",
+    "question": "Trong thời kỳ 1936 - 1939, văn kiện nào của Trung ương Đảng đã nêu cao tinh thần đấu tranh, thẳng thắn phê phán quan điểm chưa đúng và bước đầu khắc phục hạn chế trong Luận cương chính trị của Đảng Cộng sản Đông Dương tháng 10/1930?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chung quanh vấn đề chiến sách mới"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tờrốtxky và phản cách mạng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Vấn đề dân cày"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chủ nghĩa Mácxít phổ thông"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 233
+      }
+    ],
+    "explanation": "Tháng 10/1936, Đảng công bố văn kiện 'Chung quanh vấn đề chiến sách mới', khẳng định cuộc dân tộc giải phóng không nhất định phải kết chặt với cuộc cách mạng điền địa, qua đó bước đầu khắc phục hạn chế của Luận cương tháng 10/1930. Các tác phẩm khác nhằm chống phái Tờrốtxkít (Hà Huy Tập, 1937), bàn về nông dân (Qua Ninh và Vân Đình, 1938) hoặc phổ biến lý luận Mác (Hải Triều, 1938).",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.2",
+      "printedPage": "86-87",
+      "pdfPage": 39,
+      "pageImages": [
+        "/textbook_pages/p086.webp",
+        "/textbook_pages/p087.webp"
+      ],
+      "verbatimQuote": "Trong văn kiện Chung quanh vấn đề chiến sách mới (10/1936), Đảng nêu quan điểm: “Cuộc dân tộc giải phóng không nhất định phải kết chặt với cuộc cách mạng điền địa...”. Với văn kiện này, Trung ương Đảng đã nêu cao tinh thần đấu tranh, thẳng thắn phê phán quan điểm chưa đúng và bước đầu khắc phục hạn chế trong Luận cương chính trị của Đảng Cộng sản Đông Dương tháng 10/1930.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q093",
+    "question": "Ai là người viết tác phẩm Tự chỉ trích?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nguyễn Văn Cừ"
+      },
+      {
+        "id": "opt_2",
+        "text": "Lê Hồng Phong"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hà Huy Tập"
+      },
+      {
+        "id": "opt_4",
+        "text": "Trường Chinh"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 235
+      }
+    ],
+    "explanation": "Năm 1939, Tổng Bí thư Nguyễn Văn Cừ xuất bản cuốn sách 'Tự chỉ trích', thẳng thắn chỉ rõ những sai lầm, khuyết điểm và bài học kinh nghiệm trong lãnh đạo, chỉ đạo của Đảng. Đây là tác phẩm lý luận - thực tiễn tiêu biểu về tự phê bình và phê bình để nâng cao năng lực lãnh đạo của Đảng. Hà Huy Tập viết 'Tờrốtxky và phản cách mạng', còn Trường Chinh cùng Võ Nguyên Giáp viết 'Vấn đề dân cày'.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.2",
+      "printedPage": "89",
+      "pdfPage": 40,
+      "pageImages": [
+        "/textbook_pages/p089.webp"
+      ],
+      "verbatimQuote": "Năm 1939, Tổng Bí thư Nguyễn Văn Cừ xuất bản cuốn sách Tự chỉ trích, thẳng thắn chỉ rõ những sai lầm, khuyết điểm, nêu rõ những bài học cần thiết trong lãnh đạo, chỉ đạo của Đảng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q094",
+    "question": "Tại Hội nghị Trung ương nào, Đảng đã bắt đầu có sự điều chỉnh chiến lược cách mạng, đưa nhân dân ta bước vào thời kỳ trực tiếp vận động giải phóng dân tộc?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hội nghị Ban Chấp hành Trung ương Đảng (11/1939)"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hội nghị Ban Chấp hành Trung ương Đảng (5/1941)"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hội nghị Ban Chấp hành Trung ương Đảng (1/1940)"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hội nghị Ban Chấp hành Trung ương Đảng (9/1937)"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 236
+      }
+    ],
+    "explanation": "Hội nghị Ban Chấp hành Trung ương Đảng tháng 11/1939 họp tại Bà Điểm (Hóc Môn, Gia Định) đã đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, đưa nhân dân bước vào thời kỳ trực tiếp vận động giải phóng dân tộc. Hội nghị Trung ương 8 (5/1941) là bước hoàn chỉnh chủ trương chuyển hướng chiến lược đã được mở đầu từ Hội nghị 11/1939. Hội nghị tháng 9/1937 thuộc giai đoạn Mặt trận Dân chủ, còn 1/1940 không phải mốc mở đầu chuyển hướng này.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "94",
+      "pdfPage": 43,
+      "pageImages": [
+        "/textbook_pages/p094.webp"
+      ],
+      "verbatimQuote": "Hội nghị Ban Chấp hành Trung ương Đảng tháng 11/1939 đã đáp ứng đúng yêu cầu khách quan của lịch sử, đưa nhân dân bước vào thời kỳ trực tiếp vận động giải phóng dân tộc.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q095",
+    "question": "Ai là người chủ trì Hội nghị Ban Chấp hành Trung ương lần thứ 8 (5/1941)?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nguyễn Ái Quốc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Trần Phú"
+      },
+      {
+        "id": "opt_3",
+        "text": "Nguyễn Văn Cừ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Phan Đăng Lưu"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 237
+      }
+    ],
+    "explanation": "Sau 30 năm hoạt động ở nước ngoài, ngày 28/1/1941 lãnh tụ Nguyễn Ái Quốc về nước ở Cao Bằng và đến tháng 5/1941 Người trực tiếp chủ trì Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng. Tại Hội nghị này, đồng chí Trường Chinh được bầu làm Tổng Bí thư. Trần Phú đã hy sinh từ năm 1931, còn Nguyễn Văn Cừ và Phan Đăng Lưu đã bị địch bắt trước đó.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "95",
+      "pdfPage": 43,
+      "pageImages": [
+        "/textbook_pages/p095.webp"
+      ],
+      "verbatimQuote": "Sau 30 năm hoạt động ở nước ngoài, ngày 28/1/1941, lãnh tụ Nguyễn Ái Quốc về nước và dừng chân ở Cao Bằng. Tháng 5/1941, Nguyễn Ái Quốc chủ trì Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q096",
+    "question": "Hội nghị Ban Chấp hành Trung ương Đảng lần thứ 8 (5/1941) họp ở đâu?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cao Bằng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Bắc Kạn"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tân Trào"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đình Bảng (Bắc Ninh)"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 238
+      }
+    ],
+    "explanation": "Sau khi về nước ngày 28/1/1941 và dừng chân ở Cao Bằng (Pác Bó, Hà Quảng), lãnh tụ Nguyễn Ái Quốc đã triệu tập và chủ trì Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng vào tháng 5/1941 tại đây. Đình Bảng (Bắc Ninh) là nơi họp Hội nghị cán bộ Trung ương tháng 11/1940, còn Tân Trào (Tuyên Quang) là nơi họp Hội nghị toàn quốc của Đảng tháng 8/1945.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "95",
+      "pdfPage": 43,
+      "pageImages": [
+        "/textbook_pages/p095.webp"
+      ],
+      "verbatimQuote": "Sau 30 năm hoạt động ở nước ngoài, ngày 28/1/1941, lãnh tụ Nguyễn Ái Quốc về nước và dừng chân ở Cao Bằng. Tháng 5/1941, Nguyễn Ái Quốc chủ trì Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q097",
+    "question": "Lý do nào là quan trọng nhất để Đảng ta chủ trương khi thì tạm thời hòa hoãn với Tưởng để chống Pháp, khi thì hòa hoãn với Pháp để đuổi Tưởng?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tưởng có nhiều âm mưu chống phá cách mạng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Thực dân Pháp được sự giúp đỡ, hậu thuẫn của Anh, quay trở lại xâm lược Việt Nam lần thứ hai"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tưởng dùng bọn tay sai Việt Quốc, Việt Cách để phá cách mạng từ bên trong"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chính quyền Việt Nam Dân chủ Cộng hòa còn non trẻ, không thể một lúc chống 2 kẻ thù mạnh"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 1
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 18
+      }
+    ],
+    "explanation": "Sau Cách mạng Tháng Tám, chính quyền cách mạng còn rất non trẻ, thực lực chưa đủ mạnh để cùng lúc đối đầu trực tiếp với cả Pháp ở miền Nam và 20 vạn quân Tưởng ở miền Bắc. Do đó, Đảng thực hiện sách lược phân hóa kẻ thù, tránh đối đầu hai kẻ thù mạnh cùng lúc (Chỉ thị Tình hình và chủ trương ngày 3/3/1946). Ba phương án còn lại chỉ nêu biểu hiện hoặc hành động cụ thể của từng kẻ thù chứ chưa phản ánh nguyên nhân chiến lược cốt lõi.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1",
+      "printedPage": "140",
+      "pdfPage": 66,
+      "pageImages": [
+        "/textbook_pages/p140.webp"
+      ],
+      "verbatimQuote": "Chính phủ và nhân dân Việt Nam đứng trước một tình thế vô cùng nguy hiểm, phải cùng lúc đối mặt trực tiếp với hai kẻ thù xâm lược to lớn là Pháp và Tưởng, trong khi thực lực cách mạng vẫn còn non yếu.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q098",
+    "question": "Nguyên nhân cơ bản nhất quyết định sự thắng lợi của cuộc kháng chiến chống thực dân Pháp (1945 - 1954) là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Có hậu phương vững chắc và khối đoàn kết toàn dân"
+      },
+      {
+        "id": "opt_2",
+        "text": "Sự lãnh đạo sáng suốt của Đảng đứng đầu là Chủ tịch Hồ Chí Minh với đường lối chính trị, quân sự, kháng chiến đúng đắn"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tình đoàn kết chiến đấu của nhân dân 3 nước Đông Dương và sự ủng hộ của nhân dân tiến bộ thế giới"
+      },
+      {
+        "id": "opt_4",
+        "text": "Dân tộc Việt Nam có truyền thống yêu nước, đấu tranh bất khuất kiên cường"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 4
+      }
+    ],
+    "explanation": "Trong các nhân tố tạo nên thắng lợi của cuộc kháng chiến chống Pháp (1945 - 1954), sự lãnh đạo đúng đắn, sáng suốt của Đảng đứng đầu là Chủ tịch Hồ Chí Minh với đường lối kháng chiến toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính giữ vai trò quyết định hàng đầu. Các yếu tố như hậu phương, truyền thống yêu nước hay đoàn kết quốc tế đều rất quan trọng nhưng phải thông qua đường lối lãnh đạo của Đảng mới phát huy thành sức mạnh chiến thắng.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.4",
+      "printedPage": "176",
+      "pdfPage": 84,
+      "pageImages": [
+        "/textbook_pages/p176.webp"
+      ],
+      "verbatimQuote": "Thắng lợi của cuộc kháng chiến ghi nhận sự phát triển và thành công trong lãnh đạo, chỉ đạo chiến tranh giải phóng dân tộc của Đảng Lao động Việt Nam và để lại nhiều bài học kinh nghiệm quý báu. Một là, đề ra đường lối đúng đắn, sáng tạo, phù hợp với thực tiễn lịch sử của cuộc kháng chiến ngay từ những ngày đầu.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q099",
+    "question": "Chiến lược Chiến tranh cục bộ của đế quốc Mỹ ở miền Nam diễn ra trong thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "1960 - 1965"
+      },
+      {
+        "id": "opt_2",
+        "text": "1968 - 1973"
+      },
+      {
+        "id": "opt_3",
+        "text": "1965 - 1968"
+      },
+      {
+        "id": "opt_4",
+        "text": "1954 - 1960"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 6
+      }
+    ],
+    "explanation": "Sau khi chiến lược 'Chiến tranh đặc biệt' bị phá sản đầu năm 1965, chính quyền Mỹ đưa quân chiến đấu trực tiếp vào miền Nam (từ 8/3/1965) tiến hành chiến lược 'Chiến tranh cục bộ' trong giai đoạn 1965 - 1968, đến cuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968 thì bị phá sản. Các mốc 1954 - 1960, 1960 - 1965 và 1968 - 1973 lần lượt tương ứng với chiến tranh một phía (đơn phương), Chiến tranh đặc biệt và Việt Nam hóa chiến tranh.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "209",
+      "pdfPage": 100,
+      "pageImages": [
+        "/textbook_pages/p209.webp"
+      ],
+      "verbatimQuote": "Xây dựng hậu phương, chống chiến tranh phá hoại của đế quốc Mỹ ở miền Bắc; giữ vững thế chiến lược tiến công, đánh bại chiến lược “Chiến tranh cục bộ” của đế quốc Mỹ (1965 - 1968).",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q100",
+    "question": "Ý nghĩa lớn nhất của việc miền Bắc đánh bại chiến tranh phá hoại lần thứ nhất của đế quốc Mỹ là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Làm lung lay ý chí xâm lược của đế quốc Mỹ, bảo vệ vững chắc hậu phương lớn cho tiền tuyến lớn miền Nam"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đánh bại âm mưu phá hoại miền Bắc của đế quốc Mỹ, thể hiện quyết tâm đánh thắng giặc Mỹ của quân dân ta"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đánh bại âm mưu phá hoại miền Bắc của đế quốc Mỹ, miền Bắc tiếp tục làm nhiệm vụ của hậu phương lớn"
+      },
+      {
+        "id": "opt_4",
+        "text": "Làm lung lay ý chí xâm lược của đế quốc Mỹ, buộc Mỹ phải tuyên bố chấm dứt không điều kiện việc ném bom miền Bắc"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 7
+      }
+    ],
+    "explanation": "Mục tiêu chiến tranh phá hoại miền Bắc của Mỹ là làm suy yếu miền Bắc và cắt đứt chi viện cho miền Nam; việc miền Bắc đánh thắng đã làm lung lay ý chí xâm lược của Mỹ và bảo vệ vững chắc hậu phương lớn xã hội chủ nghĩa để chi viện đắc lực cho tiền tuyến lớn miền Nam. Phương án buộc Mỹ ngừng ném bom không điều kiện (1/11/1968) là kết quả tổng hợp của thất bại ở cả hai miền Nam - Bắc, còn các phương án còn lại chưa nêu bật đủ tầm chiến lược gắn kết hậu phương - tiền tuyến.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "212-213",
+      "pdfPage": 102,
+      "pageImages": [
+        "/textbook_pages/p212.webp",
+        "/textbook_pages/p213.webp"
+      ],
+      "verbatimQuote": "Sau bốn năm thực hiện chuyển hướng xây dựng và phát triển kinh tế, hậu phương lớn miền Bắc đã đạt được những thành tích đáng tự hào trên các mặt chính trị, kinh tế, văn hóa, xã hội, chi viện tiền tuyến lớn miền Nam. Nhiệm vụ chi viện tiền tuyến được hoàn thành xuất sắc, góp phần cùng quân dân miền Nam đánh bại chiến lược “Chiến tranh cục bộ” của đế quốc Mỹ.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q101",
+    "question": "Đại hội Đảng toàn quốc lần thứ hai diễn ra khi nào và ở đâu?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "03/1951, tại Chiêm Hóa, Tuyên Quang"
+      },
+      {
+        "id": "opt_2",
+        "text": "03/1951, tại Tân Trào, Tuyên Quang"
+      },
+      {
+        "id": "opt_3",
+        "text": "02/1951, tại Tân Trào, Tuyên Quang"
+      },
+      {
+        "id": "opt_4",
+        "text": "02/1951, tại Chiêm Hóa, Tuyên Quang"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [
+      "DH-II"
+    ],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 8
+      }
+    ],
+    "explanation": "Đại hội đại biểu toàn quốc lần thứ II của Đảng họp từ ngày 11 đến ngày 19/2/1951 tại xã Vinh Quang (nay là Kim Bình), huyện Chiêm Hóa, tỉnh Tuyên Quang. Cần tránh nhầm với tháng 3/1951 hoặc địa danh Tân Trào (Sơn Dương, Tuyên Quang — nơi diễn ra Hội nghị toàn quốc của Đảng và Quốc dân Đại hội tháng 8/1945).",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "160",
+      "pdfPage": 76,
+      "pageImages": [
+        "/textbook_pages/p160.webp"
+      ],
+      "verbatimQuote": "Đại hội đại biểu lần thứ II của Đảng họp từ ngày 11 đến ngày 19/2/1951, tại xã Vinh Quang (nay là Kim Bình), huyện Chiêm Hóa, tỉnh Tuyên Quang.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q102",
+    "question": "Vì sao Đảng quyết định mở chiến dịch Biên giới 1950?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tiêu diệt một bộ phận sinh lực địch, khai thông biên giới, mở đường liên lạc quốc tế giữa Việt Nam và Trung Quốc với các nước dân chủ thế giới"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tiêu diệt một bộ phận sinh lực địch, tạo điều kiện để thúc đẩy cuộc kháng chiến của Việt Nam tiến lên một bước"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tiêu diệt một bộ phận sinh lực địch, khai thông biên giới Việt - Trung, mở rộng và củng cố căn cứ địa cách mạng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Tiêu diệt một bộ phận sinh lực địch, tạo điều kiện để thúc đẩy cuộc kháng chiến, tiến tới đánh bại kế hoạch Rơve"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 9
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 25
+      }
+    ],
+    "explanation": "Tháng 6/1950, Ban Thường vụ Trung ương Đảng quyết định mở Chiến dịch Biên giới thu đông 1950 nhằm tiêu diệt một bộ phận quan trọng sinh lực địch, mở rộng căn cứ địa Việt Bắc và khai thông đường liên lạc quốc tế với Trung Quốc và các nước xã hội chủ nghĩa (phá thế bị bao vây). Phương án một nêu đầy đủ nhất ba mục tiêu chiến lược cốt lõi là tiêu diệt sinh lực địch, khai thông biên giới và mở rộng quan hệ quốc tế.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "159-160",
+      "pdfPage": 75,
+      "pageImages": [
+        "/textbook_pages/p159.webp",
+        "/textbook_pages/p160.webp"
+      ],
+      "verbatimQuote": "Tháng 6/1950, Ban Thường vụ Trung ương Đảng quyết định mở Chiến dịch Biên giới thu đông 1950, tiến công địch dọc tuyến biên giới Việt - Trung thuộc 2 tỉnh Cao Bằng và Lạng Sơn, nhằm tiêu diệt một bộ phận quan trọng sinh lực địch, mở rộng căn cứ địa Việt Bắc, tạo hành lang rộng mở quan hệ thông thương với Trung Quốc và các nước xã hội chủ nghĩa, tạo điều kiện thúc đẩy cuộc kháng chiến phát triển lên giai đoạn mới.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q103",
+    "question": "Ngay sau khi quyết định chọn chiến dịch Điện Biên Phủ là trận quyết chiến chiến lược, ban đầu Trung ương Đảng đã xác định phương châm nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đánh chắc tiến chắc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đánh nhanh thắng nhanh"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đánh nhanh, thắng chắc"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đánh chắc thắng chắc"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 11
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 7
+      }
+    ],
+    "explanation": "Khi mới chuẩn bị chiến dịch Điện Biên Phủ cuối năm 1953 - đầu tháng 1/1954, kế hoạch tác chiến ban đầu dự kiến theo phương châm 'Đánh nhanh thắng nhanh'. Tuy nhiên, trước khi nổ súng, Đại tướng Võ Nguyên Giáp đã phân tích tương quan lực lượng thực tế và quyết định chuyển sang phương châm 'Đánh chắc, tiến chắc', 'đánh chắc thắng' và được Trung ương phê chuẩn, bảo đảm thắng lợi quyết định ngày 7/5/1954.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "171-172",
+      "pdfPage": 81,
+      "pageImages": [
+        "/textbook_pages/p171.webp",
+        "/textbook_pages/p172.webp"
+      ],
+      "verbatimQuote": "Với phương châm “đánh chắc, tiến chắc”, “đánh chắc thắng”, ngày 13/3/1954, quân ta nổ súng tấn công địch ở phân khu phía bắc trung tâm Mường Thanh, mở màn Chiến dịch Điện Biên Phủ.",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 (tr. 171-172) chỉ nêu phương châm thực tế khi nổ súng là 'đánh chắc, tiến chắc', 'đánh chắc thắng', không trình bày chi tiết phương án 'đánh nhanh, thắng nhanh' ban đầu trước ngày 26/1/1954."
+    }
+  },
+  {
+    "id": "Q104",
+    "question": "Ý nghĩa cơ bản nhất của chiến thắng lịch sử Điện Biên Phủ 1954 là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Được ghi vào lịch sử dân tộc như một Bạch Đằng, một Chi Lăng, một Đống Đa của thế kỷ XX"
+      },
+      {
+        "id": "opt_2",
+        "text": "Cổ vũ các dân tộc bị áp bức đứng lên tự đấu tranh giải phóng mình"
+      },
+      {
+        "id": "opt_3",
+        "text": "Góp phần làm tan rã hệ thống thuộc địa của chủ nghĩa đế quốc"
+      },
+      {
+        "id": "opt_4",
+        "text": "Thắng lợi lớn nhất, oanh liệt nhất tiêu biểu cho tinh thần chiến đấu anh hùng, bất khuất của dân tộc Việt Nam"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 13
+      }
+    ],
+    "explanation": "Chiến thắng Điện Biên Phủ năm 1954 là thắng lợi quân sự lớn nhất, oanh liệt nhất trong cuộc kháng chiến chống Pháp, tiêu biểu cho ý chí, khát vọng độc lập tự do và tinh thần chiến đấu anh hùng, bất khuất của dân tộc Việt Nam. Hai phương án về cổ vũ các dân tộc bị áp bức và làm tan rã hệ thống thuộc địa là ý nghĩa quốc tế, còn ví với Bạch Đằng, Chi Lăng, Đống Đa là hình ảnh so sánh lịch sử của thắng lợi này.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "172",
+      "pdfPage": 82,
+      "pageImages": [
+        "/textbook_pages/p172.webp"
+      ],
+      "verbatimQuote": "Chiến thắng vĩ đại ở Điện Biên Phủ là thắng lợi của ý chí và khát vọng độc lập, tự do của nhân dân Việt Nam mà nòng cốt là lực lượng Quân đội nhân dân anh hùng. Thắng lợi ở Điện Biên Phủ là \"thiên sử vàng của dân tộc Việt Nam\", được ghi nhận là một chiến công vĩ đại của dân tộc Việt Nam trong thế kỷ XX",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q105",
+    "question": "Đường lối kháng chiến toàn diện của Việt Nam diễn ra trên các mặt trận: quân sự, chính trị, kinh tế, ngoại giao. Vậy mặt trận nào giữ vai trò mũi nhọn, mang tính quyết định?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chính trị"
+      },
+      {
+        "id": "opt_2",
+        "text": "Quân sự"
+      },
+      {
+        "id": "opt_3",
+        "text": "Ngoại giao"
+      },
+      {
+        "id": "opt_4",
+        "text": "Kinh tế"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 15
+      }
+    ],
+    "explanation": "Trong đường lối kháng chiến toàn diện chống thực dân Pháp, Đảng chủ trương đánh địch trên mọi lĩnh vực quân sự, chính trị, kinh tế, văn hóa, tư tưởng, ngoại giao; trong đó mặt trận quân sự, đấu tranh vũ trang giữ vai trò mũi nhọn, mang tính quyết định. Chính trị, kinh tế và ngoại giao phối hợp chặt chẽ tạo hậu thuẫn và chuyển hóa thắng lợi quân sự thành thắng lợi chính trị - pháp lý.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "150",
+      "pdfPage": 71,
+      "pageImages": [
+        "/textbook_pages/p150.webp"
+      ],
+      "verbatimQuote": "Kháng chiến toàn diện là đánh địch trên mọi lĩnh vực, mọi mặt trận không chỉ bằng quân sự mà cả về chính trị, kinh tế, văn hóa, tư tưởng, ngoại giao, trong đó mặt trận quân sự, đấu tranh vũ trang giữ vai trò mũi nhọn, mang tính quyết định.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q106",
+    "question": "Dự thảo Đề cương đường lối cách mạng Việt Nam ở miền Nam do đồng chí Lê Duẩn soạn thảo nêu rõ chế độ thống trị của Mỹ - Diệm ở miền Nam như thế nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Dã man, tàn bạo, hiếu chiến"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tàn bạo, phát xít, hiếu chiến"
+      },
+      {
+        "id": "opt_3",
+        "text": "Độc ác, tàn bạo, hiếu chiến"
+      },
+      {
+        "id": "opt_4",
+        "text": "Độc tài, phát xít, hiếu chiến"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 22
+      }
+    ],
+    "explanation": "Tháng 8/1956, đồng chí Lê Duẩn dự thảo 'Đề cương đường lối cách mạng Việt Nam ở miền Nam', chỉ rõ chế độ thống trị của Mỹ - Diệm ở miền Nam là một chế độ độc tài, phát xít, hiếu chiến và khẳng định nhân dân miền Nam chỉ có con đường cách mạng. Các phương án còn lại đều thay đổi tính từ gốc 'độc tài, phátxít, hiếu chiến' thành 'dã man', 'tàn bạo' hoặc 'độc ác'.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "189",
+      "pdfPage": 90,
+      "pageImages": [
+        "/textbook_pages/p189.webp"
+      ],
+      "verbatimQuote": "Tháng 8/1956, đồng chí Lê Duẩn đã dự thảo Đề cương đường lối cách mạng Việt Nam ở miền Nam, nêu rõ chế độ thống trị của Mỹ - Diệm ở miền Nam là một chế độ độc tài, phátxít, hiếu chiến.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q107",
+    "question": "Nhiệm vụ hàng đầu của nhân dân ta trong quá trình kháng chiến chống thực dân Pháp là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Quét sạch ngoại xâm"
+      },
+      {
+        "id": "opt_2",
+        "text": "Thống nhất đất nước"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chống đế quốc giành độc lập dân tộc"
+      },
+      {
+        "id": "opt_4",
+        "text": "Bài trừ nội phản"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 23
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 173
+      }
+    ],
+    "explanation": "Trong suốt cuộc kháng chiến chống thực dân Pháp, Đảng xác định mâu thuẫn chủ yếu là giữa dân tộc ta với chủ nghĩa đế quốc xâm lược, nên nhiệm vụ hàng đầu là tập trung đánh đuổi đế quốc xâm lược để giành độc lập dân tộc và thống nhất đất nước. Các nhiệm vụ như bài trừ nội phản hay thống nhất đất nước đều phục tùng hoặc gắn với nhiệm vụ chống đế quốc giải phóng dân tộc.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "162-163",
+      "pdfPage": 77,
+      "pageImages": [
+        "/textbook_pages/p162.webp",
+        "/textbook_pages/p163.webp"
+      ],
+      "verbatimQuote": "Nhiệm vụ của cách mạng Việt Nam là: “đánh đuổi bọn đế quốc xâm lược, giành độc lập và thống nhất thật sự cho dân tộc...”. Những nhiệm vụ đó có mối quan hệ khăng khít với nhau, nhưng nhiệm vụ chính lúc này là tập trung đấu tranh chống xâm lược, hoàn thành công cuộc giải phóng dân tộc.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q108",
+    "question": "Vì sao Chính phủ Việt Nam Dân chủ Cộng hòa ký với Pháp bản Hiệp định Sơ bộ ngày 6/3/1946?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Thực dân Pháp ồ ạt tấn công, tăng cường khiêu khích và lấn chiếm"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tập trung đánh Tưởng, đuổi Tưởng về nước"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tưởng rút quân về nước để đối phó với cách mạng Trung Quốc do Đảng Cộng sản Trung Quốc lãnh đạo"
+      },
+      {
+        "id": "opt_4",
+        "text": "Lực lượng còn yếu so với Pháp, tránh đụng độ nhiều kẻ thù một lúc"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 24
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 20
+      }
+    ],
+    "explanation": "Sau Hiệp ước Hoa - Pháp (28/2/1946), nước ta đứng trước nguy cơ phải cùng lúc đối đầu với cả Pháp và 20 vạn quân Tưởng trong khi thực lực cách mạng còn non yếu. Vì vậy, Đảng và Chủ tịch Hồ Chí Minh chủ trương hòa hoãn với Pháp bằng Hiệp định Sơ bộ (6/3/1946) để tránh đụng độ nhiều kẻ thù cùng lúc, đẩy nhanh quân Tưởng về nước và có thời gian chuẩn bị lực lượng.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1",
+      "printedPage": "140",
+      "pdfPage": 66,
+      "pageImages": [
+        "/textbook_pages/p140.webp"
+      ],
+      "verbatimQuote": "Chính phủ và nhân dân Việt Nam đứng trước một tình thế vô cùng nguy hiểm, phải cùng lúc đối mặt trực tiếp với hai kẻ thù xâm lược to lớn là Pháp và Tưởng, trong khi thực lực cách mạng vẫn còn non yếu... và chủ trương tạm thời “dàn hòa với Pháp”... thúc đẩy nhanh quân Tưởng về nước, bớt đi một kẻ thù nguy hiểm.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q109",
+    "question": "Hội nghị nào của Ban Chấp hành Trung ương Đảng khóa II đã thông qua Nghị quyết về Đường lối cách mạng miền Nam?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hội nghị lần thứ 15"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hội nghị lần thứ 12"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hội nghị lần thứ 14"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hội nghị lần thứ 16"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 25
+      }
+    ],
+    "explanation": "Tháng 1/1959, Hội nghị lần thứ 15 (mở rộng) Ban Chấp hành Trung ương Đảng khóa II đã thông qua Nghị quyết về tình hình và đường lối cách mạng miền Nam, khẳng định con đường bạo lực cách mạng kết hợp đấu tranh chính trị với đấu tranh vũ trang, mở đường cho phong trào Đồng khởi. Các Hội nghị Trung ương 12, 14 và 16 khóa II bàn về xây dựng quân đội, cải tạo xã hội chủ nghĩa và hợp tác hóa nông nghiệp ở miền Bắc.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "191",
+      "pdfPage": 91,
+      "pageImages": [
+        "/textbook_pages/p191.webp"
+      ],
+      "verbatimQuote": "Tháng 1/1959, Hội nghị Trung ương 15 (mở rộng) đã ra nghị quyết về tình hình cách mạng miền Nam với tinh thần cơ bản là tiếp tục cuộc cách mạng dân tộc dân chủ nhân dân, sử dụng bạo lực cách mạng với hai lực lượng chính trị và vũ trang... Nghị quyết 15 đã vạch rõ phương hướng tiến lên cho cách mạng miền Nam",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q110",
+    "question": "Thắng lợi nào chứng minh sự trưởng thành của Quân đội nhân dân Việt Nam và đưa cuộc kháng chiến từ thế phòng ngự sang thế tiến công?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chiến dịch Điện Biên Phủ 1954"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chiến dịch Biên giới 1950"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chiến dịch Tây Bắc 1952"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chiến dịch Việt Bắc 1947"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 27
+      }
+    ],
+    "explanation": "Chiến dịch Biên giới thu đông 1950 là chiến dịch quân sự lớn đầu tiên do quân ta chủ động tiến công, kết thúc thời kỳ chiến đấu trong vòng vây và chuyển cuộc kháng chiến sang giai đoạn tiến công chiến lược. Chiến dịch Việt Bắc 1947 là chiến dịch phản công phá cuộc tiến công của Pháp, Tây Bắc 1952 phát triển thế tiến công sau Biên giới, còn Điện Biên Phủ 1954 là trận quyết chiến kết thúc thắng lợi cuộc kháng chiến.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "160",
+      "pdfPage": 76,
+      "pageImages": [
+        "/textbook_pages/p160.webp"
+      ],
+      "verbatimQuote": "Đây là chiến dịch quân sự lớn, quan trọng đầu tiên do quân ta chủ động tấn công... “đạt được mục tiêu diệt địch, kết thúc thời kỳ chiến đấu trong vòng vây”. Chiến thắng này đã mở ra cục diện mới, đưa cuộc kháng chiến chuyển sang giai đoạn phát triển cao hơn.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q111",
+    "question": "Vì sao Đại hội lần II (1951) của Đảng đánh dấu một mốc quan trọng trong quá trình lãnh đạo và trưởng thành của Đảng?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đưa Đảng tiếp tục hoạt động cách mạng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đưa Đảng ra hoạt động công khai và đổi tên Đảng thành Đảng Lao động Việt Nam"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đảng tiếp tục lãnh đạo cuộc kháng chiến"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đảng đã hoạt động công khai"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [
+      "DH-II"
+    ],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 39
+      }
+    ],
+    "explanation": "Từ tháng 11/1945, Đảng phải rút vào hoạt động bí mật; đến Đại hội đại biểu lần thứ II (2/1951), Đảng quyết định tách ra thành lập đảng riêng ở mỗi nước Đông Dương và ở Việt Nam Đảng ra hoạt động công khai, lấy tên là Đảng Lao động Việt Nam. Phương án cuối chỉ nêu chung chung việc hoạt động công khai, thiếu ý quyết định lịch sử là đổi tên thành Đảng Lao động Việt Nam.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "161",
+      "pdfPage": 76,
+      "pageImages": [
+        "/textbook_pages/p161.webp"
+      ],
+      "verbatimQuote": "Đại hội quyết định: Do nhu cầu kháng chiến, giai cấp công nhân và nhân dân mỗi nước Việt Nam, Lào, Campuchia cần có một đảng riêng. Ở Việt Nam, Đảng ra hoạt động công khai, lấy tên là Đảng Lao động Việt Nam.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q112",
+    "question": "Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được ký khi nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "20/7/1954"
+      },
+      {
+        "id": "opt_2",
+        "text": "22/12/1954"
+      },
+      {
+        "id": "opt_3",
+        "text": "27/2/1972"
+      },
+      {
+        "id": "opt_4",
+        "text": "27/1/1973"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 36
+      }
+    ],
+    "explanation": "Sau gần 5 năm đàm phán và thắng lợi vang dội của trận 'Điện Biên Phủ trên không' cuối năm 1972, ngày 27/1/1973 Hiệp định về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam đã được ký kết tại Paris. Ngày 20-21/7/1954 là mốc ký Hiệp định Giơnevơ kết thúc kháng chiến chống Pháp, còn 22/12 và 27/2/1972 không phải ngày ký Hiệp định Paris.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "227",
+      "pdfPage": 109,
+      "pageImages": [
+        "/textbook_pages/p227.webp"
+      ],
+      "verbatimQuote": "Cuộc đấu tranh ngoại giao trên bàn Hội nghị Pari đã kéo dài 4 năm 8 tháng 14 ngày... và kết thúc vào ngày 27/1/1973 với việc ký kết “Hiệp định về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q113",
+    "question": "Trong cuộc kháng chiến chống thực dân Pháp, Đảng đã xác định phương châm tiến hành kháng chiến là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Toàn dân, toàn diện, lâu dài, dựa vào quốc tế là chính"
+      },
+      {
+        "id": "opt_2",
+        "text": "Toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính"
+      },
+      {
+        "id": "opt_3",
+        "text": "Toàn dân, toàn diện, trực diện, dựa vào sức mình là chính"
+      },
+      {
+        "id": "opt_4",
+        "text": "Tất cả đều sai"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 38
+      }
+    ],
+    "explanation": "Đường lối kháng chiến chống thực dân Pháp được Đảng xác định trong các văn kiện giai đoạn 1945 - 1947 có nội dung cơ bản là tiến hành chiến tranh nhân dân: toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính. Cần phân biệt với chi tiết sai ở các phương án nhiễu như 'dựa vào quốc tế là chính' hay 'trực diện'.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "149",
+      "pdfPage": 70,
+      "pageImages": [
+        "/textbook_pages/p149.webp"
+      ],
+      "verbatimQuote": "Nội dung cơ bản của đường lối là: dựa trên sức mạnh toàn dân, tiến hành kháng chiến toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q114",
+    "question": "Hội nghị Trung ương lần thứ 11 (3/1965) và 12 (12/1965) đã đưa ra quyết tâm và mục tiêu chiến lược của cách mạng Việt Nam là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Xây dựng chủ nghĩa xã hội trên phạm vi cả nước"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đánh đuổi đế quốc Mỹ và bọn phản động tay sai"
+      },
+      {
+        "id": "opt_3",
+        "text": "Kiên quyết đánh bại cuộc chiến tranh xâm lược của đế quốc Mỹ trong bất kỳ tình huống nào để bảo vệ miền Bắc, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước, tiến tới thực hiện hòa bình thống nhất nước nhà"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đánh đuổi đế quốc Mỹ, tiêu diệt ngụy quyền phản động và phong kiến tay sai"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 39
+      }
+    ],
+    "explanation": "Trước việc Mỹ mở rộng chiến tranh cục bộ vào miền Nam và đánh phá miền Bắc năm 1965, Hội nghị Trung ương 11 (3/1965) và 12 (12/1965) đã phát động kháng chiến chống Mỹ trên phạm vi toàn quốc, nêu quyết tâm đánh bại chiến tranh xâm lược của Mỹ để bảo vệ miền Bắc, giải phóng miền Nam, tiến tới hòa bình thống nhất nước nhà. Phương án xây dựng CNXH trên cả nước thuộc giai đoạn sau năm 1975, còn hai phương án kia không phản ánh đầy đủ nhiệm vụ ở cả hai miền.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "206-207",
+      "pdfPage": 99,
+      "pageImages": [
+        "/textbook_pages/p206.webp",
+        "/textbook_pages/p207.webp"
+      ],
+      "verbatimQuote": "Hội nghị lần thứ 11 (3/1965) và Hội nghị lần thứ 12 (12/1965) của Ban Chấp hành Trung ương Đảng đã phát động cuộc kháng chiến chống Mỹ, cứu nước trên phạm vi toàn quốc và hạ quyết tâm chiến lược: “Động viên lực lượng của cả nước, kiên quyết đánh bại cuộc chiến tranh xâm lược của đế quốc Mỹ trong bất cứ tình huống nào, để bảo vệ miền Bắc, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước, tiến tới thực hiện hoà bình thống nhất nước nhà”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q115",
+    "question": "Đường lối toàn quốc kháng chiến chống thực dân Pháp xâm lược của Đảng đã xác định triển vọng của cuộc kháng chiến là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cuộc kháng chiến sẽ giành thắng lợi rực rỡ, thực dân Pháp sẽ đầu hàng không điều kiện"
+      },
+      {
+        "id": "opt_2",
+        "text": "Cuộc kháng chiến sẽ gặp nhiều khó khăn và thu được ít thắng lợi"
+      },
+      {
+        "id": "opt_3",
+        "text": "Kháng chiến thắng lợi và xây dựng thành công chủ nghĩa cộng sản"
+      },
+      {
+        "id": "opt_4",
+        "text": "Dù lâu dài, gian khổ, khó khăn nhưng nhất định thắng lợi"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 40
+      }
+    ],
+    "explanation": "Trong đường lối kháng chiến toàn quốc (thể hiện rõ qua tác phẩm 'Kháng chiến nhất định thắng lợi' của Trường Chinh và các văn kiện 1946 - 1947), Đảng khẳng định cuộc kháng chiến phải trải qua nhiều chặng đường trường kỳ, gian khổ nhưng thắng từng bước và nhất định đi đến thắng lợi cuối cùng. Các phương án nói Pháp đầu hàng không điều kiện ngay, thu được ít thắng lợi hay tiến thẳng lên chủ nghĩa cộng sản đều sai lệch với đường lối thực tiễn của Đảng.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "150-151",
+      "pdfPage": 71,
+      "pageImages": [
+        "/textbook_pages/p150.webp",
+        "/textbook_pages/p151.webp"
+      ],
+      "verbatimQuote": "tác phẩm Kháng chiến nhất định thắng lợi của đồng chí Trường Chinh (8/1947)... Kháng chiến lâu dài nhưng không có nghĩa là kéo dài vô thời hạn mà phải luôn tranh thủ, chớp thời cơ thúc đẩy cuộc kháng chiến có bước nhảy vọt về chất, thắng từng bước để đi đến thắng lợi cuối cùng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q116",
+    "question": "Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa được thông qua vào ngày tháng năm nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "09/11/1946"
+      },
+      {
+        "id": "opt_2",
+        "text": "08/11/1946"
+      },
+      {
+        "id": "opt_3",
+        "text": "10/11/1946"
+      },
+      {
+        "id": "opt_4",
+        "text": "11/11/1946"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 16
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 188
+      }
+    ],
+    "explanation": "Tại kỳ họp thứ 2 Quốc hội khóa I, ngày 9/11/1946, Quốc hội đã thông qua bản Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa (Hiến pháp năm 1946), do Chủ tịch Hồ Chí Minh làm Trưởng ban soạn thảo. Các ngày 8, 10 và 11/11/1946 là các phương án nhiễu gần ngày để kiểm tra độ chính xác mốc thời gian.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1",
+      "printedPage": "135",
+      "pdfPage": 63,
+      "pageImages": [
+        "/textbook_pages/p135.webp"
+      ],
+      "verbatimQuote": "Tại kỳ họp thứ 2, ngày 9/11/1946, Quốc hội đã thông qua bản Hiến pháp đầu tiên của Nhà nước Việt Nam Dân chủ Cộng hòa (Hiến pháp năm 1946).",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q117",
+    "question": "Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "19/12/1946"
+      },
+      {
+        "id": "opt_2",
+        "text": "18/12/1946"
+      },
+      {
+        "id": "opt_3",
+        "text": "17/12/1946"
+      },
+      {
+        "id": "opt_4",
+        "text": "20/12/1946"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 17
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 190
+      }
+    ],
+    "explanation": "Trước hành động bội ước và tối hậu thư ngày 18/12/1946 của thực dân Pháp, ngày 19/12/1946 Chủ tịch Hồ Chí Minh ra 'Lời kêu gọi toàn quốc kháng chiến' và tối cùng ngày cuộc kháng chiến toàn quốc bùng nổ ở Hà Nội. Ngày 18/12/1946 là ngày họp Hội nghị Ban Thường vụ Trung ương Đảng mở rộng tại Vạn Phúc (Hà Đông) quyết định phát động kháng chiến.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "147",
+      "pdfPage": 69,
+      "pageImages": [
+        "/textbook_pages/p147.webp"
+      ],
+      "verbatimQuote": "Ngày 19/12/1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến, khẳng định quyết tâm sắt đá của nhân dân ta quyết kháng chiến đến cùng để bảo vệ nền độc lập, tự do:",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q118",
+    "question": "Hiệp định Sơ bộ ngày 06/3/1946 giữa ta và Pháp nêu rõ: “Chính phủ Pháp công nhận Việt Nam là một...”.",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "...quốc gia tự do, có chính phủ, nghị viện, tài chính và quân đội riêng nằm trong Liên bang Đông Dương thuộc khối Liên hiệp Pháp"
+      },
+      {
+        "id": "opt_2",
+        "text": "...quốc gia độc lập, có chính phủ, nghị viện, tài chính và quân đội riêng nằm trong Liên bang Đông Dương thuộc khối Liên hiệp Pháp"
+      },
+      {
+        "id": "opt_3",
+        "text": "...quốc gia dân chủ, có chính phủ, nghị viện, tài chính và quân đội riêng nằm trong Liên bang Đông Dương thuộc khối Liên hiệp Pháp"
+      },
+      {
+        "id": "opt_4",
+        "text": "...quốc gia duy nhất, có chính phủ, nghị viện, tài chính và quân đội riêng nằm trong Liên bang Đông Dương thuộc khối Liên hiệp Pháp"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 19
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 179
+      }
+    ],
+    "explanation": "Trong Hiệp định Sơ bộ ký ngày 6/3/1946 giữa Chủ tịch Hồ Chí Minh và J. Xanhtơny, Chính phủ Pháp công nhận Việt Nam là một 'quốc gia tự do', có chính phủ, nghị viện, tài chính và quân đội riêng nằm trong Liên bang Đông Dương thuộc khối Liên hiệp Pháp. Cần chú ý phân biệt chính xác từ 'tự do' trong văn bản Hiệp định với các từ nhiễu như 'độc lập', 'dân chủ' hay 'duy nhất'.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1",
+      "printedPage": "141",
+      "pdfPage": 66,
+      "pageImages": [
+        "/textbook_pages/p141.webp"
+      ],
+      "verbatimQuote": "Hiệp định sơ bộ nêu rõ: Chính phủ Pháp công nhận Việt Nam là một quốc gia tự do, có chính phủ, nghị viện, tài chính và quân đội riêng nằm trong Liên bang Đông Dương thuộc khối Liên hiệp Pháp;",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q119",
+    "question": "Để phá thế bao vây cô lập, phát triển lực lượng và giành thế chủ động, tháng 6/1950, lần đầu tiên Trung ương Đảng đã chủ trương mở cuộc tiến công quy mô lớn với chiến dịch nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chiến dịch Biên giới"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chiến dịch Hòa Bình"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chiến dịch Điện Biên Phủ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chiến dịch Việt Bắc"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 20
+      }
+    ],
+    "explanation": "Tháng 6/1950, Ban Thường vụ Trung ương Đảng quyết định mở Chiến dịch Biên giới thu đông 1950 dọc tuyến Cao Bằng - Lạng Sơn nhằm phá vòng vây cô lập, mở thông liên lạc quốc tế và giành quyền chủ động chiến lược. Chiến dịch Việt Bắc diễn ra thu đông 1947 (phản công), Hòa Bình diễn ra từ 12/1951 và Điện Biên Phủ diễn ra năm 1954.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "159-160",
+      "pdfPage": 75,
+      "pageImages": [
+        "/textbook_pages/p159.webp",
+        "/textbook_pages/p160.webp"
+      ],
+      "verbatimQuote": "Tháng 6/1950, Ban Thường vụ Trung ương Đảng quyết định mở Chiến dịch Biên giới thu đông 1950... Đây là chiến dịch quân sự lớn, quan trọng đầu tiên do quân ta chủ động tấn công... “đạt được mục tiêu diệt địch, kết thúc thời kỳ chiến đấu trong vòng vây”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q120",
+    "question": "Sau ngày tuyên bố độc lập, Chính phủ lâm thời Việt Nam Dân chủ Cộng hòa đã xác định nhiệm vụ cấp bách cần giải quyết là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Diệt giặc đói, giặc dốt và giặc ngoại xâm"
+      },
+      {
+        "id": "opt_2",
+        "text": "Diệt giặc đói và giặc ngoại xâm"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chống ngoại xâm và nội phản"
+      },
+      {
+        "id": "opt_4",
+        "text": "Phát triển kinh tế xã hội 5 năm giai đoạn 1945 - 1950"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 21
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 50
+      }
+    ],
+    "explanation": "Ngay trong phiên họp đầu tiên ngày 3/9/1945 do Chủ tịch Hồ Chí Minh chủ trì, Chính phủ lâm thời đã xác định ba nhiệm vụ lớn cấp bách trước mắt là: diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm. Phương án chỉ có giặc đói và ngoại xâm bị thiếu giặc dốt, còn kế hoạch 5 năm thuộc giai đoạn sau Đại hội III (1961 - 1965).",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1",
+      "printedPage": "131",
+      "pdfPage": 61,
+      "pageImages": [
+        "/textbook_pages/p131.webp"
+      ],
+      "verbatimQuote": "Ngày 3/9/1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của Chủ tịch Hồ Chí Minh đã xác định ngay nhiệm vụ lớn trước mắt là: diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q121",
+    "question": "Để đàn áp phong trào cách mạng, Mỹ - Diệm đã ra bộ luật nào vào năm 1959?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Luật 10/59"
+      },
+      {
+        "id": "opt_2",
+        "text": "Luật 9/59"
+      },
+      {
+        "id": "opt_3",
+        "text": "Luật 10/76"
+      },
+      {
+        "id": "opt_4",
+        "text": "Luật 9/76"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 22
+      }
+    ],
+    "explanation": "Tháng 5/1959, chính quyền Ngô Đình Diệm ban hành Luật 10/59, đặt cộng sản ngoài vòng pháp luật và lập các Tòa án quân sự đặc biệt để xét xử và bắn giết tại chỗ những người yêu nước bằng súng đạn và máy chém. Các ký hiệu 9/59, 10/76 hay 9/76 đều không đúng lịch sử.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "190",
+      "pdfPage": 91,
+      "pageImages": [
+        "/textbook_pages/p190.webp"
+      ],
+      "verbatimQuote": "Tháng 3/1959, chính quyền Ngô Đình Diệm tuyên bố “đặt miền Nam trong tình trạng chiến tranh”. Với Luật 10/59, địch dùng Tòa án quân sự đặc biệt để đưa những người bị bắt ra xét xử và bắn giết tại chỗ.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q122",
+    "question": "Tại sao sau Hiệp định Paris 1973 về Việt Nam, tương quan lực lượng ở miền Nam thay đổi có lợi cho cách mạng?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Mỹ và đồng minh của Mỹ rút khỏi miền Nam"
+      },
+      {
+        "id": "opt_2",
+        "text": "Vùng giải phóng được mở rộng và phát triển về mọi mặt"
+      },
+      {
+        "id": "opt_3",
+        "text": "Miền Nam có hai chính quyền, hai quân đội, hai vùng kiểm soát"
+      },
+      {
+        "id": "opt_4",
+        "text": "Miền Bắc đã chi viện cho miền Nam một khối lượng lớn về nhân lực và vật lực"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 23
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 46
+      }
+    ],
+    "explanation": "Thắng lợi có tính chất bước ngoặt của Hiệp định Paris (27/1/1973) là buộc Mỹ và quân đồng minh chư hầu phải rút hết quân ra khỏi miền Nam Việt Nam, làm thay đổi căn bản so sánh lực lượng có lợi cho cách mạng ('đánh cho Mỹ cút' để tiến lên 'đánh cho ngụy nhào'). Các yếu tố khác là thực trạng chiến trường hoặc kết quả quá trình chi viện trước và sau đó chứ không phải nguyên nhân trực tiếp từ điều khoản Hiệp định.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "228",
+      "pdfPage": 110,
+      "pageImages": [
+        "/textbook_pages/p228.webp"
+      ],
+      "verbatimQuote": "Nhân dân ta đã đạt được mục tiêu quan trọng hàng đầu là đè bẹp ý chí xâm lược của đế quốc Mỹ, buộc Mỹ phải chấm dứt chiến tranh, rút hết quân viễn chinh và quân chư hầu ra khỏi miền Nam Việt Nam. Đây là cơ hội lớn cho sự nghiệp cách mạng của nhân dân ta đi tới thắng lợi hoàn toàn, từ “đánh cho Mỹ cút” tiến lên “đánh cho ngụy nhào”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q123",
+    "question": "Sau chiến thắng Phước Long, Bộ Chính trị đã bổ sung và hoàn chỉnh kế hoạch giải phóng miền Nam như thế nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nếu thời cơ đến vào đầu hoặc cuối năm 1975 thì lập tức giải phóng miền Nam trong năm 1975"
+      },
+      {
+        "id": "opt_2",
+        "text": "Giải phóng hoàn toàn miền Nam vào đầu năm 1975"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tiến hành tổng tiến công và nổi dậy giải phóng miền Nam trong năm 1976"
+      },
+      {
+        "id": "opt_4",
+        "text": "Nếu thời cơ đến thì lập tức giải phóng toàn miền Nam trong hai năm 1975 - 1976"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 25
+      }
+    ],
+    "explanation": "Chiến thắng Phước Long (6/1/1975) chứng tỏ quân chủ lực ta đã mạnh hơn hẳn quân ngụy và Mỹ không thể quay lại can thiệp. Trên cơ sở đó, bên cạnh kế hoạch cơ bản giải phóng miền Nam trong hai năm 1975 - 1976, Bộ Chính trị dự kiến bổ sung: nếu thời cơ đến vào đầu hoặc cuối năm 1975 thì lập tức giải phóng miền Nam ngay trong năm 1975.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "231",
+      "pdfPage": 111,
+      "pageImages": [
+        "/textbook_pages/p231.webp"
+      ],
+      "verbatimQuote": "Bộ Chính trị đề ra quyết tâm chiến lược giải phóng miền Nam trong hai năm 1975 - 1976... Bộ Chính trị còn dự kiến, nếu thời cơ đến vào đầu hoặc cuối năm 1975 thì lập tức giải phóng miền Nam ngay trong năm 1975.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q124",
+    "question": "Lựa chọn phương án thích hợp để hoàn thiện đoạn dữ liệu sau về Nghị quyết Trung ương 15 (1/1959): “Phương hướng cơ bản của cách mạng miền Nam là khởi nghĩa giành chính quyền về tay nhân dân bằng...”",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "con đường đấu tranh chính trị là chủ yếu, kết hợp đấu tranh vũ trang, đánh đổ ách thống trị Mỹ - Diệm"
+      },
+      {
+        "id": "opt_2",
+        "text": "con đường bạo lực cách mạng lật đổ ách thống trị của Mỹ - Diệm"
+      },
+      {
+        "id": "opt_3",
+        "text": "“Phong trào hòa bình” của trí thức và các tầng lớp nhân dân"
+      },
+      {
+        "id": "opt_4",
+        "text": "con đường đấu tranh chính trị của quần chúng lật đổ ách thống trị của Mỹ - Diệm"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 26
+      }
+    ],
+    "explanation": "Nghị quyết Trung ương 15 (1/1959) xác định phương hướng cơ bản của cách mạng miền Nam là khởi nghĩa giành chính quyền về tay nhân dân, sử dụng bạo lực cách mạng với hai lực lượng chính trị và vũ trang, trong đó lấy sức mạnh đấu tranh chính trị của quần chúng là chủ yếu kết hợp với đấu tranh vũ trang để đánh đổ ách thống trị Mỹ - Diệm. Phương án chỉ nói chung chung 'bạo lực cách mạng' hoặc chỉ 'đấu tranh chính trị' đều chưa đầy đủ tính chất đặc thù của Nghị quyết 15.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "191",
+      "pdfPage": 91,
+      "pageImages": [
+        "/textbook_pages/p191.webp"
+      ],
+      "verbatimQuote": "Tháng 1/1959, Hội nghị Trung ương 15 (mở rộng) đã ra nghị quyết về tình hình cách mạng miền Nam với tinh thần cơ bản là tiếp tục cuộc cách mạng dân tộc dân chủ nhân dân, sử dụng bạo lực cách mạng với hai lực lượng chính trị và vũ trang, kết hợp đấu tranh chính trị với đấu tranh quân sự, tiến tới khởi nghĩa vũ trang giành chính quyền về tay nhân dân...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q125",
+    "question": "Nghị quyết Bộ Chính trị tháng 01/1961 và tháng 02/1962 đã xác định phương thức đấu tranh của cách mạng miền Nam là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Giữ vững tư tưởng chiến lược tiến công, đưa đấu tranh vũ trang lên song song với đấu tranh chính trị, tiến công địch trên 3 vùng chiến lược, bằng 3 mũi giáp công"
+      },
+      {
+        "id": "opt_2",
+        "text": "Sử dụng lực lượng chính trị của quần chúng là chủ yếu, kết hợp đấu tranh chính trị và đấu tranh vũ trang để đánh đổ chính quyền độc tài phát xít của địch"
+      },
+      {
+        "id": "opt_3",
+        "text": "Kết hợp đấu tranh quân sự với đấu tranh chính trị, trong đó đấu tranh quân sự có tác dụng quyết định trực tiếp"
+      },
+      {
+        "id": "opt_4",
+        "text": "Kết hợp đấu tranh quân sự với đấu tranh chính trị, trong đó đấu tranh chính trị có tác dụng quyết định"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 27
+      }
+    ],
+    "explanation": "Sau phong trào Đồng khởi, Hội nghị Bộ Chính trị tháng 1/1961 và tháng 2/1962 chỉ đạo giữ vững thế chiến lược tiến công, đưa đấu tranh vũ trang lên song song với đấu tranh chính trị, tiến công địch trên cả ba vùng chiến lược (đô thị, đồng bằng, rừng núi) bằng ba mũi giáp công (quân sự, chính trị, binh vận). Phương án dùng đấu tranh chính trị là chủ yếu thuộc Nghị quyết 15 (1959), còn nhấn mạnh đấu tranh quân sự quyết định trực tiếp là Nghị quyết Trung ương 9 (12/1963).",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "201",
+      "pdfPage": 96,
+      "pageImages": [
+        "/textbook_pages/p201.webp"
+      ],
+      "verbatimQuote": "Tinh thần của Chỉ thị là giữ vững thế chiến lược tiến công của cách mạng miền Nam đã giành được từ sau phong trào Đồng khởi, đưa đấu tranh vũ trang phát triển lên song song với đấu tranh chính trị, tiến công địch trên cả ba vùng chiến lược: đô thị, nông thôn đồng bằng và nông thôn rừng núi, bằng ba mũi giáp công: quân sự, chính trị và binh vận.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q126",
+    "question": "Phương châm chiến lược trong đường lối kháng chiến chống Mỹ, cứu nước giai đoạn 1965 - 1975 của Đảng là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đánh lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành thắng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam"
+      },
+      {
+        "id": "opt_2",
+        "text": "Toàn dân, lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành thắng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam"
+      },
+      {
+        "id": "opt_3",
+        "text": "Toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành thắng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam"
+      },
+      {
+        "id": "opt_4",
+        "text": "Toàn dân, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành thắng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 28
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 19
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 49
+      }
+    ],
+    "explanation": "Tại Hội nghị Trung ương 11 và 12 năm 1965, Đảng xác định phương châm chiến lược trong giai đoạn mới là: đánh lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh, đồng thời cố gắng đến mức độ cao để mở những cuộc tiến công lớn, tranh thủ thời cơ giành thắng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam. Ba phương án nhiễu đều cố tình ghép thêm các cụm từ 'toàn dân' hoặc 'toàn dân, toàn diện' vào đầu mệnh đề phương châm chiến lược.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "207-208",
+      "pdfPage": 99,
+      "pageImages": [
+        "/textbook_pages/p207.webp",
+        "/textbook_pages/p208.webp"
+      ],
+      "verbatimQuote": "Phương châm chiến lược: Đánh lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành thắng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q127",
+    "question": "Ý nghĩa lớn nhất của chiến thắng “Điện Biên Phủ trên không” cuối năm 1972 là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Buộc Mỹ phải ký Hiệp định Paris"
+      },
+      {
+        "id": "opt_2",
+        "text": "Buộc Mỹ ngừng ném bom ở miền Bắc"
+      },
+      {
+        "id": "opt_3",
+        "text": "Buộc Mỹ phải rút quân khỏi miền Bắc"
+      },
+      {
+        "id": "opt_4",
+        "text": "Buộc Mỹ tuyên bố thất bại ở miền Nam"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 29
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 13
+      }
+    ],
+    "explanation": "Trong 12 ngày đêm cuối năm 1972 (18 - 30/12/1972), quân dân miền Bắc đã đánh bại cuộc tập kích chiến lược đường không bằng máy bay B.52 của Mỹ, làm nên trận 'Điện Biên Phủ trên không'. Thắng lợi này trực tiếp buộc Mỹ phải tuyên bố ngừng mọi hoạt động phá hoại miền Bắc, trở lại bàn đàm phán và ký kết Hiệp định Paris (27/1/1973) về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam. Việc ngừng ném bom chỉ là bước trực tiếp dẫn tới mục tiêu quyết định là ký Hiệp định Paris.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "222",
+      "pdfPage": 107,
+      "pageImages": [
+        "/textbook_pages/p222.webp"
+      ],
+      "verbatimQuote": "nhất là trong 12 ngày đêm cuối năm 1972, lập nên trận “Điện Biên Phủ trên không”, đánh bại hoàn toàn cuộc chiến tranh phá hoại của Mỹ... Ngày 15/1/1973, Chính phủ Mỹ phải tuyên bố ngừng mọi hoạt động phá hoại miền Bắc và trở lại bàn đàm phán ở Pari. Ngày 27/1/1973, Hiệp định Pari được ký kết",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q128",
+    "question": "Nguyên nhân có tính chất quyết định đưa cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam đi đến thắng lợi là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Sự lãnh đạo sáng suốt của Đảng, đứng đầu là Chủ tịch Hồ Chí Minh"
+      },
+      {
+        "id": "opt_2",
+        "text": "Phương pháp đấu tranh linh hoạt, kết hợp đấu tranh quân sự - chính trị - ngoại giao"
+      },
+      {
+        "id": "opt_3",
+        "text": "Sự đoàn kết của nhân dân ba nước Đông Dương và nhân dân lao động trên toàn thế giới, đặc biệt là nhân dân Mỹ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Nhân dân ta giàu lòng yêu nước, đoàn kết, sáng tạo"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 30
+      }
+    ],
+    "explanation": "Nhân tố hàng đầu có tính chất quyết định mọi thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) là sự lãnh đạo sáng suốt của Đảng Lao động Việt Nam, đứng đầu là Chủ tịch Hồ Chí Minh, với đường lối độc lập, tự chủ, giương cao hai ngọn cờ độc lập dân tộc và chủ nghĩa xã hội. Các nhân tố về phương pháp đấu tranh, truyền thống yêu nước của nhân dân hay đoàn kết quốc tế đều phát huy hiệu quả trên nền tảng đường lối lãnh đạo đúng đắn của Đảng.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.3",
+      "printedPage": "235",
+      "pdfPage": 113,
+      "pageImages": [
+        "/textbook_pages/p235.webp"
+      ],
+      "verbatimQuote": "Một là, giương cao ngọn cờ độc lập dân tộc và chủ nghĩa xã hội nhằm huy động sức mạnh toàn dân đánh Mỹ, cả nước đánh Mỹ... Bốn là, hết sức coi trọng công tác xây dựng Đảng, xây dựng lực lượng cách mạng ở miền Nam và tổ chức xây dựng lực lượng chiến đấu trong cả nước",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q129",
+    "question": "Dưới chế độ thực dân phong kiến, giai cấp nông dân Việt Nam có yêu cầu bức thiết nhất là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Độc lập dân tộc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Ruộng đất"
+      },
+      {
+        "id": "opt_3",
+        "text": "Quyền bình đẳng nam, nữ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Được giảm tô, giảm tức"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 2
+      }
+    ],
+    "explanation": "Trong xã hội thuộc địa nửa phong kiến Việt Nam, nông dân chiếm hơn 90% dân số và vừa bị địa chủ phong kiến bóc lột, vừa chịu ách áp bức nặng nề của thực dân Pháp. Vì đất nước bị mất độc lập nên yêu cầu bức thiết nhất, có ý nghĩa tiên quyết đối với toàn thể dân tộc và giai cấp nông dân là giành lại độc lập dân tộc; có độc lập dân tộc mới giải quyết được triệt để vấn đề ruộng đất cho dân cày.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục I.1",
+      "printedPage": "41",
+      "pdfPage": 16,
+      "pageImages": [
+        "/textbook_pages/p041.webp"
+      ],
+      "verbatimQuote": "Giai cấp nông dân chiếm số lượng đông đảo nhất (khoảng hơn 90% dân số), đồng thời là một giai cấp bị bóc lột nặng nề nhất. Do vậy, ngoài mâu thuẫn giai cấp vốn có với giai cấp địa chủ, nông dân còn có mâu thuẫn sâu sắc với thực dân xâm lược... Đây là lực lượng hùng hậu, có tinh thần đấu tranh kiên cường bất khuất cho nền độc lập tự do của dân tộc và khao khát giành lại ruộng đất cho dân cày",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q130",
+    "question": "Một trong những sách lược nhân nhượng của Đảng ta với quân Tưởng và tay sai ở miền Bắc sau Cách mạng Tháng Tám là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cung cấp toàn bộ lương thực, thực phẩm cho quân đội Tưởng và tay sai"
+      },
+      {
+        "id": "opt_2",
+        "text": "Cho Việt Quốc, Việt Cách hai phần ba số ghế trong Quốc hội"
+      },
+      {
+        "id": "opt_3",
+        "text": "Cho phép Tưởng đưa quân đội vào miền Nam nước ta"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chấp nhận cho quân Tưởng tiêu tiền Quan kim, Quốc tệ"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 6
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 178
+      }
+    ],
+    "explanation": "Để hòa hoãn, tránh xung đột với 20 vạn quân Tưởng ở miền Bắc và tập trung lực lượng chống Pháp ở miền Nam, Chính phủ ta chấp nhận bảo đảm cung cấp lương thực cần thiết (không phải 'toàn bộ'), bổ sung 70 ghế Quốc hội (không phải 'hai phần ba') và chấp nhận cho quân Tưởng lưu hành đồng tiền Quan kim, Quốc tệ song hành với đồng bạc Đông Dương. Phương án cho Tưởng vào miền Nam cũng sai vì Tưởng chỉ vào Bắc vĩ tuyến 16.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1",
+      "printedPage": "139",
+      "pdfPage": 65,
+      "pageImages": [
+        "/textbook_pages/p139.webp"
+      ],
+      "verbatimQuote": "Chính phủ Việt Nam đồng ý việc đảm bảo cung cấp lương thực, thực phẩm cần thiết cho 20 vạn quân đội Tưởng khi ở Việt Nam và nhân nhượng cho quân Tưởng được sử dụng đồng tiền Quan kim, Quốc tệ song hành cùng đồng bạc Đông Dương.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q131",
+    "question": "Từ những năm 1950 trở đi, đế quốc Mỹ đã can thiệp ngày càng sâu vào cuộc chiến tranh ở Đông Dương. Theo đó đến năm 1954, viện trợ của Mỹ cho Pháp đã chiếm bao nhiêu % trong ngân sách chiến tranh của Pháp ở Việt Nam?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "80%"
+      },
+      {
+        "id": "opt_2",
+        "text": "90%"
+      },
+      {
+        "id": "opt_3",
+        "text": "70%"
+      },
+      {
+        "id": "opt_4",
+        "text": "60%"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 8
+      }
+    ],
+    "explanation": "Từ năm 1950, Mỹ ngày càng can thiệp sâu vào chiến tranh Đông Dương nhằm từng bước thay chân Pháp; đến năm 1954 viện trợ của Mỹ đã chiếm tới khoảng 80% chi phí chiến tranh của Pháp ở Đông Dương (tài trợ phần lớn chi phí vật chất cho kế hoạch Nava). Các mốc 60%, 70% và 90% đều không đúng với tỷ lệ viện trợ vào thời điểm 1954.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "169",
+      "pdfPage": 80,
+      "pageImages": [
+        "/textbook_pages/p169.webp"
+      ],
+      "verbatimQuote": "Nước Pháp lệ thuộc ngày càng sâu vào viện trợ quân sự Mỹ... Chi phí vật chất của kế hoạch Nava phần lớn do Mỹ thực hiện.",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 (tr. 169) nêu 'Chi phí vật chất của kế hoạch Nava phần lớn do Mỹ thực hiện', không ghi cụ thể con số 80% ngân sách chiến tranh."
+    }
+  },
+  {
+    "id": "Q132",
+    "question": "Khó khăn nào lớn nhất đưa chính quyền cách mạng nước ta sau ngày 2/9/1945 vào tình thế “ngàn cân treo sợi tóc”?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nạn đói, nạn dốt đang đe dọa nghiêm trọng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Âm mưu của Tưởng và Pháp"
+      },
+      {
+        "id": "opt_3",
+        "text": "Các tổ chức phản cách mạng trong nước ngóc dậy chống phá cách mạng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Ngân quỹ nhà nước trống rỗng"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 9
+      }
+    ],
+    "explanation": "Ngay sau Cách mạng Tháng Tám, nước ta cùng lúc đối mặt nạn đói, nạn dốt, tài chính kiệt quệ và thù trong giặc ngoài; trong đó thách thức lớn nhất, nghiêm trọng nhất đe dọa trực tiếp nền độc lập là âm mưu quay lại xâm lược của thực dân Pháp và sự cấu kết chống phá của 20 vạn quân Tưởng cùng tay sai. Các khó khăn về kinh tế, tài chính, văn hóa tuy hết sức cấp bách nhưng không đe dọa trực tiếp bằng nguy cơ xâm lược vũ trang của ngoại bang.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1",
+      "printedPage": "130-131",
+      "pdfPage": 61,
+      "pageImages": [
+        "/textbook_pages/p130.webp",
+        "/textbook_pages/p131.webp"
+      ],
+      "verbatimQuote": "Thách thức lớn nhất, nghiêm trọng nhất lúc này là âm mưu quay trở lại thống trị Việt Nam một lần nữa của thực dân Pháp... Ở Bắc vĩ tuyến 16, từ cuối tháng 8/1945, hơn 20 vạn quân đội của Tưởng Giới Thạch (Trung Hoa dân quốc) kéo vào Việt Nam... Tình hình đó đã đặt nền độc lập và chính quyền cách mạng non trẻ của Việt Nam trước tình thế “ngàn cân treo sợi tóc”",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q133",
+    "question": "Điều khoản nào trong Hiệp định Sơ bộ ngày 06/3/1946 có lợi thực tế cho Việt Nam?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Pháp công nhận ta có chính phủ, nghị viện, quân đội và tài chính riêng nằm trong khối Liên hiệp Pháp"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chính phủ Việt Nam thỏa thuận cho 15.000 quân Pháp vào miền Bắc thay quân Tưởng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hai bên thực hiện ngừng bắn ngay ở Nam Bộ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Pháp công nhận Việt Nam Dân chủ Cộng hòa là một quốc gia tự do"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 10
+      }
+    ],
+    "explanation": "Về lợi ích thực tế ngay trước mắt, việc Việt Nam thỏa thuận cho 15.000 quân Pháp ra miền Bắc thay thế 20 vạn quân Tưởng rút về nước (thời hạn tối đa 5 năm) đã giúp ta gạt bỏ nhanh chóng 20 vạn quân Tưởng cùng lũ tay sai Việt Quốc, Việt Cách khỏi miền Bắc, tránh được thế đối đầu hai kẻ thù cùng lúc. Trong khi đó, việc công nhận 'quốc gia tự do' vẫn nằm trong Liên hiệp Pháp chưa phải độc lập hoàn toàn, còn lệnh ngừng bắn ở Nam Bộ không được Pháp thực thi nghiêm túc.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1",
+      "printedPage": "140-141",
+      "pdfPage": 66,
+      "pageImages": [
+        "/textbook_pages/p140.webp",
+        "/textbook_pages/p141.webp"
+      ],
+      "verbatimQuote": "thúc đẩy nhanh quân Tưởng về nước, bớt đi một kẻ thù nguy hiểm... Việt Nam đồng ý để 15.000 quân đội Pháp ra miền Bắc thay thế 20 vạn quân đội Tưởng rút về nước và sẽ rút dần trong thời hạn 5 năm;",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q134",
+    "question": "Chiến thắng nào đã đưa cuộc kháng chiến chống Pháp sang giai đoạn phát triển cao hơn?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chiến dịch Biên giới"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chiến dịch Thượng Lào"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chiến dịch Hà Nam Ninh"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chiến dịch Điện Biên Phủ"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 11
+      }
+    ],
+    "explanation": "Thắng lợi của Chiến dịch Biên giới thu đông 1950 đã tiêu diệt một bộ phận quan trọng sinh lực địch, khai thông biên giới Việt - Trung, kết thúc thời kỳ chiến đấu trong vòng vây và mở ra cục diện mới đưa cuộc kháng chiến chống Pháp chuyển sang giai đoạn phát triển cao hơn (giai đoạn tiến công và phản công). Các chiến dịch Hà Nam Ninh, Thượng Lào thuộc giai đoạn 1951 - 1953, còn Điện Biên Phủ 1954 là chiến dịch kết thúc thắng lợi cuộc kháng chiến.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "160",
+      "pdfPage": 76,
+      "pageImages": [
+        "/textbook_pages/p160.webp"
+      ],
+      "verbatimQuote": "Chiến thắng này đã mở ra cục diện mới, đưa cuộc kháng chiến chuyển sang giai đoạn phát triển cao hơn.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q135",
+    "question": "Nét đặc sắc trong tác chiến có tính chất quyết định đến thắng lợi của chiến dịch Điện Biên Phủ là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đánh du kích và hầm hào"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đánh hầm hào và bộc phá"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đánh bộc phá và du kích"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đánh hầm hào và pháo binh"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 12
+      }
+    ],
+    "explanation": "Trong Chiến dịch Điện Biên Phủ (1954), thực hiện phương châm 'đánh chắc, tiến chắc', quân đội ta đã sáng tạo nên lối đánh đặc sắc kết hợp hệ thống chiến hào vây lấn bao vây, chia cắt từng cứ điểm với hỏa lực pháo binh đặt trong hầm pháo hiểm trở chế áp pháo địch và cắt đứt sân bay Mường Thanh. Chiến tranh du kích chủ yếu là ở các chiến trường phối hợp, còn bộc phá là kỹ thuật đột phá điểm cao chứ không bao quát toàn bộ nét đặc sắc hiệp đồng của cả chiến dịch.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "171-172",
+      "pdfPage": 81,
+      "pageImages": [
+        "/textbook_pages/p171.webp",
+        "/textbook_pages/p172.webp"
+      ],
+      "verbatimQuote": "Thực hiện quyết tâm chiến lược đó, ta đã tập trung khoảng 5 vạn quân với mọi nỗ lực và quyết tâm cao nhất bao vây chặt quân địch ở Điện Biên Phủ. Với phương châm “đánh chắc, tiến chắc”, “đánh chắc thắng”, ngày 13/3/1954, quân ta nổ súng tấn công địch ở phân khu phía bắc trung tâm Mường Thanh, mở màn Chiến dịch Điện Biên Phủ.",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 (tr. 171-172) nêu quyết tâm bao vây chặt địch và phương châm 'đánh chắc, tiến chắc', không nêu trực tiếp cụm từ kỹ thuật 'hầm hào và pháo binh'."
+    }
+  },
+  {
+    "id": "Q136",
+    "question": "Hình thức đấu tranh của phong trào “Đồng khởi” (1959 - 1960) là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Khởi nghĩa từng phần tiến lên tổng khởi nghĩa"
+      },
+      {
+        "id": "opt_2",
+        "text": "Kết hợp đấu tranh chính trị với đấu tranh vũ trang, khởi nghĩa giành chính quyền"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đấu tranh chính trị kết hợp với khởi nghĩa giành chính quyền"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đấu tranh chính trị là chủ yếu kết hợp với đấu tranh vũ trang"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 13
+      }
+    ],
+    "explanation": "Thực hiện Nghị quyết Trung ương 15 (1/1959), phong trào Đồng khởi (1959 - 1960) đã sử dụng bạo lực cách mạng kết hợp đấu tranh chính trị với đấu tranh vũ trang để tiến hành khởi nghĩa đồng loạt giành chính quyền ở các vùng nông thôn miền Nam (lập chính quyền tự quản ở hàng nghìn xã). Các phương án khác chỉ nêu một vế hoặc chưa thể hiện đúng tính chất khởi nghĩa giành chính quyền cơ sở của Đồng khởi.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "191-192",
+      "pdfPage": 91,
+      "pageImages": [
+        "/textbook_pages/p191.webp",
+        "/textbook_pages/p192.webp"
+      ],
+      "verbatimQuote": "sử dụng bạo lực cách mạng với hai lực lượng chính trị và vũ trang, kết hợp đấu tranh chính trị với đấu tranh quân sự, tiến tới khởi nghĩa vũ trang giành chính quyền về tay nhân dân... Ngày 17/1/1960, ở Bến Tre, hình thức khởi nghĩa đồng loạt (đồng khởi) bùng nổ... có 1.383 xã/2.627 xã nhân dân lập chính quyền tự quản.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q137",
+    "question": "Tính đúng đắn và sáng tạo của Đảng ta được thể hiện như thế nào trong cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975)?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đưa miền Bắc tiến lên xã hội chủ nghĩa, tạo điều kiện giải phóng miền Nam"
+      },
+      {
+        "id": "opt_2",
+        "text": "Xây dựng miền Bắc là hậu phương lớn và miền Nam là tiền tuyến lớn của cả nước"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tiến hành cách mạng xã hội chủ nghĩa ở hai miền đất nước"
+      },
+      {
+        "id": "opt_4",
+        "text": "Tiến hành đồng thời cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 14
+      }
+    ],
+    "explanation": "Đặc điểm độc đáo, sáng tạo nhất trong đường lối lãnh đạo của Đảng thời kỳ 1954 - 1975 là một Đảng thống nhất lãnh đạo một đất nước tạm chia hai miền thực hiện đồng thời hai chiến lược cách mạng khác nhau: cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam, cùng hướng tới mục tiêu hòa bình thống nhất Tổ quốc. Phương án chỉ nói xây dựng CNXH ở cả hai miền là sai với thực tiễn miền Nam trước 1975, còn hai phương án đầu chỉ đề cập một khía cạnh.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "193",
+      "pdfPage": 92,
+      "pageImages": [
+        "/textbook_pages/p193.webp"
+      ],
+      "verbatimQuote": "Đại hội xác định nhiệm vụ của cách mạng Việt Nam trong giai đoạn mới là phải thực hiện đồng thời hai chiến lược cách mạng khác nhau ở hai miền: Một là, đẩy mạnh cách mạng xã hội chủ nghĩa ở miền Bắc; Hai là, tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q138",
+    "question": "Hội nghị Trung ương lần thứ 11 (3/1965) và 12 (12/1965) đã đưa ra quyết tâm và mục tiêu chiến lược của cách mạng Việt Nam là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Kiên quyết đánh bại cuộc chiến tranh xâm lược của đế quốc Mỹ trong bất kỳ tình huống nào để bảo vệ miền Bắc, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước, tiến tới thực hiện hòa bình thống nhất nước nhà"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đánh đuổi đế quốc Mỹ, bảo vệ vững chắc miền Bắc xã hội chủ nghĩa, thống nhất nước nhà, tiến tới xây dựng chủ nghĩa xã hội trên phạm vi cả nước"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đánh đuổi đế quốc Mỹ và bọn phản động tay sai, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đánh đuổi đế quốc Mỹ, tiêu diệt ngụy quyền phản động và phong kiến tay sai, bảo vệ vững chắc miền Bắc xã hội chủ nghĩa"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 14
+      }
+    ],
+    "explanation": "Trước cuộc Chiến tranh cục bộ và chiến tranh phá hoại miền Bắc của đế quốc Mỹ, Hội nghị Trung ương 11 (3/1965) và 12 (12/1965) đã hạ quyết tâm chiến lược: kiên quyết đánh bại cuộc chiến tranh xâm lược của đế quốc Mỹ trong bất cứ tình huống nào để bảo vệ miền Bắc, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước, tiến tới hòa bình thống nhất nước nhà. Ba phương án còn lại đều bị thiếu hoặc thay đổi nội dung so với nghị quyết gốc.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "206-207",
+      "pdfPage": 99,
+      "pageImages": [
+        "/textbook_pages/p206.webp",
+        "/textbook_pages/p207.webp"
+      ],
+      "verbatimQuote": "Hội nghị lần thứ 11 (3/1965) và Hội nghị lần thứ 12 (12/1965) của Ban Chấp hành Trung ương Đảng đã phát động cuộc kháng chiến chống Mỹ, cứu nước trên phạm vi toàn quốc và hạ quyết tâm chiến lược: “Động viên lực lượng của cả nước, kiên quyết đánh bại cuộc chiến tranh xâm lược của đế quốc Mỹ trong bất cứ tình huống nào, để bảo vệ miền Bắc, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước, tiến tới thực hiện hoà bình thống nhất nước nhà”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q139",
+    "question": "Đường lối thể hiện sự lãnh đạo sáng suốt, độc đáo của Đảng ta trong kháng chiến chống thực dân Pháp là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Kết hợp chặt chẽ và giải quyết đúng đắn mối quan hệ giữa hai nhiệm vụ cơ bản vừa kháng chiến vừa kiến quốc, chống đế quốc và chống phong kiến"
+      },
+      {
+        "id": "opt_2",
+        "text": "Kháng chiến toàn diện trên tất cả các mặt trận, các lĩnh vực cả kinh tế, văn hóa, xã hội, cải thiện đời sống nhân dân"
+      },
+      {
+        "id": "opt_3",
+        "text": "Kết hợp nhuần nhuyễn các hình thức đấu tranh trên các mặt trận, trong đó lấy đấu tranh quân sự làm nòng cốt"
+      },
+      {
+        "id": "opt_4",
+        "text": "Lấy xây dựng lực lượng vũ trang nhân dân làm chỗ dựa, nền tảng để củng cố, phát triển cơ sở hạ tầng chính trị - xã hội vững chắc"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 15
+      }
+    ],
+    "explanation": "Bài học kinh nghiệm thứ hai của Đảng trong lãnh đạo kháng chiến chống thực dân Pháp (1945 - 1954) nhấn mạnh sự kết hợp chặt chẽ và giải quyết đúng đắn mối quan hệ giữa hai nhiệm vụ cơ bản: vừa kháng chiến vừa kiến quốc, chống đế quốc và chống phong kiến. Ba phương án còn lại là các ý triển khai chi tiết trong cùng đoạn văn của giáo trình (tr. 177) về kháng chiến toàn diện, phối hợp các mặt trận và xây dựng lực lượng vũ trang.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.4",
+      "printedPage": "177",
+      "pdfPage": 84,
+      "pageImages": [
+        "/textbook_pages/p177.webp"
+      ],
+      "verbatimQuote": "Hai là, kết hợp chặt chẽ và giải quyết đúng đắn mối quan hệ giữa hai nhiệm vụ cơ bản vừa kháng chiến vừa kiến quốc, chống đế quốc và chống phong kiến.",
+      "status": "verified"
+    },
+    "correctionNote": "Đề gốc CT8 câu 15 ghi nhầm mốc 'ngay sau khi hiệp định Giơnevơ được kí kết' và nhiều lỗi OCR; toàn bộ 4 phương án thực chất trích từ tr. 177 Giáo trình 2021 về kinh nghiệm lãnh đạo kháng chiến chống Pháp (1945 - 1954), đã chuẩn hóa câu hỏi theo đúng nội dung sách."
+  },
+  {
+    "id": "Q140",
+    "question": "Sau Hiệp định Giơnevơ năm 1954 về Đông Dương, nhân dân miền Bắc thực hiện nhiệm vụ cách mạng nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đấu tranh chống đế quốc Mỹ xâm lược và tay sai"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đấu tranh đòi thi hành Hiệp định Giơnevơ"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tiến hành cách mạng xã hội chủ nghĩa"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 15
+      }
+    ],
+    "explanation": "Sau Hiệp định Giơnevơ (7/1954), đất nước tạm thời chia làm hai miền: miền Bắc được hoàn toàn giải phóng, bước vào thời kỳ quá độ phát triển theo con đường cách mạng xã hội chủ nghĩa, trở thành hậu phương vững chắc cho cách mạng cả nước. Đấu tranh chống Mỹ - Diệm và tiếp tục hoàn thành cách mạng dân tộc dân chủ nhân dân là nhiệm vụ trực tiếp của cách mạng miền Nam.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "180",
+      "pdfPage": 86,
+      "pageImages": [
+        "/textbook_pages/p180.webp"
+      ],
+      "verbatimQuote": "Ở miền Bắc, sau ngày Hiệp định Giơnevơ (7/1954) được ký kết, cách mạng có những đặc điểm và thuận lợi, khó khăn mới. Đất nước bị chia làm hai miền, có chế độ chính trị, xã hội khác nhau: miền Bắc được hoàn toàn giải phóng phát triển theo con đường xã hội chủ nghĩa",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q141",
+    "question": "Đại hội Đảng toàn quốc lần thứ III (9/1960) đã khẳng định vai trò của cách mạng miền Bắc là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cách mạng miền Bắc có vai trò quyết định nhất đối với sự phát triển của cách mạng cả nước"
+      },
+      {
+        "id": "opt_2",
+        "text": "Cách mạng miền Bắc có vai trò quyết định đối với sự nghiệp xây dựng chủ nghĩa xã hội ở nước ta"
+      },
+      {
+        "id": "opt_3",
+        "text": "Cách mạng miền Bắc có vai trò quyết định đối với sự nghiệp công nghiệp hóa, hiện đại hóa đất nước"
+      },
+      {
+        "id": "opt_4",
+        "text": "Cách mạng miền Bắc có vai trò quyết định nhất đối với sự thắng lợi của cách mạng miền Nam"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [
+      "DH-III"
+    ],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 16
+      }
+    ],
+    "explanation": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) xác định cách mạng xã hội chủ nghĩa ở miền Bắc giữ vai trò 'quyết định nhất đối với sự phát triển của toàn bộ cách mạng Việt Nam và đối với sự nghiệp thống nhất nước nhà'. Cần phân biệt rõ với vai trò của cách mạng miền Nam là 'quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam' (chứ miền Bắc không giữ vai trò thay thế cho quyết định trực tiếp ở miền Nam).",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "194",
+      "pdfPage": 93,
+      "pageImages": [
+        "/textbook_pages/p194.webp"
+      ],
+      "verbatimQuote": "Cách mạng xã hội chủ nghĩa ở miền Bắc có nhiệm vụ xây dựng tiềm lực và bảo vệ căn cứ địa của cả nước, hậu thuẫn cho cách mạng miền Nam, chuẩn bị cho cả nước đi lên chủ nghĩa xã hội về sau, nên giữ vai trò quyết định nhất đối với sự phát triển của toàn bộ cách mạng Việt Nam và đối với sự nghiệp thống nhất nước nhà.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q142",
+    "question": "Với chiến thắng của phong trào “Đồng khởi” (1959 - 1960), quân và dân miền Nam đã làm phá sản chiến lược chiến tranh nào của Mỹ?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chiến tranh đơn phương"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chiến tranh đặc biệt"
+      },
+      {
+        "id": "opt_3",
+        "text": "Việt Nam hóa chiến tranh"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chiến tranh cục bộ"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 17
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 50
+      }
+    ],
+    "explanation": "Trong giai đoạn 1954 - 1960, Mỹ thực hiện hình thức chiến tranh thực dân mới dựa vào chính quyền tay sai Ngô Đình Diệm (thường gọi là 'Chiến tranh đơn phương' / chiến tranh một phía). Thắng lợi của phong trào Đồng khởi (1959 - 1960) đã làm thất bại hình thức cai trị này, buộc Mỹ phải chuyển sang chiến lược 'Chiến tranh đặc biệt' từ năm 1961. Các chiến lược Chiến tranh đặc biệt, Chiến tranh cục bộ và Việt Nam hóa chiến tranh diễn ra ở các giai đoạn sau 1961.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "192",
+      "pdfPage": 92,
+      "pageImages": [
+        "/textbook_pages/p192.webp"
+      ],
+      "verbatimQuote": "Thắng lợi của phong trào Đồng khởi là bước nhảy vọt có ý nghĩa lịch sử của cách mạng miền Nam, chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công, từ khởi nghĩa từng phần sang chiến tranh cách mạng chống chủ nghĩa thực dân mới của Mỹ.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q143",
+    "question": "Trong quá trình khôi phục kinh tế, cải tạo xã hội chủ nghĩa ở miền Bắc (1954 - 1960), Đảng đã chỉ đạo:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Lấy sản xuất nông nghiệp làm trọng tâm kết hợp với phát triển công nghiệp nặng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Lấy sản xuất nông nghiệp làm trọng tâm kết hợp với sản xuất hàng tiêu dùng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Lấy khôi phục và phát triển sản xuất nông nghiệp làm trọng tâm"
+      },
+      {
+        "id": "opt_4",
+        "text": "Lấy khôi phục và phát triển công nghiệp nặng là trọng tâm"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 18
+      }
+    ],
+    "explanation": "Xuất phát từ thực tế kinh tế miền Bắc cơ bản là nông nghiệp và vừa trải qua 9 năm chiến tranh tàn phá, Đảng đã chỉ đạo lấy khôi phục và phát triển sản xuất nông nghiệp làm trọng tâm, kết hợp với cải cách ruộng đất và tổ chức đổi công để đẩy lùi nạn đói và ổn định đời sống nhân dân. Chủ trương ưu tiên phát triển công nghiệp nặng một cách hợp lý được đề ra từ Đại hội III (9/1960) trong kế hoạch 5 năm lần thứ nhất (1961 - 1965).",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "183",
+      "pdfPage": 87,
+      "pageImages": [
+        "/textbook_pages/p183.webp"
+      ],
+      "verbatimQuote": "Nhận rõ kinh tế miền Bắc cơ bản là nông nghiệp, Đảng đã chỉ đạo lấy khôi phục và phát triển sản xuất nông nghiệp làm trọng tâm.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q144",
+    "question": "“Thắng lợi đó đã chứng minh sự đúng đắn của đường lối kháng chiến của Đảng, là mốc khởi đầu sự thay đổi trong so sánh lực lượng có lợi cho cuộc kháng chiến của Việt Nam” là ý nghĩa của chiến dịch quân sự nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chiến dịch Biên giới 1950"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chiến dịch Việt Bắc 1947"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chiến dịch Tây Bắc 1952"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chiến dịch Điện Biên Phủ 1954"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 21
+      }
+    ],
+    "explanation": "Chiến dịch Biên giới thu đông 1950 là chiến dịch tiến công quy mô lớn đầu tiên do quân ta chủ động mở, kết thúc thời kỳ chiến đấu trong vòng vây, mở ra cục diện mới và tạo bước ngoặt thay đổi so sánh lực lượng có lợi cho cuộc kháng chiến. Chiến dịch Việt Bắc 1947 đánh bại kế hoạch đánh nhanh thắng nhanh của Pháp khi ta còn phòng ngự, Tây Bắc 1952 phát triển thế tiến công, còn Điện Biên Phủ 1954 là trận kết thúc chiến tranh.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "160",
+      "pdfPage": 76,
+      "pageImages": [
+        "/textbook_pages/p160.webp"
+      ],
+      "verbatimQuote": "Đây là chiến dịch quân sự lớn, quan trọng đầu tiên do quân ta chủ động tấn công... “đạt được mục tiêu diệt địch, kết thúc thời kỳ chiến đấu trong vòng vây”. Chiến thắng này đã mở ra cục diện mới, đưa cuộc kháng chiến chuyển sang giai đoạn phát triển cao hơn.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q145",
+    "question": "Nguyên nhân trực tiếp nhất buộc Mỹ ký kết Hiệp định Paris (27/01/1973) về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Quân dân ta đã đập tan cuộc tập kích chiến lược đường không bằng máy bay B.52 của Mỹ, làm nên trận “Điện Biên Phủ trên không”"
+      },
+      {
+        "id": "opt_2",
+        "text": "Thất bại sau đòn bất ngờ của cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 và thất bại trong cuộc chiến tranh phá hoại miền Bắc lần thứ nhất"
+      },
+      {
+        "id": "opt_3",
+        "text": "Thất bại nặng nề của Mỹ trong thực hiện chiến lược “Chiến tranh cục bộ” và chiến lược “Việt Nam hóa chiến tranh”"
+      },
+      {
+        "id": "opt_4",
+        "text": "Cuộc Tiến công chiến lược năm 1972 đã chọc thủng ba phòng tuyến quan trọng của địch, buộc Mỹ phải tuyên bố “Mỹ hóa trở lại”"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 26
+      }
+    ],
+    "explanation": "Sau khi cuộc Tiến công chiến lược năm 1972 giáng đòn mạnh nhưng Mỹ ngoan cố tiến hành tập kích chiến lược bằng máy bay B.52 vào Hà Nội, Hải Phòng cuối năm 1972 để ép ta trên bàn đàm phán. Chính thắng lợi 12 ngày đêm 'Điện Biên Phủ trên không' đã đánh sập nỗ lực quân sự cuối cùng của Mỹ, trực tiếp buộc Chính phủ Mỹ ngừng ném bom (15/1/1973) và ký Hiệp định Paris ngày 27/1/1973. Các sự kiện năm 1968 và đầu 1972 là các bước tạo thế trước đó.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "222",
+      "pdfPage": 107,
+      "pageImages": [
+        "/textbook_pages/p222.webp"
+      ],
+      "verbatimQuote": "Trong 9 tháng chống chiến tranh phá hoại lần thứ hai của đế quốc Mỹ, quân dân miền Bắc đã bình tĩnh, sáng tạo, vừa sản xuất vừa chiến đấu, nhất là trong 12 ngày đêm cuối năm 1972, lập nên trận “Điện Biên Phủ trên không”... Ngày 15/1/1973, Chính phủ Mỹ phải tuyên bố ngừng mọi hoạt động phá hoại miền Bắc và trở lại bàn đàm phán ở Pari. Ngày 27/1/1973, Hiệp định Pari được ký kết",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q146",
+    "question": "Tiêu diệt một bộ phận quan trọng sinh lực địch; khai thông biên giới Việt - Trung; củng cố và mở rộng căn cứ địa Việt Bắc — đó là 3 mục đích trong chiến dịch nào của Việt Nam?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chiến dịch Việt Bắc thu đông 1947"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chiến dịch Hòa Bình - Tây Bắc - Thượng Lào"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chiến dịch Điện Biên Phủ năm 1954"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chiến dịch Biên giới thu đông 1950"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 27
+      }
+    ],
+    "explanation": "Tháng 6/1950, Ban Thường vụ Trung ương Đảng quyết định mở Chiến dịch Biên giới thu đông 1950 trên tuyến Cao Bằng - Lạng Sơn nhằm ba mục đích chiến lược: tiêu diệt một bộ phận quan trọng sinh lực địch, mở rộng căn cứ địa Việt Bắc và khai thông biên giới Việt - Trung để nối thông liên lạc với Trung Quốc và các nước xã hội chủ nghĩa. Các chiến dịch Việt Bắc 1947, Hòa Bình - Tây Bắc - Thượng Lào hay Điện Biên Phủ 1954 đều có mục tiêu và địa bàn tác chiến khác.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "159-160",
+      "pdfPage": 75,
+      "pageImages": [
+        "/textbook_pages/p159.webp",
+        "/textbook_pages/p160.webp"
+      ],
+      "verbatimQuote": "Tháng 6/1950, Ban Thường vụ Trung ương Đảng quyết định mở Chiến dịch Biên giới thu đông 1950, tiến công địch dọc tuyến biên giới Việt - Trung thuộc 2 tỉnh Cao Bằng và Lạng Sơn, nhằm tiêu diệt một bộ phận quan trọng sinh lực địch, mở rộng căn cứ địa Việt Bắc, tạo hành lang rộng mở quan hệ thông thương với Trung Quốc và các nước xã hội chủ nghĩa",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q147",
+    "question": "Thực dân Pháp đã đưa tổng số binh lực lên Điện Biên Phủ lúc cao nhất là 16.200 quân; bố trí thành 3 phân khu, 49 cứ điểm. Mục đích là nhằm biến Điện Biên Phủ thành:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Căn cứ quân sự mạnh nhất Đông Nam Á"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tập đoàn cứ điểm mạnh nhất Đông Nam Á"
+      },
+      {
+        "id": "opt_3",
+        "text": "Một tập đoàn cứ điểm mạnh nhất Đông Dương"
+      },
+      {
+        "id": "opt_4",
+        "text": "Căn cứ quân sự mạnh nhất Đông Dương"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 33
+      }
+    ],
+    "explanation": "Trong quá trình triển khai kế hoạch Nava (1953 - 1954), thực dân Pháp đã dồn lực lượng xây dựng Điện Biên Phủ thành 'một tập đoàn cứ điểm mạnh nhất Đông Dương', được giới quân sự Pháp - Mỹ ví như pháo đài bất khả xâm phạm. Cần phân biệt đúng thuật ngữ 'tập đoàn cứ điểm' (không phải chỉ là 'căn cứ quân sự') và phạm vi 'Đông Dương' (không phải 'Đông Nam Á').",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "169",
+      "pdfPage": 80,
+      "pageImages": [
+        "/textbook_pages/p169.webp"
+      ],
+      "verbatimQuote": "Trong quá trình triển khai kế hoạch, Nava đã từng bước biến Điện Biên Phủ - một địa danh vùng Tây Bắc Việt Nam trở thành một căn cứ quân sự khổng lồ và là trung tâm của kế hoạch. Đến đầu năm 1954, Điện Biên Phủ là một tập đoàn cứ điểm mạnh nhất Đông Dương",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q148",
+    "question": "Nhiệm vụ trung tâm của Kế hoạch 5 năm lần thứ nhất ở miền Bắc thời kỳ 1961 - 1965 là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cải tạo xã hội chủ nghĩa, đưa miền Bắc tiến nhanh, tiến mạnh, tiến vững chắc lên chủ nghĩa xã hội"
+      },
+      {
+        "id": "opt_2",
+        "text": "Thực hiện công nghiệp hóa, hiện đại hóa, phát triển đồng bộ công nông nghiệp, văn hóa, giáo dục, y tế"
+      },
+      {
+        "id": "opt_3",
+        "text": "Phát triển kinh tế - xã hội, ổn định đời sống nhân dân, bảo đảm an ninh quốc phòng, tiến nhanh, tiến mạnh lên chủ nghĩa xã hội"
+      },
+      {
+        "id": "opt_4",
+        "text": "Xây dựng bước đầu cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội, thực hiện một bước công nghiệp hóa xã hội chủ nghĩa"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 34
+      }
+    ],
+    "explanation": "Đại hội III của Đảng đề ra Kế hoạch nhà nước 5 năm lần thứ nhất (1961 - 1965) nhằm mục tiêu trung tâm là xây dựng bước đầu cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội và thực hiện một bước công nghiệp hóa xã hội chủ nghĩa ở miền Bắc. Cải tạo XHCN cơ bản đã hoàn thành bước đầu ở kế hoạch 3 năm (1958 - 1960), còn cụm từ 'công nghiệp hóa, hiện đại hóa' là khái niệm từ thời kỳ Đổi mới sau này.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "198",
+      "pdfPage": 95,
+      "pageImages": [
+        "/textbook_pages/p198.webp"
+      ],
+      "verbatimQuote": "Đại hội lần thứ III của Đảng đã đề ra và chỉ đạo thực hiện Kế hoạch nhà nước 5 năm lần thứ nhất (1961 - 1965) nhằm xây dựng bước đầu cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội, thực hiện một bước công nghiệp hóa xã hội chủ nghĩa và hoàn thành công cuộc cải tạo xã hội chủ nghĩa",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q149",
+    "question": "Nghị quyết Bộ Chính trị tháng 9/1954 nêu rõ 3 nhiệm vụ cụ thể trước mắt của cách mạng miền Nam là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đấu tranh đòi thi hành Hiệp định Giơnevơ; chuyển hướng công tác cho phù hợp điều kiện mới; tập hợp mọi lực lượng dân tộc, dân chủ, hòa bình, thống nhất, độc lập, đấu tranh nhằm lật đổ chính quyền bù nhìn do Pháp dựng nên, hoàn thành thống nhất Tổ quốc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đấu tranh đòi thi hành Hiệp định Giơnevơ; chuyển hướng công tác cho phù hợp điều kiện mới; tập hợp mọi lực lượng dân tộc, dân chủ, hòa bình, thống nhất, độc lập, đấu tranh nhằm lật đổ chính quyền bù nhìn thân Mỹ, hoàn thành thống nhất Tổ quốc"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đấu tranh đòi thi hành Hiệp định Giơnevơ; chuyển hướng công tác cho phù hợp điều kiện mới; tập hợp mọi lực lượng dân tộc, dân chủ, hòa bình, thống nhất, độc lập, đấu tranh nhằm lật đổ chính quyền bù nhìn của Pháp, hoàn thành thống nhất Tổ quốc"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đấu tranh đòi thi hành Hiệp định Giơnevơ; chuyển hướng công tác cho phù hợp điều kiện mới; tập hợp mọi lực lượng dân tộc, dân chủ, hòa bình, thống nhất, độc lập, đấu tranh nhằm lật đổ chính quyền bù nhìn thân Pháp, hoàn thành thống nhất Tổ quốc"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 35
+      }
+    ],
+    "explanation": "Nghị quyết Bộ Chính trị tháng 9/1954 xác định từ sau Hiệp định Giơnevơ, đế quốc Mỹ đã thay Pháp can thiệp trực tiếp và dựng lên chính quyền Ngô Đình Diệm ở miền Nam; do đó 3 nhiệm vụ trước mắt của cách mạng miền Nam là đòi thi hành Hiệp định, chuyển hướng công tác và tập hợp lực lượng đấu tranh lật đổ 'chính quyền bù nhìn thân Mỹ', hoàn thành thống nhất Tổ quốc. Ba phương án nhiễu đều sai ở chỗ vẫn ghi là chính quyền bù nhìn của Pháp hoặc thân Pháp.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "189",
+      "pdfPage": 90,
+      "pageImages": [
+        "/textbook_pages/p189.webp"
+      ],
+      "verbatimQuote": "Nghị quyết Bộ Chính trị tháng 9/1954 nêu rõ 3 nhiệm vụ cụ thể trước mắt của cách mạng miền Nam là: đấu tranh đòi thi hành Hiệp định; chuyển hướng công tác cho phù hợp điều kiện mới; tập hợp mọi lực lượng dân tộc, dân chủ, hòa bình, thống nhất, độc lập, đấu tranh nhằm lật đổ chính quyền bù nhìn thân Mỹ, hoàn thành thống nhất Tổ quốc.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q150",
+    "question": "Từ năm 1961, đế quốc Mỹ thực hiện chiến lược “Chiến tranh đặc biệt” ở miền Nam Việt Nam với công thức chiến tranh là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cố vấn, vũ khí Mỹ và quân chủ lực Việt Nam Cộng hòa"
+      },
+      {
+        "id": "opt_2",
+        "text": "Quân đội viễn chinh, vũ khí Mỹ và quân chủ lực Việt Nam Cộng hòa"
+      },
+      {
+        "id": "opt_3",
+        "text": "Quân đội chư hầu, vũ khí Mỹ và quân chủ lực Việt Nam Cộng hòa"
+      },
+      {
+        "id": "opt_4",
+        "text": "Tù binh, vũ khí Mỹ và quân chủ lực Việt Nam Cộng hòa"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 36
+      }
+    ],
+    "explanation": "Trong chiến lược 'Chiến tranh đặc biệt' (1961 - 1965), đế quốc Mỹ tiến hành chiến tranh thực dân mới dựa vào công thức 'cố vấn, vũ khí Mỹ và quân chủ lực Việt Nam Cộng hòa' kết hợp quốc sách 'ấp chiến lược'. Phương án có quân đội viễn chinh Mỹ hoặc quân chư hầu trực tiếp tham chiến thuộc về chiến lược 'Chiến tranh cục bộ' (1965 - 1968).",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "201",
+      "pdfPage": 96,
+      "pageImages": [
+        "/textbook_pages/p201.webp"
+      ],
+      "verbatimQuote": "Với công thức “cố vấn, vũ khí Mỹ và quân chủ lực Việt Nam Cộng hòa”, Mỹ và ngụy quyền Ngô Đình Diệm triển khai thực hiện kế hoạch bình định miền Nam trong vòng 18 tháng, dự định lập 17.000 ấp chiến lược là “quốc sách”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q151",
+    "question": "Tư tưởng chỉ đạo của Trung ương Đảng đối với cuộc cách mạng của nhân dân miền Nam trong Hội nghị lần thứ 21 (7/1973) là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chủ động phản công, chuẩn bị tiến lên hoàn toàn giải phóng miền Nam, thống nhất Tổ quốc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tích cực phản công, chuẩn bị tiến lên hoàn toàn giải phóng miền Nam, thống nhất Tổ quốc"
+      },
+      {
+        "id": "opt_3",
+        "text": "Kiên quyết phản công, chuẩn bị tiến lên hoàn toàn giải phóng miền Nam, thống nhất Tổ quốc"
+      },
+      {
+        "id": "opt_4",
+        "text": "Kiên trì phản công, chuẩn bị tiến lên hoàn toàn giải phóng miền Nam, thống nhất Tổ quốc"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 37
+      }
+    ],
+    "explanation": "Trước hành động phá hoại Hiệp định Paris của Mỹ - ngụy, Hội nghị lần thứ 21 Ban Chấp hành Trung ương Đảng khóa III (7/1973) khẳng định con đường cách mạng miền Nam vẫn là bạo lực cách mạng và nêu rõ tư tưởng chỉ đạo là: 'tích cực phản công, chuẩn bị tiến lên hoàn toàn giải phóng miền Nam, thống nhất Tổ quốc'. Cần nhớ chính xác cụm từ 'tích cực phản công' để không nhầm với các tính từ nhiễu như 'chủ động', 'kiên quyết' hay 'kiên trì'.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "229",
+      "pdfPage": 110,
+      "pageImages": [
+        "/textbook_pages/p229.webp"
+      ],
+      "verbatimQuote": "Trước tình hình nghiêm trọng nói trên, tháng 7/1973, Hội nghị lần thứ 21 Ban Chấp hành Trung ương Đảng khóa III đã nêu rõ con đường cách mạng của nhân dân miền Nam là con đường bạo lực cách mạng... Tư tưởng chỉ đạo của Trung ương Đảng là tích cực phản công, chuẩn bị tiến lên hoàn toàn giải phóng miền Nam, thống nhất Tổ quốc.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q152",
+    "question": "Quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng đánh đổ chính quyền Mỹ - Diệm là nội dung quan trọng của hội nghị nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hội nghị lần thứ 13 Ban Chấp hành Trung ương Đảng (12/1957)"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng (01/1959)"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hội nghị lần thứ 14 Ban Chấp hành Trung ương Đảng (11/1958)"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hội nghị lần thứ 16 Ban Chấp hành Trung ương Đảng (4/1959)"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 43
+      }
+    ],
+    "explanation": "Tháng 1/1959, Hội nghị lần thứ 15 (mở rộng) Ban Chấp hành Trung ương Đảng khóa II đã thông qua nghị quyết khẳng định cách mạng miền Nam phải sử dụng bạo lực cách mạng với hai lực lượng chính trị và vũ trang để đánh đổ ách thống trị Mỹ - Diệm. Hội nghị 13 (12/1957), Hội nghị 14 (11/1958) và Hội nghị 16 (4/1959) tập trung vào đánh giá khôi phục kinh tế, kế hoạch 3 năm và hợp tác hóa nông nghiệp ở miền Bắc.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "191",
+      "pdfPage": 91,
+      "pageImages": [
+        "/textbook_pages/p191.webp"
+      ],
+      "verbatimQuote": "Tháng 1/1959, Hội nghị Trung ương 15 (mở rộng) đã ra nghị quyết về tình hình cách mạng miền Nam với tinh thần cơ bản là tiếp tục cuộc cách mạng dân tộc dân chủ nhân dân, sử dụng bạo lực cách mạng với hai lực lượng chính trị và vũ trang, kết hợp đấu tranh chính trị với đấu tranh quân sự, tiến tới khởi nghĩa vũ trang giành chính quyền về tay nhân dân...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q153",
+    "question": "Để phá thế bao vây cô lập, phát triển lực lượng và giành thế chủ động, tháng 6/1950, lần đầu tiên Trung ương Đảng đã chủ trương mở chiến dịch tiến công quy mô lớn. Đó là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chiến dịch Biên giới"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chiến dịch Việt Bắc"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chiến dịch Tây Bắc"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chiến dịch Thượng Lào"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "kthp-2020-2021",
+        "examName": "KTHP 2020–2021",
+        "originalNumber": 6
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 43
+      }
+    ],
+    "explanation": "Tháng 6/1950, Ban Thường vụ Trung ương Đảng quyết định mở Chiến dịch Biên giới thu đông 1950 — chiến dịch quân sự lớn đầu tiên do quân ta chủ động tiến công nhằm tiêu diệt sinh lực địch, phá vòng vây cô lập và khai thông biên giới Việt - Trung. Chiến dịch Việt Bắc (1947) là chiến dịch phản công, còn Tây Bắc (1952) và Thượng Lào (1953) diễn ra sau Chiến dịch Biên giới.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "159-160",
+      "pdfPage": 75,
+      "pageImages": [
+        "/textbook_pages/p159.webp",
+        "/textbook_pages/p160.webp"
+      ],
+      "verbatimQuote": "Tháng 6/1950, Ban Thường vụ Trung ương Đảng quyết định mở Chiến dịch Biên giới thu đông 1950... Đây là chiến dịch quân sự lớn, quan trọng đầu tiên do quân ta chủ động tấn công... “đạt được mục tiêu diệt địch, kết thúc thời kỳ chiến đấu trong vòng vây”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q154",
+    "question": "Hội nghị lần thứ 18 Ban Chấp hành Trung ương Đảng (1/1970) và Hội nghị Bộ Chính trị (6/1970) đã đề ra chủ trương mới gì nhằm chống lại chiến lược “Việt Nam hóa chiến tranh”?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đánh mạnh về quân sự"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đánh mạnh về kinh tế"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đánh mạnh về chính trị"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đánh mạnh về ngoại giao"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "kthp-2020-2021",
+        "examName": "KTHP 2020–2021",
+        "originalNumber": 44
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 38
+      }
+    ],
+    "explanation": "Trước phản kích bình định cấp tốc của Mỹ - ngụy trong giai đoạn đầu 'Việt Nam hóa chiến tranh', Hội nghị Trung ương 18 (1/1970) và Hội nghị Bộ Chính trị (6/1970) chủ trương lấy nông thôn làm hướng tiến công chính, đẩy mạnh tác chiến chính quy của bộ đội chủ lực kết hợp phát triển mạnh mẽ chiến tranh nhân dân địa phương và ba thứ quân (đánh mạnh về quân sự để đẩy lùi bình định). Các mặt kinh tế, chính trị, ngoại giao không phải là trọng tâm chuyển hướng trực tiếp của hai hội nghị này.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "224-225",
+      "pdfPage": 108,
+      "pageImages": [
+        "/textbook_pages/p224.webp",
+        "/textbook_pages/p225.webp"
+      ],
+      "verbatimQuote": "Hội nghị lần thứ 18 Ban Chấp hành Trung ương Đảng (1/1970) và Hội nghị Bộ Chính trị (6/1970) đã đề ra chủ trương mới nhằm chống lại chiến lược “Việt Nam hóa chiến tranh”, lấy nông thôn làm hướng tiến công chính, tập trung ngăn chặn và đẩy lùi chương trình “bình định” của địch. Về mặt tác chiến, trong khi đẩy mạnh tác chiến chính quy của bộ đội chủ lực, phải kiên quyết thực hiện cho kỳ được một chuyển biến mạnh mẽ trong phong trào chiến tranh nhân dân địa phương, phát triển mạnh mẽ ba thứ quân",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q155",
+    "question": "Ngay sau khi quyết định chọn chiến dịch Điện Biên Phủ là trận quyết chiến chiến lược, ban đầu Trung ương Đảng đã xác định phương châm:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đánh nhanh, thắng nhanh"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đánh chắc, tiến chắc"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chắc thắng mới đánh, không chắc thắng không đánh"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đánh nhanh, tiêu diệt gọn"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "kthp-2020-2021",
+        "examName": "KTHP 2020–2021",
+        "originalNumber": 45
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 33
+      }
+    ],
+    "explanation": "Khi mới chuẩn bị chiến dịch Điện Biên Phủ cuối năm 1953 - đầu tháng 1/1954, phương châm tác chiến dự kiến ban đầu là 'Đánh nhanh, thắng nhanh'. Sau khi khảo sát thực tế tập đoàn cứ điểm của Pháp, Đại tướng Võ Nguyên Giáp quyết định chuyển sang phương châm 'Đánh chắc, tiến chắc', được Bộ Chính trị và Chủ tịch Hồ Chí Minh phê chuẩn và thực hiện thắng lợi từ ngày 13/3/1954.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "171-172",
+      "pdfPage": 81,
+      "pageImages": [
+        "/textbook_pages/p171.webp",
+        "/textbook_pages/p172.webp"
+      ],
+      "verbatimQuote": "Với phương châm “đánh chắc, tiến chắc”, “đánh chắc thắng”, ngày 13/3/1954, quân ta nổ súng tấn công địch ở phân khu phía bắc trung tâm Mường Thanh, mở màn Chiến dịch Điện Biên Phủ.",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 (tr. 171-172) chỉ nêu phương châm thực tế khi nổ súng là 'đánh chắc, tiến chắc', 'đánh chắc thắng', không trình bày chi tiết phương án 'đánh nhanh, thắng nhanh' ban đầu trước ngày 26/1/1954."
+    }
+  },
+  {
+    "id": "Q156",
+    "question": "Từ những năm 1950 trở đi, đế quốc Mỹ đã can thiệp ngày càng sâu vào chiến tranh ở Đông Dương. Theo đó, đến năm 1954, viện trợ của Mỹ cho thực dân Pháp đã tăng bao nhiêu % trong ngân sách chiến tranh ở Đông Dương?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "80%"
+      },
+      {
+        "id": "opt_2",
+        "text": "50%"
+      },
+      {
+        "id": "opt_3",
+        "text": "73%"
+      },
+      {
+        "id": "opt_4",
+        "text": "90%"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "kthp-2020-2021",
+        "examName": "KTHP 2020–2021",
+        "originalNumber": 48
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 44
+      }
+    ],
+    "explanation": "Từ năm 1950 đến năm 1954, viện trợ quân sự và tài chính của Mỹ cho thực dân Pháp tăng nhanh chóng; đến năm 1954 mức viện trợ này đã chiếm tới khoảng 80% ngân sách chiến tranh của Pháp ở Đông Dương (tài trợ phần lớn chi phí cho kế hoạch Nava). Các con số 50%, 73% và 90% không đúng với mốc năm 1954.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "169",
+      "pdfPage": 80,
+      "pageImages": [
+        "/textbook_pages/p169.webp"
+      ],
+      "verbatimQuote": "Nước Pháp lệ thuộc ngày càng sâu vào viện trợ quân sự Mỹ... Chi phí vật chất của kế hoạch Nava phần lớn do Mỹ thực hiện.",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 (tr. 169) nêu 'Chi phí vật chất của kế hoạch Nava phần lớn do Mỹ thực hiện', không ghi cụ thể tỷ lệ 80% ngân sách chiến tranh."
+    }
+  },
+  {
+    "id": "Q157",
+    "question": "Ngày 12/3/1945, Ban Thường vụ Trung ương Đảng ra Chỉ thị có tên là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "“Nhật - Pháp bắn nhau và hành động của chúng ta”"
+      },
+      {
+        "id": "opt_2",
+        "text": "“Kháng chiến kiến quốc”"
+      },
+      {
+        "id": "opt_3",
+        "text": "“Lời kêu gọi toàn quốc kháng chiến”"
+      },
+      {
+        "id": "opt_4",
+        "text": "“Kháng chiến nhất định thắng lợi”"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 1,
+    "chapterTitle": "Chương 1 (1930 - 1945)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 18
+      }
+    ],
+    "explanation": "Ngay sau cuộc đảo chính Nhật lật đổ Pháp đêm 9/3/1945, Ban Thường vụ Trung ương Đảng họp mở rộng tại Đình Bảng (Từ Sơn, Bắc Ninh) và ngày 12/3/1945 ban hành Chỉ thị 'Nhật - Pháp bắn nhau và hành động của chúng ta', phát động cao trào kháng Nhật cứu nước. Các văn kiện 'Kháng chiến kiến quốc' (25/11/1945), 'Lời kêu gọi toàn quốc kháng chiến' (19/12/1946) và 'Kháng chiến nhất định thắng lợi' (8/1947) đều ra đời sau Cách mạng Tháng Tám.",
+    "citation": {
+      "chapterSection": "Chương 1, Mục II.3",
+      "printedPage": "106",
+      "pdfPage": 49,
+      "pageImages": [
+        "/textbook_pages/p106.webp"
+      ],
+      "verbatimQuote": "Ngày 12/3/1945, Ban Thường vụ Trung ương Đảng ra Chỉ thị Nhật - Pháp bắn nhau và hành động của chúng ta, chỉ rõ bản chất hành động của Nhật ngày 9/3/1945 là một cuộc đảo chính tranh giành lợi ích giữa Nhật và Pháp;",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q158",
+    "question": "Đường lối kháng chiến toàn quốc của Đảng giai đoạn 1946 - 1950 được thể hiện trong những văn kiện lớn nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Toàn dân kháng chiến, Lời kêu gọi toàn quốc kháng chiến, Kháng chiến nhất định thắng lợi"
+      },
+      {
+        "id": "opt_2",
+        "text": "Toàn dân kháng chiến, Kháng chiến nhất định thắng lợi, Trường kỳ kháng chiến"
+      },
+      {
+        "id": "opt_3",
+        "text": "Lời kêu gọi toàn quốc kháng chiến, Kháng chiến nhất định thắng lợi, Trường kỳ kháng chiến"
+      },
+      {
+        "id": "opt_4",
+        "text": "Toàn dân kháng chiến, Lời kêu gọi toàn quốc kháng chiến, Trường kỳ kháng chiến"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 27
+      }
+    ],
+    "explanation": "Đường lối kháng chiến toàn quốc chống thực dân Pháp được hình thành, hoàn chỉnh và tập trung thể hiện trong ba văn kiện tiêu biểu: Chỉ thị 'Toàn dân kháng chiến' của Trung ương Đảng (12/12/1946), 'Lời kêu gọi toàn quốc kháng chiến' của Chủ tịch Hồ Chí Minh (19/12/1946) và tác phẩm 'Kháng chiến nhất định thắng lợi' của Tổng Bí thư Trường Chinh (8/1947). 'Trường kỳ kháng chiến' không phải tên một văn kiện gốc trong bộ ba văn kiện kinh điển này.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "150",
+      "pdfPage": 71,
+      "pageImages": [
+        "/textbook_pages/p150.webp"
+      ],
+      "verbatimQuote": "trong đó tập trung ở các văn bản: Chỉ thị Kháng chiến kiến quốc (25/11/1945), Chỉ thị Tình hình và chủ trương (3/3/1946), Chỉ thị Hòa để tiến (9/3/1946), Chỉ thị Toàn dân kháng chiến (12/12/1946), Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh (19/12/1946), tác phẩm Kháng chiến nhất định thắng lợi của đồng chí Trường Chinh (8/1947)...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q159",
+    "question": "Tại Đại hội đại biểu toàn quốc lần thứ II (2/1951), ai được bầu làm Tổng Bí thư của Đảng?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Trường Chinh"
+      },
+      {
+        "id": "opt_2",
+        "text": "Trần Phú"
+      },
+      {
+        "id": "opt_3",
+        "text": "Lê Hồng Phong"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hồ Chí Minh"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [
+      "DH-II"
+    ],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 28
+      }
+    ],
+    "explanation": "Tại Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) ở Chiêm Hóa, Tuyên Quang, đồng chí Hồ Chí Minh được bầu làm Chủ tịch Đảng và đồng chí Trường Chinh được bầu lại làm Tổng Bí thư. Trần Phú và Lê Hồng Phong giữ chức Tổng Bí thư ở các giai đoạn trước (1930 - 1931 và 1935 - 1936) và đều đã hy sinh trước năm 1945.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "164-165",
+      "pdfPage": 78,
+      "pageImages": [
+        "/textbook_pages/p164.webp",
+        "/textbook_pages/p165.webp"
+      ],
+      "verbatimQuote": "Đồng chí Hồ Chí Minh được bầu làm Chủ tịch Đảng, đồng chí Trường Chinh được bầu lại làm Tổng Bí thư.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q160",
+    "question": "Nhiệm vụ của cách mạng Việt Nam trong Chính cương Đảng Lao động Việt Nam được thông qua tại Đại hội đại biểu toàn quốc lần thứ II của Đảng là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đánh đuổi bọn đế quốc xâm lược, giành độc lập và thống nhất thật sự cho dân tộc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đánh đuổi thực dân xâm lược, đi lên xây dựng chủ nghĩa xã hội"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đánh đuổi thực dân Pháp và can thiệp Mỹ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đánh đuổi thực dân Pháp và bọn tay sai"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [
+      "DH-II"
+    ],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 29
+      }
+    ],
+    "explanation": "Chính cương Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) xác định nhiệm vụ cơ bản của cách mạng Việt Nam là: đánh đuổi bọn đế quốc xâm lược, giành độc lập và thống nhất thật sự cho dân tộc; xóa bỏ những di tích phong kiến và nửa phong kiến, làm cho người cày có ruộng; phát triển chế độ dân chủ nhân dân, gây cơ sở cho chủ nghĩa xã hội. Các phương án khác đều thiếu hoặc sai lệch nội dung Chính cương.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "162-163",
+      "pdfPage": 77,
+      "pageImages": [
+        "/textbook_pages/p162.webp",
+        "/textbook_pages/p163.webp"
+      ],
+      "verbatimQuote": "Nhiệm vụ của cách mạng Việt Nam là: “đánh đuổi bọn đế quốc xâm lược, giành độc lập và thống nhất thật sự cho dân tộc; xóa bỏ những di tích phong kiến và nửa phong kiến, làm cho người cày có ruộng, phát triển chế độ dân chủ nhân dân, gây cơ sở cho chủ nghĩa xã hội”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q161",
+    "question": "Trong cuộc kháng chiến chống thực dân Pháp, Đảng đã xác định phương châm tiến hành kháng chiến là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính"
+      },
+      {
+        "id": "opt_2",
+        "text": "Toàn dân, toàn diện, lâu dài, dựa vào quốc tế là chính"
+      },
+      {
+        "id": "opt_3",
+        "text": "Toàn dân, toàn diện, trực diện, dựa vào sức mình là chính"
+      },
+      {
+        "id": "opt_4",
+        "text": "Toàn dân, toàn diện, lâu dài, dựa vào các nước Đông Dương"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 30
+      }
+    ],
+    "explanation": "Nội dung cơ bản trong đường lối kháng chiến chống thực dân Pháp của Đảng là dựa trên sức mạnh toàn dân, tiến hành kháng chiến toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính. Các phương án nêu 'dựa vào quốc tế là chính', 'dựa vào các nước Đông Dương' hay 'trực diện' đều trái với nguyên tắc độc lập tự chủ và chiến tranh trường kỳ của Đảng.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "149",
+      "pdfPage": 70,
+      "pageImages": [
+        "/textbook_pages/p149.webp"
+      ],
+      "verbatimQuote": "Nội dung cơ bản của đường lối là: dựa trên sức mạnh toàn dân, tiến hành kháng chiến toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q162",
+    "question": "Để đánh bại âm mưu và kế hoạch Nava, Đảng đã có chủ trương gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Mở cuộc tiến công chiến lược Đông Xuân 1953 - 1954"
+      },
+      {
+        "id": "opt_2",
+        "text": "Mở chiến dịch Hòa Bình - Thượng Lào 1953 - 1954"
+      },
+      {
+        "id": "opt_3",
+        "text": "Mở chiến dịch Biên giới Thu Đông 1953"
+      },
+      {
+        "id": "opt_4",
+        "text": "Mở chiến dịch Điện Biên Phủ 1954"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 31
+      }
+    ],
+    "explanation": "Cuối tháng 9/1953, Bộ Chính trị họp bàn và thông qua chủ trương mở cuộc tiến công chiến lược Đông Xuân 1953 - 1954 nhằm tiêu diệt sinh lực địch, buộc địch phải phân tán lực lượng để đánh bại âm mưu tập trung binh lực của kế hoạch Nava (đỉnh cao là Chiến dịch Điện Biên Phủ năm 1954). Chiến dịch Biên giới diễn ra năm 1950 và Chiến dịch Hòa Bình diễn ra cuối 1951 - đầu 1952.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3",
+      "printedPage": "169-170",
+      "pdfPage": 80,
+      "pageImages": [
+        "/textbook_pages/p169.webp",
+        "/textbook_pages/p170.webp"
+      ],
+      "verbatimQuote": "Để đánh bại âm mưu và kế hoạch Nava, Đảng chủ trương mở cuộc tiến công chiến lược Đông Xuân 1953 - 1954... Cuối tháng 9/1953, Bộ Chính trị họp bàn và thông qua chủ trương tác chiến chiến lược Đông Xuân 1953 - 1954",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q163",
+    "question": "Chiến thắng nào đã căn bản đánh bại âm mưu đánh nhanh, thắng nhanh của thực dân Pháp?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Việt Bắc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Trung Du"
+      },
+      {
+        "id": "opt_3",
+        "text": "Biên giới"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hà Nam Ninh"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 32
+      }
+    ],
+    "explanation": "Trong chiến dịch Việt Bắc thu đông 1947 (15/10 - 21/12/1947), quân và dân ta đã bẻ gãy các mũi tiến công của thực dân Pháp, bảo toàn cơ quan đầu não và căn cứ địa kháng chiến, đánh bại hoàn toàn âm mưu, kế hoạch 'đánh nhanh, thắng nhanh' của thực dân Pháp. Các chiến dịch Biên giới (1950), Trung Du và Hà Nam Ninh (1950 - 1951) diễn ra ở giai đoạn ta chủ động mở chiến dịch tiến công.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2",
+      "printedPage": "154",
+      "pdfPage": 73,
+      "pageImages": [
+        "/textbook_pages/p154.webp"
+      ],
+      "verbatimQuote": "Sau 75 ngày đêm chiến đấu liên tục, oanh liệt, đến ngày 21/12/1947, quân và dân ta đã lần lượt bẻ gãy tất cả các mũi tiến công nguy hiểm của giặc Pháp... Ta đã bảo toàn được cơ quan đầu não và căn cứ địa kháng chiến, đánh bại âm mưu, kế hoạch đánh nhanh, thắng nhanh của thực dân Pháp.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q164",
+    "question": "Đại hội đại biểu toàn quốc lần thứ III (9/1960) xác định chiến lược cách mạng ở Việt Nam là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cách mạng dân tộc dân chủ nhân dân ở miền Nam và xây dựng chủ nghĩa xã hội ở miền Bắc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Củng cố, xây dựng Đảng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đập tan bộ máy ngụy quyền Sài Gòn và đánh đuổi đế quốc Mỹ xâm lược"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [
+      "DH-III"
+    ],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 34
+      }
+    ],
+    "explanation": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) tại Hà Nội xác định đường lối chiến lược chung là tiến hành đồng thời hai chiến lược cách mạng ở hai miền: đẩy mạnh cách mạng xã hội chủ nghĩa ở miền Bắc và tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam. Các phương án còn lại chỉ là bộ phận nhiệm vụ hoặc thuộc giai đoạn Đổi mới (công nghiệp hóa, hiện đại hóa).",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "193",
+      "pdfPage": 92,
+      "pageImages": [
+        "/textbook_pages/p193.webp"
+      ],
+      "verbatimQuote": "Đại hội xác định nhiệm vụ của cách mạng Việt Nam trong giai đoạn mới là phải thực hiện đồng thời hai chiến lược cách mạng khác nhau ở hai miền: Một là, đẩy mạnh cách mạng xã hội chủ nghĩa ở miền Bắc; Hai là, tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q165",
+    "question": "Tháng 12/1963, Trung ương Đảng họp Hội nghị lần thứ 9, xác định hình thức đấu tranh nào đóng vai trò quyết định trực tiếp thắng lợi trên chiến trường?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đấu tranh vũ trang"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đấu tranh chính trị"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đấu tranh vũ trang song song với đấu tranh chính trị"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đấu tranh vũ trang kết hợp với đấu tranh ngoại giao"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 35
+      }
+    ],
+    "explanation": "Tháng 12/1963, Hội nghị lần thứ chín Ban Chấp hành Trung ương Đảng khóa III đã xác định 'đấu tranh vũ trang đóng vai trò quyết định trực tiếp' thắng lợi trên chiến trường miền Nam trước cuộc Chiến tranh đặc biệt của Mỹ. Đấu tranh chính trị là cơ sở, song song với đấu tranh vũ trang theo chỉ đạo 1961 - 1962, nhưng đến Nghị quyết Trung ương 9 (12/1963) vai trò quyết định trực tiếp được khẳng định là đấu tranh vũ trang.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.1",
+      "printedPage": "203",
+      "pdfPage": 97,
+      "pageImages": [
+        "/textbook_pages/p203.webp"
+      ],
+      "verbatimQuote": "Tháng 12/1963, Trung ương Đảng họp Hội nghị lần thứ chín, xác định những vấn đề quan trọng về đường lối cách mạng miền Nam và đường lối đoàn kết quốc tế của Đảng. Nghị quyết Trung ương 9 đã xác định “đấu tranh vũ trang đóng vai trò quyết định trực tiếp” thắng lợi trên chiến trường.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q166",
+    "question": "Giai đoạn 1954 - 1972, đế quốc Mỹ đã tiến hành những chiến lược chiến tranh nào ở Việt Nam?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chiến tranh đơn phương, chiến tranh đặc biệt, chiến tranh cục bộ, Việt Nam hóa chiến tranh"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chiến tranh đặc biệt, chiến tranh cục bộ, Việt Nam hóa chiến tranh, chiến tranh từng phần"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chiến tranh thần tốc, chiến tranh cục bộ, chiến tranh đặc biệt, Việt Nam hóa chiến tranh"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chiến tranh phá hoại, chiến tranh cục bộ, chiến tranh đặc biệt, Việt Nam hóa chiến tranh"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 36
+      }
+    ],
+    "explanation": "Trong cuộc chiến tranh xâm lược thực dân mới ở miền Nam (1954 - 1975), đế quốc Mỹ lần lượt triển khai 4 chiến lược chiến tranh kế tiếp nhau: Chiến tranh đơn phương (1954 - 1960), Chiến tranh đặc biệt (1961 - 1965), Chiến tranh cục bộ (1965 - 1968) và Việt Nam hóa chiến tranh (1969 - 1973/1975). Các thuật ngữ 'chiến tranh từng phần' hay 'chiến tranh thần tốc' là phương án nhiễu không có trong hệ thống 4 chiến lược của Mỹ.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "205",
+      "pdfPage": 98,
+      "pageImages": [
+        "/textbook_pages/p205.webp"
+      ],
+      "verbatimQuote": "Trước nguy cơ thất bại hoàn toàn của chiến lược “Chiến tranh đặc biệt”... chính quyền của Tổng thống Mỹ L. Giônxơn quyết định tiến hành chiến lược “Chiến tranh cục bộ” (Local War Strategy) ở miền Nam.",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 trình bày rải rác các chiến lược qua tr. 200 (hình thức điển hình của chủ nghĩa thực dân mới 1954 - 1960), tr. 200-201 ('Chiến tranh đặc biệt'), tr. 205 ('Chiến tranh cục bộ') và tr. 224 ('Việt Nam hóa chiến tranh'), không dùng nguyên văn tên gọi 'Chiến tranh đơn phương'."
+    }
+  },
+  {
+    "id": "Q167",
+    "question": "Âm mưu thâm độc của đế quốc Mỹ khi tiến hành chiến lược “Việt Nam hóa chiến tranh” ở nước ta là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Dùng người Việt đánh người Việt"
+      },
+      {
+        "id": "opt_2",
+        "text": "Biến miền Nam trở thành quốc gia tư bản độc lập"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đưa miền Bắc trở về thời kỳ đồ đá"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chia cắt đất nước"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 37
+      }
+    ],
+    "explanation": "Sau thất bại của Chiến tranh cục bộ, từ đầu năm 1969 Tổng thống Mỹ R. Níchxơn triển khai chiến lược 'Việt Nam hóa chiến tranh' với chính sách thâm độc 'dùng người Việt Nam đánh người Việt Nam', rút dần quân Mỹ nhưng tăng cường quân đội Sài Gòn làm lực lượng xung kích thay thế để tiếp tục chiến tranh thực dân mới. Các phương án còn lại là mục tiêu chia cắt lâu dài từ năm 1954 hoặc đe dọa ném bom miền Bắc chứ không phản ánh đặc trưng cốt lõi của 'Việt Nam hóa chiến tranh'.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "224",
+      "pdfPage": 108,
+      "pageImages": [
+        "/textbook_pages/p224.webp"
+      ],
+      "verbatimQuote": "chủ trương thay chiến lược “Chiến tranh cục bộ” bằng chiến lược “Việt Nam hóa chiến tranh” (The Strategy Vietnamsation of the War), một chính sách rất thâm độc nhằm “dùng người Việt Nam đánh người Việt Nam” để tiếp tục cuộc chiến tranh xâm lược thực dân mới của Mỹ ở miền Nam.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q168",
+    "question": "Hiệp định Paris được ký kết vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "27/01/1973"
+      },
+      {
+        "id": "opt_2",
+        "text": "10/02/1973"
+      },
+      {
+        "id": "opt_3",
+        "text": "05/03/1973"
+      },
+      {
+        "id": "opt_4",
+        "text": "21/04/1973"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 39
+      }
+    ],
+    "explanation": "Sau thắng lợi 12 ngày đêm 'Điện Biên Phủ trên không' cuối năm 1972 và gần 5 năm đấu tranh ngoại giao bền bỉ, ngày 27/01/1973 Hiệp định về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam đã chính thức được ký kết tại Paris. Các mốc tháng 2, tháng 3 và tháng 4/1973 đều không đúng với ngày ký kết lịch sử này.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2",
+      "printedPage": "227",
+      "pdfPage": 109,
+      "pageImages": [
+        "/textbook_pages/p227.webp"
+      ],
+      "verbatimQuote": "Cuộc đấu tranh ngoại giao trên bàn Hội nghị Pari đã kéo dài 4 năm 8 tháng 14 ngày... và kết thúc vào ngày 27/1/1973 với việc ký kết “Hiệp định về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam”.",
+      "status": "verified"
+    }
+  }
+]

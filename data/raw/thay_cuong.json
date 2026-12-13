@@ -1,0 +1,1011 @@
+{
+  "source": "thay_cuong",
+  "source_file": "Đề thi/giữa kỳ thầy Cường.pdf",
+  "exam_title": "KIỂM TRA GIỮA KỲ MÔN LỊCH SỬ ĐẢNG (Thời gian làm bài: 30 phút)",
+  "total_questions": 40,
+  "note": "Số hóa trực tiếp bằng Tesseract 5.4 (vie) từ 9 trang PDF scan đề thầy Cường (tự sửa lỗi in trùng Câu 29 thứ hai thành Câu 39; đối chiếu sửa ký tự mờ từ CÂU-HỎI-LỊCH-SỬ-ĐẢNG (1).docx). Đáp án source_marked_answer bắt theo chấm đỏ (●) trên đề.",
+  "questions": [
+    {
+      "source": "thay_cuong",
+      "number": 1,
+      "stem": "Hội nghị Trung ương nào được coi là bước đột phá đầu tiên đỗi mới kinh tế của Đảng với chủ trương khắc phục những khuyết điểm, sai lầm trong quản lý kinh tê, trong cải tạo xã hội chủ nghĩa, phá bỏ những rào cản để cho “sản xuất bung ra”?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Llội nghị Trung ương 6 (8-1979)"
+        },
+        {
+          "label": "B",
+          "text": "Hội nghị Trung ương 6 (7-1984)"
+        },
+        {
+          "label": "C",
+          "text": "Hội nghị Trung ương 7 (12-1984)"
+        },
+        {
+          "label": "D",
+          "text": "Hội nghị Bộ Chính trị khoá V (8-1986)"
+        }
+      ],
+      "source_marked_answer": "A",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 2,
+      "stem": "Tháng 1 năm 1981, Ban Bí thư đã ban hành Chỉ thị số 100-CT/TW về vấn đề gì?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Về chuyên sang hạch toán kinh doanh xã hội chủ nghĩa."
+        },
+        {
+          "label": "B",
+          "text": "Về khoán sản phẩm đến nhóm và người lao động trong các hợp tác xã nông nghiệp."
+        },
+        {
+          "label": "C",
+          "text": "Về xây dựng nền kinh tế thị trường định hướng xã hội chủ nghĩa."
+        },
+        {
+          "label": "D",
+          "text": "Về chiến lược biển Việt Nam giai đoạn 1981—202]1."
+        }
+      ],
+      "source_marked_answer": "B",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 3,
+      "stem": "Hai nhiệm vụ chiến lược của cách mạng Việt Nam được đề ra tại Đại hội Đại biểu toàn quốc lần thứ V (27-31/3/198]1) là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Xóa bỏ cơ chế kinh tế bao cấp và chuyên sang xây dựng nền kinh tế thị trường."
+        },
+        {
+          "label": "B",
+          "text": "Phát triển kinh tế thị trường và xây dựng nhà nước pháp quyền."
+        },
+        {
+          "label": "C",
+          "text": "Xây dựng thành công chủ nghĩa xã hội và bảo vệ vững chắc Tô quốc Việt Nam xã hội chủ nghĩa."
+        },
+        {
+          "label": "D",
+          "text": "Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa và bảo vệ an ninh trật tự xã hội nền quốc phòng toàn dân."
+        }
+      ],
+      "source_marked_answer": "C",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 4,
+      "stem": "Hội nghị Trung ương 8 khoá V (6- 1985) được coi là bước đột phá thứ hai trong quá trình tìm tòi, đổi mới kinh tế khi Trung ương Đảng chủ trương:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Trao quyền tự chủ cho các doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "text": "Khoán sản phẩm cuối cùng đến nhóm hộ và hộ xã viên (gọi tắt là Khoán 10)"
+        },
+        {
+          "label": "C",
+          "text": "Xoá bỏ chế độ tập trung, bao cấp, chuyên hoạt động của các đơn vị kinh tế quốc doanh sang kinh doanh xã hội chủ nghĩa nhằm tạo ra động lực mạnh mẽ, giải phóng mọi năng lực sản xuất, thúc đẩy tiến bộ khoa học-kỹ thuật, phát triển kinh tế hàng hoá theo hướng đi lên chủ nghĩa xã hội với năng suất, chất lượng, hiệu quả ngày càng cao."
+        },
+        {
+          "label": "D",
+          "text": "Xoá bỏ cơ chế tập trung quan liêu hành chính bao cấp, lấy giá lương tiền là khâu đột phá để chuyên sang cơ chế hạch toán, kinh doanh xã hội chủ nghĩa."
+        }
+      ],
+      "source_marked_answer": "D",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 5,
+      "stem": "“Thực hiện nhất quán chính sách phát triển nhiều thành phần kinh tế. Đối mới cơ chế quản lý, xóa bö cơ chế tập trung quan liêu, hành chính, bao cấp chuyển hạch toán, kinh doanh, kết hợp kế hoạch sang với thị trường” là chủ trương được Trung ương Đảng đưa ra tại Đại hội nào?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Đại hội VI"
+        },
+        {
+          "label": "B",
+          "text": "Đại hội VII"
+        },
+        {
+          "label": "C",
+          "text": "Đại hội VIII"
+        },
+        {
+          "label": "D",
+          "text": "Đại hội IX"
+        }
+      ],
+      "source_marked_answer": "A",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 6,
+      "stem": "Quan điểm: \"Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế, phần đấu vì hòa bình, độc lập và phát triển\" được Đảng đề ra tại Đại hội Đại biểu toàn quốc lần thứ mấy?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Đại hội VIII"
+        },
+        {
+          "label": "B",
+          "text": "Đại hội IX"
+        },
+        {
+          "label": "C",
+          "text": "Đại hội X"
+        },
+        {
+          "label": "D",
+          "text": "Đại hội XI"
+        }
+      ],
+      "source_marked_answer": "B",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 7,
+      "stem": "Chủ đề của Đại hội Đại biểu toàn quốc lần thứ X(2006) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Đổi mới toàn diện, đồng bộ, đưa đất nước tiến lên theo con đường xã hội chủ nghĩa."
+        },
+        {
+          "label": "B",
+          "text": "Tiếp tục đổi mới, đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước."
+        },
+        {
+          "label": "C",
+          "text": "Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện cuộc đồi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển."
+        },
+        {
+          "label": "D",
+          "text": "Phát huy sức mạnh toàn dân tộc, đẩy mạnh công nghiệp"
+        }
+      ],
+      "source_marked_answer": "C",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 8,
+      "stem": "Tại Đại hội đại biểu lần thứ nhất của Đảng (3/1935), ai được bầu làm Tổng bí thư của Đảng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nguyễn Ái Quốc"
+        },
+        {
+          "label": "B",
+          "text": "Trần Phú"
+        },
+        {
+          "label": "C",
+          "text": "Tôn Đức Thắng"
+        },
+        {
+          "label": "D",
+          "text": "Lê Hồng Phong"
+        }
+      ],
+      "source_marked_answer": "D",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 9,
+      "stem": "Đại hội X có sự tiếp thu, bổ sung 2 đặc trưng mới của chủ nghĩa xã hội mà nhân dân ta xây dựng so với Cương lĩnh năm 199] là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "“Dân giảu, nước mạnh, công băng, dân chủ, văn mình; có Nhà nước pháp quyền xã hội chủ nghĩa của dân, cho dân, vì dân dưới sự lãnh đạo của Đảng cộng sản”."
+        },
+        {
+          "label": "B",
+          "text": "“Dân giảu, nước mạnh, dân chủ, văn mình; có Nhà nước pháp quyền zã hội chủ nghĩa của dân, cho dân, vi dân dưới sự lãnh đạo của Đảng cộng sản”,"
+        },
+        {
+          "label": "C",
+          "text": "“Dân giàu, nước mạnh, công băng, văn minh; có Nhà nước pháp quyền xã hội chủ nghĩa của dân, cho dân, vì dân dưới sự Jãnh đạo của Đảng cộng sản”."
+        },
+        {
+          "label": "D",
+          "text": "“Dân giàu, nước mạnh, công băng, dân chủ, văn min có Nhà nước dưới sự lãnh đạo của Đảng cộng sản”."
+        }
+      ],
+      "source_marked_answer": "A",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 10,
+      "stem": "Đại hội X lần đầu tiên đặt chú trọng hàng đã đến nhiệm vụ then chốt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộ"
+        },
+        {
+          "label": "B",
+          "text": "Xây dựng, chỉnh đốn Đảng."
+        },
+        {
+          "label": "C",
+          "text": "Coi giáo dục và đào tạo cùng với khoa học và côr nghệ là quốc sách hàng đầu."
+        },
+        {
+          "label": "D",
+          "text": "Củng cố an ninh, quốc phòng toàn dân."
+        }
+      ],
+      "source_marked_answer": "B",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 11,
+      "stem": "Quan điểm mới nổi bật của Đại hội X là gì?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Giữ vững hòa bình, ồn định để thực hiện thẳng lợi s nghiệp công nghiệp hóa, hiện đại hóa đất nước theo địn hướng xã hội chủ nghĩa."
+        },
+        {
+          "label": "B",
+          "text": "Xây dựng Đảng là nhiệm vụ theo chốt, kết hợp chặt ch với bảo vệ Đảng, bảo vệ vững chắc an ninh chính trị ní bộ."
+        },
+        {
+          "label": "C",
+          "text": "Dã cho phép Đảng viên làm kinh tế tư nhân, kê cả ' bản tư nhân nhưng yêu cầu phải tuân thủ điều lệ Đản nghị quyết của Đảng và quy định của pháp luật Nhà nưi đồng thời nêu cao tính tiền phong gương mẫu của ngu Đảng viên."
+        },
+        {
+          "label": "D",
+          "text": "Nỗ lực thực hiện thắng lợi nhiệm vụ trung tâm là pl triển kinh tế gắn với giải quyết tốt các vần đề xã hội, c mạnh công nghiệp hóa, hiện đại hóa; không ngừng n£ cao đời sống nhân dân, bảo đảm công băng xã hội, xây dựng nền kinh tế độc lập tự chủ, đồng thời chủ động hội I nhập kinh tế quốc té. Phát huy sức mạnh khối đại đoàn kết toàn dân tộc, mở rộng dân chủ xã hội chủ nghĩa di đôi với việc tăng cường trật tự kỷ cương, chú trọng giải quyết các vấn đề dân tộc, tôn giáo, nâng cao vai trò của Mặt trận Tổ g quốc và các đoàn thê nhân dân trong sự nghiệp bảo vệ Tô quốc."
+        }
+      ],
+      "source_marked_answer": "C",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 12,
+      "stem": "Đảng đã ban hành \"Nghị quyết chuyên đề về tăng cường sự lãnh đạo của Đảng đối với công tác;Ự thanh niên thời kỳ đẩy mạnh công nghiệp hóa, hiện đại th hóa” tại hội nghị trung ương nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hội nghị trung ương 8 khóa IX (7-2003)"
+        },
+        {
+          "label": "B",
+          "text": "Hội nghị trung ương 9 khóa XI (5-2014)"
+        },
+        {
+          "label": "C",
+          "text": "Hội nghị trung ương 8 khóa VII (1-1995)"
+        },
+        {
+          "label": "D",
+          "text": "Hội nghị trung ương 7 khóa X (7-2008)"
+        }
+      ],
+      "source_marked_answer": "C",
+      "needs_repair": true,
+      "note": "Phát hiện nhiều chấm đỏ: ['B', 'C']"
+    },
+    {
+      "source": "thay_cuong",
+      "number": 13,
+      "stem": "Tháng 11-2006, Bộ chính trị khóa X quyết định tổ chức cuộc vận động nào trong toàn Đảng, toàn ỚC dân?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Học tập và làm theo tấm gương đạo đức Hồ Chí Minh"
+        },
+        {
+          "label": "B",
+          "text": "Học tập, noi gương và làm theo tấm gương đạo đức Hồ Chí Minh"
+        },
+        {
+          "label": "C",
+          "text": "Học tập theo tấm gương đạo đức, phong cách Hồ Chí Minh"
+        },
+        {
+          "label": "D",
+          "text": "Học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh"
+        }
+      ],
+      "source_marked_answer": "A",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 14,
+      "stem": "Nội dung nối bật của Đại hội XI là thông qua cương lĩnh, chiến lược nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chiến lược phát triển kinh tế - xã hội 201 1đền 2030; Cương lĩnh xây dựng Đảng thời kỳ đôi mới."
+        },
+        {
+          "label": "B",
+          "text": "ẹ. Cương lĩnh xây dựng đất nước trong thời kỹ quá độ lên chủ nghĩa xã hội (bỏ sung, phát triển năm 2011); Chiến lược phát triển kinh tế - xã hội 201 1- 2020"
+        },
+        {
+          "label": "C",
+          "text": "Chiến lược biến Việt Nam 2011 đến 2030, tâm nhìn 2045; Cương lĩnh xây dựng chủ nghĩa xã hội giai đoạn hội nhập quốc tế."
+        },
+        {
+          "label": "D",
+          "text": "Chiến lược biển đảo đến 2030; Cương lĩnh xây dựng quốc phòng, an ninh 2045,"
+        }
+      ],
+      "source_marked_answer": "B",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 15,
+      "stem": "Mục tiêu, nhiệm vụ của quốc phòng, an ninh được Đại hội Đại biểu toàn quốc lần thứ XI xác định là g7",
+      "options": [
+        {
+          "label": "A",
+          "text": "Giữ vững vai trò lãnh đạo của đảng, kiên định mục tiêu độc lập dân tộc gắn với chủ nghĩa, kết hợp chặt chẽ hai nhiệm vụ chiến lược xây dựng và bảo vệ Tổ quốc, xây dựng sức mạnh tổng hợp, phát huy nội lực kết hợp với ngoại lực"
+        },
+        {
+          "label": "B",
+          "text": "..."
+        },
+        {
+          "label": "C",
+          "text": "Bảo vệ vững chắc độc lập, chủ quyền, thống nhất toàn vẹn lãnh thổ của Tổ quốc, bảo vệ Đảng, nhà nước, nhân dân và chế độ XHCN, giữ vững hòa bình, ổn định chính trị, bảo đảm an ninh quốc gia và trật tự, an toàn xã hội, chủ động ngăn chặn, làm thất bại mọi âm mưu và hành động chống phá của các thế lực thù địch đối với sự nghiệp cách mạng của nhân dân ta"
+        },
+        {
+          "label": "D",
+          "text": "..."
+        }
+      ],
+      "source_marked_answer": "B",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 16,
+      "stem": "Đại hội lần thứ VII (1991) của Đảng bầu ai giữ chức vụ Tổng Bí thư?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Lê Khả Phiêu"
+        },
+        {
+          "label": "B",
+          "text": "Nông Đức Mạnh"
+        },
+        {
+          "label": "C",
+          "text": "Nguyên Phú Trọng"
+        },
+        {
+          "label": "D",
+          "text": "Đỗ Mười"
+        }
+      ],
+      "source_marked_answer": "D",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 17,
+      "stem": "“Chủ trương phát triển công nghiệp, công nghệ và xây dựng giai cấp công nhân trong giai đoạn mới” được Trung ương Đảng khóa VII đưa ra tại hội nghị nào?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hội nghị Trung ương 7 (7-1994)"
+        },
+        {
+          "label": "B",
+          "text": "Hội nghị Trung ương 8 (1-1995)"
+        },
+        {
+          "label": "C",
+          "text": "Hội nghị Trung ương 3 (6-1992)"
+        },
+        {
+          "label": "D",
+          "text": "..."
+        }
+      ],
+      "source_marked_answer": "A",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 18,
+      "stem": "Việt Nam trở thành thành viên đầy đủ của Hiệp hội các quốc gia Đông Nam Á (ASEAN) vào thời gian nào?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Ngày 27-8-1995"
+        },
+        {
+          "label": "B",
+          "text": "Ngày 28-7-1995"
+        },
+        {
+          "label": "C",
+          "text": "Ngày 18-7-1995"
+        },
+        {
+          "label": "D",
+          "text": "Ngày 17-8-1995"
+        }
+      ],
+      "source_marked_answer": "B",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 19,
+      "stem": "Đại hội nào đánh dấu bước ngoặt của Đảng, đưa đất nước sang thời kỳ mới đẩy mạnh công nghiệp hóa, hiện đại hóa, xây dựng nước Việt Nam độc lập, dân chủ, giàu mạnh, xã hội công bằng, văn minh theo định hướng xã hội chủ nghĩa?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Đại hội VI"
+        },
+        {
+          "label": "B",
+          "text": "Đại hội IX"
+        },
+        {
+          "label": "C",
+          "text": "Đại hội VIII"
+        },
+        {
+          "label": "D",
+          "text": "Đại hội X"
+        }
+      ],
+      "source_marked_answer": "C",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 20,
+      "stem": "Đến năm 2015, Việt Nam đã thiết lập quan hệ đối tác chiến lược với bao nhiêu quốc gia trên thể giới?",
+      "options": [
+        {
+          "label": "A",
+          "text": "14"
+        },
+        {
+          "label": "B",
+          "text": "17"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "15"
+        }
+      ],
+      "source_marked_answer": "D",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 21,
+      "stem": "Chủ đề của Đại hội Đại biểu toàn quốc lần thứ XH (2016) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "text": "“Tăng cường xây dựng Đảng trong sạch, vững mạnh; phát huy sức mạnh toàn dân tộc, dân chủ xã hội chủ nghĩa; đẩy mạnh toàn diện, đồng bộ công cuộc đổi mới; bảo vệ vững chắc Tổ quốc, giữ vững môi trường hòa bình, ôn định; phấn đấu sớm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại”."
+        },
+        {
+          "label": "B",
+          "text": "“Đoàn kết — Dân chủ - Kỷ cương — Sáng tạo”."
+        },
+        {
+          "label": "C",
+          "text": "“Đoàn kết — Dân chủ - Kỷ cương- Đồi mới”."
+        },
+        {
+          "label": "D",
+          "text": "“Phát huy sức mạnh đại đoàn kết dân tộc”."
+        }
+      ],
+      "source_marked_answer": "A",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 22,
+      "stem": "Hội nghị Trung ương 4, khóa XII (10-2016) đã ra Nghị quyết vềvấn đề gì?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tiếp tục đẩy mạnh “Học tập tư tưởng, đạo đức, phong cách Hồ Chí Minh"
+        },
+        {
+          "label": "B",
+          "text": "Tiếp tục đồi mới mô hình tăng trưởng, nâng cao chất lượng tăng trưởng, năng suất lao động và sức cạnh tranh của nền kinh tế."
+        },
+        {
+          "label": "C",
+          "text": "Cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức, lực lượng vũ trang và người lao động trong doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "text": "Cải cách chính sách bảo hiểm xã hội."
+        }
+      ],
+      "source_marked_answer": "B",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 23,
+      "stem": "Nhằm tiếp tục phát triển kinh tế tư nhân, Hội nghị Trung ương 5, khóa XII (5-2017) đã có chủ trương gì?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tăng cường xây dựng, chỉnh đốn Đảng: ngăn chặn, đây lùi sự suy thoái về tư tưởng chính trị, đạo đức, lồi sống, những biểu hiện “tự diễn biến”, “tự chuyển hoá” trong nội bộ."
+        },
+        {
+          "label": "B",
+          "text": "Tập trung xây dựng đội ngũ cán bộ các cấp, nhất là cấp chiến lược, đủ phẩm chất, năng lực và uy tín, ngang tầm nhiệm vụ."
+        },
+        {
+          "label": "C",
+          "text": "Phát triển kinh tế tư nhân trở thành một động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa."
+        },
+        {
+          "label": "D",
+          "text": "Tăng cường công tác bảo vệ, chăm sóc và nâng cao sức khoẻ nhân dân trong tình hình mới."
+        }
+      ],
+      "source_marked_answer": "C",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 24,
+      "stem": "Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tằm nhìn đến năm 2045 được Trung ương Đảng khóa XII đưa ra tại hội nghị nào?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hội nghị Trung ương 6 (10-2017)"
+        },
+        {
+          "label": "B",
+          "text": "Hội nghị Trung ương 7 (5-2018)"
+        },
+        {
+          "label": "C",
+          "text": "Hội nghị Trung ương 4 (10-2016)"
+        },
+        {
+          "label": "D",
+          "text": "Hội nghị Trung ương 8 (10-2018)"
+        }
+      ],
+      "source_marked_answer": "D",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 25,
+      "stem": "Thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XII của Đảng, Bộ Chính trị khoá XII ban hành Chỉ thị 05-CT/TW của Bộ Chính trị (5-2016) về vấn đề gì?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Tiếp tục đẩy mạnh “Học tập tư tưởng, đạo đức, phong cách Hồ Chí Minh”"
+        },
+        {
+          "label": "B",
+          "text": "“Toàn dân xây dựng đời sống văn hóa mới”."
+        },
+        {
+          "label": "C",
+          "text": "“Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc”."
+        },
+        {
+          "label": "D",
+          "text": "“Xung kích phát triển kinh tế - xã hội và Bảo vệ Tổ quốc”."
+        }
+      ],
+      "source_marked_answer": "A",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 26,
+      "stem": "Ngày 23-10-2018, tại kỳ họp thứ 6, Quốc hội khóa XIV đã bầu ai giữ cương vị Chủ tịch nước Cộng hòa Xã hội chủ nghĩa Việt Nam nhiệm kỳ 2016-2021?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nguyễn Xuân Phúc"
+        },
+        {
+          "label": "B",
+          "text": "Nguyễn Phú Trọng"
+        },
+        {
+          "label": "C",
+          "text": "Nguyễn Tắn Dũng"
+        },
+        {
+          "label": "D",
+          "text": "Trần Đại Quang"
+        }
+      ],
+      "source_marked_answer": "B",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 27,
+      "stem": "Thực dân Pháp nổ súng xâm lược Việt Nam vào thời gian nào?",
+      "options": [
+        {
+          "label": "A",
+          "text": "1868"
+        },
+        {
+          "label": "B",
+          "text": "1878"
+        },
+        {
+          "label": "C",
+          "text": "$ 1858"
+        },
+        {
+          "label": "D",
+          "text": "1848"
+        }
+      ],
+      "source_marked_answer": "C",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 28,
+      "stem": "Đến năm 2018, Việt Nam có quan hệ ngoại giao với bao nhiều nước trong tổng số 193 nước thành viên Liên hợp quốc?",
+      "options": [
+        {
+          "label": "A",
+          "text": "208 nước"
+        },
+        {
+          "label": "B",
+          "text": "198 nước"
+        },
+        {
+          "label": "C",
+          "text": "178 nước"
+        },
+        {
+          "label": "D",
+          "text": "Ê 188 nước"
+        }
+      ],
+      "source_marked_answer": "D",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 29,
+      "stem": "Nguyên nhân khách quan nào dẫn tới những khuyết điểm, hạn chế trong quá trình Đảng lãnh đạo nhân dân ta tiến hành công cuộc đổi mới từ 1986 đến nay(2018)?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Đổi mới là một sự nghiệp to lớn, toàn diện, lâu dài, rất khó khăn, phức tạp, chưa có tiền lệ trong lịch sử. Tình hình thế giới và khu vực có những mặt tác động không thuận lợi; sự chống phá quyết liệt của các thế lực thù địch, phản động và cơ hội chính trị."
+        },
+        {
+          "label": "B",
+          "text": "Công tác nghiên cứu lý luận, tổng kết thực tiễn chưa được quan tâm đúng mức, đôi mới tư duy lý luận chưa kiên quyết, mạnh mẽ, có mặt còn lạc hậu, hạn chế so với chuyên biến nhanh của thực tiễn."
+        },
+        {
+          "label": "C",
+          "text": "Dự báo tình hình chậm và thiếu chỉnh xác làm ảnh hưởng đến chất lượng các quyết sách, chủ trương, đường lối của Đảng."
+        },
+        {
+          "label": "D",
+          "text": "Nhận thức, phương pháp và cách thức chỉ đạo tổ chức thực hiện chủ trương, đường lối, nghị quyết của Đảng và chính sách, pháp luật của Nhà nước còn nhiều hạn chế. Quyền hạn và chế độ trách nhiệm, nhất là quyền hạn và trách nhiệm của người đứng đầu không được quy định rõ ràng: thiếu cơ chế để kiểm soát quyền lực. Nhiều chủ trương, nghị quyết đúng không được tích cực triển khai thực hiện, kết quả đạt thấp. Một số chính sách không phù hợp với thực tiễn, chậm được sửa đồi, bồ sung."
+        }
+      ],
+      "source_marked_answer": "A",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 30,
+      "stem": "Đại hội nào được coi là “Đại hội khởi xướng đường lối đổi mới toàn diện, đánh dầu ngoặt phát triển mới trong thời kỳ quá độ lên chủ nghĩa xã hội”?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Đại hội VIII (1996)"
+        },
+        {
+          "label": "B",
+          "text": "Dại hội VỊ (1986)"
+        },
+        {
+          "label": "C",
+          "text": "Đại hội X (2006)"
+        },
+        {
+          "label": "D",
+          "text": "Đại hội XII (2016)"
+        }
+      ],
+      "source_marked_answer": "B",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 31,
+      "stem": "Mâu thuẫn cơ bản trong xã hội Việt Nam cuối thế kỷ 19 đầu thế kỷ 20 là gì?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Nông dân với địa chủ phong kiến; Tư sản với công nhân"
+        },
+        {
+          "label": "B",
+          "text": "Toàn thể dân tộc Việt Nam với đế quốc xâm lược; Tư sản với công nhân; Nông dân với tiểu tư sản, trí thức"
+        },
+        {
+          "label": "C",
+          "text": "Toàn thể dần tộc Việt Nam với đế quốc xâm lược; Nông dân với địa chủ phong kiến"
+        },
+        {
+          "label": "D",
+          "text": "Toàn thể dân tộc Việt Nam với đế quốc xâm lược; Tư Sản với công nhân."
+        }
+      ],
+      "source_marked_answer": "C",
+      "needs_repair": true,
+      "note": "Phương án B trên scan bị vệt gấp giấy, đã chuẩn hóa theo text gốc trên trang 8."
+    },
+    {
+      "source": "thay_cuong",
+      "number": 32,
+      "stem": "Nguyễn Ai Quốc đã rút ra kết luận quan trọng: “Muốn cứu nưúc và giải phóng dân tộc, không có con đường nào khác con đường cách mạng vô sắn” sau khi đọc tác phẩm nào?",
+      "options": [
+        {
+          "label": "A",
+          "text": "\"10 rên ngôn của Đảng cộng sản” của C.Mác và"
+        },
+        {
+          "label": "B",
+          "text": "“Sơ thảo lần thứ nhất những luận cương về vấn đề dân"
+        },
+        {
+          "label": "C",
+          "text": "“Tuyên ngôn của Đang cộng sản” của Lênin"
+        },
+        {
+          "label": "D",
+          "text": "“Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa” của Lênin"
+        }
+      ],
+      "source_marked_answer": "D",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 33,
+      "stem": "Năm 1929. ở Việt Nam xuất hiện những tổ chức cộng sản nào?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Đông Dương Cộng sản Đảng, An Nam Cộng sản Đảng, Đông Dương Cộng sản Liên đoàn"
+        },
+        {
+          "label": "B",
+          "text": "Hội Việt Nam Cách Thanh mạng niên, Đông Dương Cộng sản Liên đoàn, Đông Dương Cộng sản Đảng"
+        },
+        {
+          "label": "C",
+          "text": "Hội Việt Nam Cách mạng Thanh niền, Đồng Dm Cộng sản Đảng, An Nam Cộng sản Đảng + HỚNng"
+        },
+        {
+          "label": "D",
+          "text": "Hội Việt Nam Cách Mạng Thanh niên. An Nam Còng sản Đảng, Đồng Dương Cộng sản Liên đoàn m"
+        }
+      ],
+      "source_marked_answer": "A",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 34,
+      "stem": "ĐCS VN ra đời là sự kết hợp chặt chẽ của những yếu tố nào?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Chủ nghĩa Mác — Lênin: Phong trào dân tộc: Phong trào vêu nước"
+        },
+        {
+          "label": "B",
+          "text": "Chủ nghĩa Miếc — Lênin: Phong trào công nhân: Phong trào vều nước"
+        },
+        {
+          "label": "C",
+          "text": "Chủ nghĩa Mác — Lềênin: Phong trào công nhân; Cao trào cách mạng 1930- 193]"
+        },
+        {
+          "label": "D",
+          "text": "Chủ nghĩa Miác — Lênin: Phong trào dân tộc: Phong trào phản đề."
+        }
+      ],
+      "source_marked_answer": "B",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 35,
+      "stem": "Đại hội Đảng toàn quốc lần thứ hai của Đảng Lao Động Việt Nam đã thông qua một văn kiện mang tính chất cương lĩnh. Đó là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cương lĩnh cách mạng Việt Nam."
+        },
+        {
+          "label": "B",
+          "text": "Luận cương về cách mạng Việt Nam"
+        },
+        {
+          "label": "C",
+          "text": "Chính cương của Đảng Lao động Việt Nam"
+        },
+        {
+          "label": "D",
+          "text": "Cương lĩnh của Đảng Lao Động Việt Nam."
+        }
+      ],
+      "source_marked_answer": "C",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 36,
+      "stem": "Hiệp định Paris về chẩm dứt chiên tranh. lập lại hòa bình ở Việt Nam được ký khi nào?",
+      "options": [
+        {
+          "label": "A",
+          "text": "20/7/1954"
+        },
+        {
+          "label": "B",
+          "text": "22/12/1954"
+        },
+        {
+          "label": "C",
+          "text": "27/2/1972"
+        },
+        {
+          "label": "D",
+          "text": "27/1/1973"
+        }
+      ],
+      "source_marked_answer": "D",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 37,
+      "stem": "Đường lối của Đảng trong giai đoạn 1954 - 1964 xác định nhiệm vụ của cách mạng Việt Nam là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam"
+        },
+        {
+          "label": "B",
+          "text": "Cách mạng ruộng đất trên phạm vi cả nước"
+        },
+        {
+          "label": "C",
+          "text": "Cách mạng dân tộc dân chủ trên phạm vi cả nước"
+        },
+        {
+          "label": "D",
+          "text": "Cách mạng XHCN trên phạm vi cả nước"
+        }
+      ],
+      "source_marked_answer": "A",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 38,
+      "stem": "Trong cuộc kháng chiến chống thực dân Pháp, Đảng đã xác định phương châm tiến hành kháng chiến là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Toàn dân, toàn diện, lâu dài, dựa vào quốc tế là chính"
+        },
+        {
+          "label": "B",
+          "text": "Toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính"
+        },
+        {
+          "label": "C",
+          "text": "Toàn dân, toàn diện, trực diện, dựa vào sức mình là chính"
+        },
+        {
+          "label": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "source_marked_answer": "B",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 39,
+      "stem": "Hội nghị Trung ương lần thứ 11 (3/1965) và 12 (12/1965) đã đưa ra quyết tâm và mục tiêu chiến lược của cách mạng Việt Nam là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Xây dựng CNXH trên phạm vi cả nước"
+        },
+        {
+          "label": "B",
+          "text": "Đánh đuổi đế quốc Mỹ và bọn phản động tay sai"
+        },
+        {
+          "label": "C",
+          "text": "Kiên quyết đánh bại cuộc chiến tranh xâm lược của đế quốc Mỹ trong bất kì tình huống nào để bảo vệ miền Bắc, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước, tiến tới thực hiện hòa bình thông nhất nước nhà"
+        },
+        {
+          "label": "D",
+          "text": "Đánh đuổi đế quốc Mỹ, tiêu diệt ngụy quyền phản động và phong kiến tay sai."
+        }
+      ],
+      "source_marked_answer": "C",
+      "needs_repair": false
+    },
+    {
+      "source": "thay_cuong",
+      "number": 40,
+      "stem": "Đường lối toàn quốc kháng chiến chống thực dân Pháp xâm lược của Đảng đã xác định triển vọng của cuộc kháng chiến là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cuộc kháng chiến sẽ giành thắng lợi rực rỡ, thực dân Pháp sẽ đầu hàng không điều kiện"
+        },
+        {
+          "label": "B",
+          "text": "Cuộc kháng chiến sẽ gặp nhiều khó khăn và thu được ít thắng lợi"
+        },
+        {
+          "label": "C",
+          "text": "Kháng chiến thắng lợi và xây dựng thành công chủ nghĩa cộng sản"
+        },
+        {
+          "label": "D",
+          "text": "Dù lâu dài, gian khổ, khó khăn nhưng nhất định thắng lợi"
+        }
+      ],
+      "source_marked_answer": "D",
+      "needs_repair": false
+    }
+  ]
+}

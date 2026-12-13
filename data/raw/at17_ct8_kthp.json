@@ -1,0 +1,3296 @@
+{
+  "note": "Số hóa bằng Tesseract 5.4 (vie) đa luồng từ PDF/ảnh đề thi. Tuyệt đối không lấy radio button thí sinh tích (source_marked_answer = null). Đã khử trùng lặp nội bộ từng đề.",
+  "total_questions": 126,
+  "sources": {
+    "at17": {
+      "source": "at17",
+      "source_file": "Đề thi/Trắc nghiệm cuối kỳ AT17.pdf",
+      "exam_title": "Trắc nghiệm cuối kỳ môn Lịch sử Đảng - AT17",
+      "total_questions": 50,
+      "questions": [
+        {
+          "source": "at17",
+          "page": 1,
+          "number": 1,
+          "stem": "Triều đình nhà Nguyễn đã đầu hàng hoàn toàn thực dân Pháp thông qua hiệp ước nào sau đây?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Hiệp ước 1884"
+            },
+            {
+              "label": "B",
+              "text": "Hiệp ước 1862"
+            },
+            {
+              "label": "C",
+              "text": "Hiệp ước 1883 b"
+            },
+            {
+              "label": "D",
+              "text": "Hiệp ước 1874"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 2,
+          "number": 2,
+          "stem": "Nguyễn Ái Quốc lựa chọn con đườn g giải phóng dân tộc theo khuynh thời gian nào?",
+          "options": [
+            {
+              "label": "A",
+              "text": "1920"
+            },
+            {
+              "label": "B",
+              "text": "1925"
+            },
+            {
+              "label": "C",
+              "text": "1919 N"
+            },
+            {
+              "label": "D",
+              "text": "1930"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 3,
+          "number": 3,
+          "stem": "Năm 1929, ở Việt Nam xuất hiện những tổ chức Công sản nào?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đông Dương Cộng sản Đảng, An Nam Cộng sản Đăng bóng 00902 sản Liên đoàn"
+            },
+            {
+              "label": "B",
+              "text": "Hội Việt Nam Cách mạng Thanh niên, Đông Dương Công sản Đăng, An Nam công sản Đảng"
+            },
+            {
+              "label": "C",
+              "text": "Hội Việt Nam Cách mạng Thanh niên, An Nam Cộng sản mu Đông Dương Công sản tiên đoàn"
+            },
+            {
+              "label": "D",
+              "text": "Hội Việt Nam Cách mạng Thanh niên, Đông Dương Cộng sản Liên đoàn, Đông Dương Cộng sản Đảng"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 4,
+          "number": 4,
+          "stem": "Trước khi Chủ nghĩa Mác - Lênin được truyền bá vào Việt Nam, phong trào yêu nước ở Việt Nam chịu ảnh hưởng với những hệ tư tưởng nào?.",
+          "options": [
+            {
+              "label": "A",
+              "text": "tưởng phong kiến; tư sản"
+            },
+            {
+              "label": "B",
+              "text": "tưởng phong kiến, tôn giáo"
+            },
+            {
+              "label": "C",
+              "text": "Tư tưởng tư sản, lập hiến"
+            },
+            {
+              "label": "D",
+              "text": "Tư tưởng canh tân, dân sinh"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 5,
+          "number": 5,
+          "stem": "Đâu là giai cấp mới xuất hiện trong xã hội thuộc địa Việt Nam?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Công nhân; tư sản L0 Hi TẾ"
+            },
+            {
+              "label": "B",
+              "text": "Tưsản mạibảnvàtưsảndântộc Ï li l W ặ )"
+            },
+            {
+              "label": "C",
+              "text": "Tư sản mại bản và công nhân l (hi II li nh 1 Hạ in |"
+            },
+            {
+              "label": "D",
+              "text": "Công nhân; tư sản dân tộc II nh"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 6,
+          "number": 6,
+          "stem": "\"Không thành công thì thành nhân” là khẩu hiệu đấu tranh của tổ chức nào sau đây?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Việt Nam Quốc dân Đảng"
+            },
+            {
+              "label": "B",
+              "text": "Đông Dương Cộng sản Đảng"
+            },
+            {
+              "label": "C",
+              "text": "An Nam Cộng sản Đảng"
+            },
+            {
+              "label": "D",
+              "text": "Đông Dương Cộng sản Liên đoàn"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 7,
+          "number": 7,
+          "stem": "Nguyễn Ái Quốc đã rút ra kết luận quan trọng: “Muốn cứu nước và giải phóng dân tộc, không có con đường nào khác con đường cách mạng vô sản” sau khi đọc tác phẩm nào?",
+          "options": [
+            {
+              "label": "A",
+              "text": "\"Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa” của Lênin"
+            },
+            {
+              "label": "B",
+              "text": "“Tuyên ngôn của Đảng cộng`sản” của C.Mác và Ph.Ăngghen"
+            },
+            {
+              "label": "C",
+              "text": "“Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa” của C.Mác và Ph.Ăngghen"
+            },
+            {
+              "label": "D",
+              "text": "“Tuyên ngôn của Đảng cộng sản” của Lênin"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 8,
+          "number": 8,
+          "stem": "Luận cương Chính trị” của Đảng Cộng sản Đông Dương do ai khởi thảo và ra đời vào thời gian nào?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đồng chí Trần Phú khởi thảo vào tháng 10/1930"
+            },
+            {
+              "label": "B",
+              "text": "Đồng chí Trần Phú khởi thảo vào tháng 02/1930"
+            },
+            {
+              "label": "C",
+              "text": "Đồng chí Nguyễn Văn Cừ khởi thảo vào tháng 10/1930"
+            },
+            {
+              "label": "D",
+              "text": "Đồng chí Nguyễn Ái Quốc khởi thảo vào tháng 9/1930"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 9,
+          "number": 9,
+          "stem": "Sau 30 năm hoạt động cách mạng ở nước ngoài, lãnh tụ Nguyễn Ái Quốc đã trở về nước vào thời gian nào và làm việc ở đâu?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Tháng 01/1941 tại Pắc Bó- Cao Bằng"
+            },
+            {
+              "label": "B",
+              "text": "Tháng 01/1940 tại Tân Trào:Tuyên Quang"
+            },
+            {
+              "label": "C",
+              "text": "Tháng 9/1945 tại Ba Đình - Hà Nội"
+            },
+            {
+              "label": "D",
+              "text": "_\"C) Tháng 12/1946 tại Việt Bắc"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 10,
+          "number": 10,
+          "stem": "Phong trào cách mạng nào được coi là “Cuộc tổng diễn tập đầu tiên của Cách mạng Việt Nam”?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Phong trào cách mạng 1930-1931"
+            },
+            {
+              "label": "B",
+              "text": "Phong trào Vô sản hóa (cuối 1928-đầu 1929)"
+            },
+            {
+              "label": "C",
+              "text": "Phong trào dân chủ 1936-939"
+            },
+            {
+              "label": "D",
+              "text": "\"Phong trào Xô Viết Nghệ Tĩnh 1929"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 11,
+          "number": 11,
+          "stem": "Tại Hội nghị Bạn Chấp hành Trung ương Đảng lần thứ tám (10-19/5/1941), đã xác định nhiệm vụ chủ yếu trước mắt của cách mạng Việt Nam lúc này là",
+          "options": [
+            {
+              "label": "A",
+              "text": "Nhềm vụ giải phóng dân tộc"
+            },
+            {
+              "label": "B",
+              "text": "Nhiềm vụ giải phóng giai cấp"
+            },
+            {
+              "label": "C",
+              "text": "Nhêm vụ giải phóng dân tổề, giải phóng giai cấp"
+            },
+            {
+              "label": "D",
+              "text": "C> Đánh đồ địa chủ phong kiến"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 12,
+          "number": 12,
+          "stem": "Sau sự kiện Nhật nổ súng lật đổ Pháp để độc chiếm Đông Dương, ngày 12/3/1945, Ban Thường vụ Trung ương Đảng đã đề ra chủ trương chiến lược mới thông qua chỉ thị có tên là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "“Nhật, Pháp bắn nhau và hành động của chúng ta”"
+            },
+            {
+              "label": "B",
+              "text": "“Nhật lật đổ Pháp và hành động của chúng ta”."
+            },
+            {
+              "label": "C",
+              "text": "“Nhật đảo chính Pháp và hành động của chúng ta”"
+            },
+            {
+              "label": "D",
+              "text": "“Nhật đánh đổ Pháp và hành động của chúng ta”"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 13,
+          "number": 13,
+          "stem": "Từ khi thực dân Pháp áp đặt chính sách cai trị, xã hội Việt Nam mang tính chất gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Thuộc địa, nửa phong kiến"
+            },
+            {
+              "label": "B",
+              "text": "Nửa thuộc địa, nửa phong kiến"
+            },
+            {
+              "label": "C",
+              "text": "Thuộc địa, phụ thuộc"
+            },
+            {
+              "label": "D",
+              "text": "Nửa thuộc địa, phong kiến"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 14,
+          "number": 14,
+          "stem": "Một trong những đặc điểm cơ bản của giai cấp công nhân Việt Nam là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Ra đời trước giai cấp tư sản, trong cuộc khai thác thuộc địa lần thứ nhất của thực dân Pháp"
+            },
+            {
+              "label": "B",
+              "text": "Ra đời sau giai câp tư sản, khi nhà Nguyễn ký hiệp ước thừa nhận sự bảo hộ của Pháp ở Việt Nam"
+            },
+            {
+              "label": "C",
+              "text": "Ra đời trước giai câp tư sản, khi nhà Nguyễn ký hiệp ước thừa nhận sự bảo hộ của Pháp ở Việt Nam"
+            },
+            {
+              "label": "D",
+              "text": "Ra đời sau giai cấp tư sản, trong cuộc khai thác thuộc địa lần thứ nhất của thực dân Pháp"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 15,
+          "number": 15,
+          "stem": "Công lao to lớn của Nguyễn Ái Quốc (Hồ Chí Minh) trong quá trình vận động thành lập Đảng cộng sản Việt Nam được thể hiện ở nội dung nào sau đây?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chuẩn bị về tư tưởng, chính trị và tổ chức cho việc thành lập Đảng"
+            },
+            {
+              "label": "B",
+              "text": "Tham gia thành lập Hội liên hiệp thuộc địa và xuất bản Tạp chí Cộng sản"
+            },
+            {
+              "label": "C",
+              "text": "Thành lập Hội Việt Nam Cách mạng thanh niên và xuất bản báo Người cùng khổ"
+            },
+            {
+              "label": "D",
+              "text": "Xuất bản cuốn Đường Kách mệnh và thành lập Đông Dương Cộng sản Đảng"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 16,
+          "number": 16,
+          "stem": "Hiến pháp đầu tiên của nước Việt mm. chủ Cộng hoà được thông qua vào ngày tháng năm nào?",
+          "options": [
+            {
+              "label": "A",
+              "text": "09/11/1946"
+            },
+            {
+              "label": "B",
+              "text": "08/11/1946"
+            },
+            {
+              "label": "C",
+              "text": "10/11/1946"
+            },
+            {
+              "label": "D",
+              "text": "11/11/1946"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 17,
+          "number": 17,
+          "stem": "Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến vào thời gian nào?",
+          "options": [
+            {
+              "label": "A",
+              "text": "19/12/1946"
+            },
+            {
+              "label": "B",
+              "text": "18/12/1946"
+            },
+            {
+              "label": "C",
+              "text": "17/12/1946"
+            },
+            {
+              "label": "D",
+              "text": "20/12/1946"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 18,
+          "number": 18,
+          "stem": "Chỉ thị kháng chiến kiến quốc đã xác định khẩu hiệu cách mạng Việt Nam sau Cách mạng tháng Tám năm 1945 là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "(Dân tộc trên hết, Tổ quốc trên hết"
+            },
+            {
+              "label": "B",
+              "text": "(Dân tộc giải phóng"
+            },
+            {
+              "label": "C",
+              "text": "Ruộng đất cho dân cày"
+            },
+            {
+              "label": "D",
+              "text": "Đoàn kết dân tộc và thế giới"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 19,
+          "number": 19,
+          "stem": "Hiệp định sơ bộ ngày 06/3/1946 giữa tạ và Pháp nêu rõ: “Chính phủ Pháp công nhận Việt Nam là một...”.",
+          "options": [
+            {
+              "label": "A",
+              "text": "...quốc gia tự do, có chính phủ, nghị viện, tài chính và quân đội riêng nằm trong Liên bang Đông Dương thuộ khối Liên hiệp Pháp"
+            },
+            {
+              "label": "B",
+              "text": "...quốc gia độc lập, có chính phủ, nghị viện, tài chính và quân đội riêng nằm trong Liên bang Đông Dương thuộc khối Liên hiệp Pháp"
+            },
+            {
+              "label": "C",
+              "text": "...quốc gia dân chủ, có chính phủ, nghị viện, tài chính và quân đội riêng nằm trong Liên bang Đông Dương thuộc khối Liên hiệp Pháp"
+            },
+            {
+              "label": "D",
+              "text": "...quốc gia duy nhất, có chính phủ, nghị viện, tài chính và quân đội riêng nằm trong Liên bang Đông Dương thuộc khối Liên hiệp Pháp"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 20,
+          "number": 20,
+          "stem": "Để phá thế bao vây cô lập, phát triển lực lượng và giành thế chủ động, tháng 6/1950, lần đầu tiền TW Đảng đã chủ trương mở cuộc tiến công quy mô lớn với chiến dịch nào? [IẠ",
+          "options": [
+            {
+              "label": "A",
+              "text": "chiến dịch Biên giới"
+            },
+            {
+              "label": "B",
+              "text": "Chiến dịch Hòa Bình"
+            },
+            {
+              "label": "C",
+              "text": "Chiến dịch Điện Biên Phủ"
+            },
+            {
+              "label": "D",
+              "text": "chiến dịch Việt Bắc"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 21,
+          "number": 21,
+          "stem": "Sau ngày tuyên bố độc lập, Chính phủ lâm thời Việt Nam Dân chủ Cộng hòa đã xác định nhiệm vụ cấp bách cần giải quyết là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Diệt giặc đói, giặc dốt và giặc ngoại xâm"
+            },
+            {
+              "label": "B",
+              "text": "Diệt giặc đói và giặc ngoại xâm"
+            },
+            {
+              "label": "C",
+              "text": "Chống ngoại xâm và nội phản"
+            },
+            {
+              "label": "D",
+              "text": "Phát triển kinh tế xã hội 5 năm giai đoạn 1945-1950"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 21,
+          "number": 22,
+          "stem": "Để đàn áp phong trào cách mạng, Mỹ - Diệm đã ra bộ luật nào vào năm 1959?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Luật 10/59"
+            },
+            {
+              "label": "B",
+              "text": "CÔ” Luật 9/59"
+            },
+            {
+              "label": "C",
+              "text": "Luật 10/76"
+            },
+            {
+              "label": "D",
+              "text": "Luật 9/76"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 22,
+          "number": 23,
+          "stem": "Tại sao sau Hiệp định Pari 1973 về Việt Nam, tương quan lực lượng ở miền Nam thay đổi có lợi cho cách mạng?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Mỹ và đồng minh của Mỹ rút khỏi miền Nam"
+            },
+            {
+              "label": "B",
+              "text": "Vùng giải phóng được mở rộng và phát triển về mọi mặt"
+            },
+            {
+              "label": "C",
+              "text": "Miền Nam có hai chính quyền, hai quân đội, hai vùng kiểm soát"
+            },
+            {
+              "label": "D",
+              "text": "Miền Bắc đã chi viện cho miền Nam một khối lượng lớn về nhân lực và vật lực"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 22,
+          "number": 24,
+          "stem": "Đường lối của Đảng trong giai đoạn 1954-1964 xác định nhiệm vụ của cách mạng Việt Nam là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam"
+            },
+            {
+              "label": "B",
+              "text": "Cách mạng ruộng đất trên phạm vi cả nước"
+            },
+            {
+              "label": "C",
+              "text": "Cách mạng dân tộc dân chủ trên.phạm vi cả nước"
+            },
+            {
+              "label": "D",
+              "text": "s=m _ \"Cách mang XHCN trên pham vi cả nước"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 23,
+          "number": 25,
+          "stem": "Sau chiến thắng Phước Long, Bộ Chính trị đã bổ sung và hoàn chỉnh kế hoạch giải phóng miền Nam như thế nào?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Nếu thời cơ đến vào đầu hoặc cuối năm 1975 thì lập tức giải phóng miền Nam trong năm 1975"
+            },
+            {
+              "label": "B",
+              "text": "Giải phóng hoàn toàn miền Nam vào đầu năm 1975"
+            },
+            {
+              "label": "C",
+              "text": "Tiến hành tổng tiến công và nổi dậy giải phóng miền Nam trong năm 1976"
+            },
+            {
+              "label": "D",
+              "text": "Nếu thời cơ đến thì lập tức giải phóng toàn miền Nam trong hai năm 1975-1976"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 23,
+          "number": 26,
+          "stem": "Anh (chị) lựa chọn phương án thích hợp để hoàn thiện đoạn dữ liệu sau: “phương hướng cơ bản của cách mạng miền Nam là khởi nghĩa giành chính quyền về tay nhân dân bằng...\"",
+          "options": [
+            {
+              "label": "A",
+              "text": "con đường đấu tranh chính trị là chủ yếu, kết hợp đấu tranh vũ trang, đánh đổ ách thống trị Mỹ - Diệm."
+            },
+            {
+              "label": "B",
+              "text": "con đường bạo lực cách mạng lật đổ ách thống trị của Mỹ - Diệm"
+            },
+            {
+              "label": "C",
+              "text": "“Phong trào hòa bình” của trí thức và các tầng lớp nhân dân"
+            },
+            {
+              "label": "D",
+              "text": "Con đường đấu tranh chính trị của quần chúng lật đổ ách thống trị của Mỹ - Diệm"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 24,
+          "number": 27,
+          "stem": "Nghị quyết Bộ chính trị 01/1961 và 02/1962 đã xác định phương thức đấu tranh của cách mạng miền Nam là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Giữ vững tư tưởng chiến lược tiến công, đưa đấu tranh vũ trang lên song song với đấu tranh chính trị, tiến công địch trên 3 vùng chiến lược, bằng 3 mũi giáp công."
+            },
+            {
+              "label": "B",
+              "text": "Sử dụng lực lượng chính trị của quần chúng là chủ yếu, kết hợp đấu tranh chính trị và đấu tranh vũ trang để đánh đổ chính quyền độc tài phát xít của địch."
+            },
+            {
+              "label": "C",
+              "text": "Kết hợp đấu tranh quân sự với đấu tranh chính trị, trong đó đấu tranh quân sự có tác dụng quyết định trực tiếp"
+            },
+            {
+              "label": "D",
+              "text": "Kết hợp đấu tranh quân sự với đấu tranh chính trị, trong đó đấu tranh chính trị có tác dụng quyết định"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 25,
+          "number": 28,
+          "stem": "Phương châm chiến lược trong đường lối kháng chiến chống Mỹ, cứu nước trong giai đoạn 1965-1975 của Đảng là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đánh lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành thắng lợi quyết định tron thời gian tương đối ngắn trên chiến trường miền Nam"
+            },
+            {
+              "label": "B",
+              "text": "Toàn dân, lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành tháng lợi quyết địn trong thời gian tương đối ngắn trên chiến trường miền Nam"
+            },
+            {
+              "label": "C",
+              "text": "Toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành tháng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam"
+            },
+            {
+              "label": "D",
+              "text": "Toàn dân, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành thắng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 26,
+          "number": 29,
+          "stem": "Ý nghĩa lớn nhất của chiến thắng Điện Biên Phủ trên không là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Buộc Mỹ phải ký Hiệp định Pari"
+            },
+            {
+              "label": "B",
+              "text": "Buộc Mỹ ngừng ném bom ở miên Bắc"
+            },
+            {
+              "label": "C",
+              "text": "Buộc Mỹ phải rút quân khỏi miền Bắc „._"
+            },
+            {
+              "label": "D",
+              "text": "Buộc Mỹ tuyên bố thất bại ở miền Nam"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 26,
+          "number": 30,
+          "stem": "Nguyên nhân có tính chất quyết định đưa cuộc kháng chiến chống Mỹ cứu nước của nhân dân Việt Nam đi đến thắng lợi là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Sự lãnh đạo sáng suốt của Đảng, đứng đầu là chủ tịch Hồ Chí Minh"
+            },
+            {
+              "label": "B",
+              "text": "Phương pháp đấu tranh linh hoạt, kết hợp đấu tranh quân sự - chính trị - ngoại giao"
+            },
+            {
+              "label": "C",
+              "text": "Sự đoàn kết của nhân dân ba nước Đông Dương và nhân dân lao động trên toàn thế giới, đặc biệt là nhân dân Mỹ"
+            },
+            {
+              "label": "D",
+              "text": "Nhân dân ta giàu lòng yêu nước, đoàn kết, sáng tạo"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 27,
+          "number": 31,
+          "stem": "Đại hội đại biểu toàn quốc lần thứ V của Đảng diễn ra vào thời gian nào?",
+          "options": [
+            {
+              "label": "A",
+              "text": "1982"
+            },
+            {
+              "label": "B",
+              "text": "1986"
+            },
+            {
+              "label": "C",
+              "text": "1976 à"
+            },
+            {
+              "label": "D",
+              "text": "1979"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 27,
+          "number": 32,
+          "stem": "Một trong ba đặc điểm lớn của cách mạng Việt Nam trong giai đoạn mới mà Đại hội IV đã chỉ ra là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Nền kinh tế còn phổ biến là sản xuất nhỏ tiến thẳng lên CNXH, bỏ qua giai đoạn phát triển TBCN."
+            },
+            {
+              "label": "B",
+              "text": "Nền kinh tế đã được khôi phục và hàn gắn sau chiến tranh, cho phép tiến thắng, tiến mạnh lên CNXH."
+            },
+            {
+              "label": "C",
+              "text": "Nền kinh tế đã có những bước phát triển mới, cho phép bước sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa."
+            },
+            {
+              "label": "D",
+              "text": "Nền kinh tế còn phổ biến là sản xuất nhỏ song đã có những bước phát triển mới về khoa học kỹ thuật."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 28,
+          "number": 33,
+          "stem": "Đại hội V của Đảng đã chỉ rõ nội dung, bước đi, cách làm thực hiện công nghiệp hóa xã hội chủ nghĩa trong chặng đường đầu tiên là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Tập trung sức phát triển mạnh nông nghiệp, coi nông nghiệp là mặt trận hàng đầu."
+            },
+            {
+              "label": "B",
+              "text": "Ra sức phát triển công nghiệp nặng, trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ."
+            },
+            {
+              "label": "C",
+              "text": "Công nghiệp hóa, hiện đại hóa là nhiệm vụ trung tâm trong suốt thời kỳ quá độ"
+            },
+            {
+              "label": "D",
+              "text": "Ưu tiên nhiệm vụ công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 29,
+          "number": 34,
+          "stem": "Tại hội nghị Trung ương 8 khóa V (6/1985), Trung ương Đảng đã đề ra chủ trương gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Xóa bỏ cơ chế tập trung quan liêu hành chính bao cấp, lấy giá lương tiền là khâu đột phá để chuyển sang cơ chế hạch toán, kinh doanh xã hội chủ nghĩa."
+            },
+            {
+              "label": "B",
+              "text": "Xóa bỏ cơ chế kinh tế kế hoạch hóa tập trung quan liêu bao cấp sang thực hiện nền kinh tế hàng hóa nhiều thành phần."
+            },
+            {
+              "label": "C",
+              "text": "Xóa bỏ cơ chế kinh tế kế hoạch hóa tập trung quan liêu bao cấp sang thực hiện nền kinh tế thị trường."
+            },
+            {
+              "label": "D",
+              "text": "Xóa bỏ cơ chế kinh tế kế hoạch hóa tập trung quan liêu bao cấp sang thực hiện sự nghiệp công nghiệp hóa, hiện đại hóa đất nước"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 30,
+          "number": 35,
+          "stem": "Đại hội VI được coi là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đại hội khởi xướng đường lối đổi mới toàn diện, đánh dấu bước ngoặt phát triển mới trong thời kỳ quá độ lên chủ nghĩa xã hội"
+            },
+            {
+              "label": "B",
+              "text": "Đại hội khởi xướng đường lối đổi mới toàn diện, đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước"
+            },
+            {
+              "label": "C",
+              "text": "Đại hội khởi xướng đường lối đổi mới toàn diện, đẩy mạnh công nghiệp hóa, hiện đại hóa gắn với phát triển kinh tế trí thức"
+            },
+            {
+              "label": "D",
+              "text": "Đại hội khởi xướng đường lối đổi mới toàn diện, phát huy thế mạnh mọi nguồn lực để phát triển đất nước."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 31,
+          "number": 36,
+          "stem": "Điền tiếp vào dấu ba chấm để hoàn thiện mệnh đề sau: “Về cải tạo xã hội chủ nghĩa, Nhà nước công nhận sự tồn tại lâu dài của nhiều thành phần kinh tế. Nâng cao vai trò chủ đạo của nên.... phát huy khả năng tích cực của các thành phần kinh tế khác” (Văn kiện Đại hội VI của Đảng Cộng sản Việt Nam)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Kinh tế quốc doanh"
+            },
+            {
+              "label": "B",
+              "text": "Kinh tế tập thể"
+            },
+            {
+              "label": "C",
+              "text": "Kinh tế tư bản tư nhân"
+            },
+            {
+              "label": "D",
+              "text": "Kinh tế có vốn đầu tư nước ngoài"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 32,
+          "number": 37,
+          "stem": "Trong các đặc trưng về xã hội XHCN ở Việt Nam sau đây, đặc trưng nào được xác định tại Đại hội VII (1991) của Đảng?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Xã hội do nhân dân lao động làm chủ"
+            },
+            {
+              "label": "B",
+              "text": "Xây dựng chế độ làm chủ tập thể XHCN"
+            },
+            {
+              "label": "C",
+              "text": "Xây dựng con người mới XHCN"
+            },
+            {
+              "label": "D",
+              "text": "Xây dựng nền sản xuất lớn XHCN và nền văn hoá mới XHCN"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 33,
+          "number": 38,
+          "stem": "Điểm mới nổi bật bao trùm của Đại hội VII (1991) là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Thông qua 2 văn kiện quan trọng Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH và Chiến lượ định, phát triển kinh tế xã hội đến năm 2000"
+            },
+            {
+              "label": "B",
+              "text": "Lần đầu tiên Đại hội nêu rõ 6 đặc trưng cơ bản và 7 phương hướng lớn của xã hội xã hội chủ nghĩa do nhân dân ta xây dựng"
+            },
+            {
+              "label": "C",
+              "text": "Lần đầu tiền đưa ra chủ trương tự đối mới, tự chỉnh đốn Đảng; học tập và làm theo tấm gương đạo đức Hồ Chí Minh"
+            },
+            {
+              "label": "D",
+              "text": "Chủ trương mở rộng đa dạng hóa, đa phương hóa quan hệ đối ngoại cả về chính trị, kinh tế, văn hóa và khoe học kỹ thuật, cả về Đảng, Nhà nước và các đoàn thể nhân dân."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 34,
+          "number": 39,
+          "stem": "Đâu là đặc trưng tổng quát về mục tiêu xây dựng chủ nghĩa xã hội ở Việt Nam đã được bổ sung trong báo cáo chính trị của Ban Chấp hành Trung ương tại Đại hội VIII?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Dân giàu, nước mạnh, xã hội công bằng, văn mình"
+            },
+            {
+              "label": "B",
+              "text": "Do nhân dân lao động làm chủ"
+            },
+            {
+              "label": "C",
+              "text": "Có nền văn hóa tiến tiến đậm đà bản sắc dân tộc"
+            },
+            {
+              "label": "D",
+              "text": "Các dân tộc trong nước bình đẳng, đoàn kết và giúp đỡ lẫn nhau cùng tiến bộ"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 35,
+          "number": 40,
+          "stem": "Để đáp ứng yêu cầu tạo nguồn nhân lực có chất lượng trong thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa, Hội nghị Trung ương 2 khóa VIII (12/1996) đã ban hành hai nghị quyết quan trọng là?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Nhấn mạnh coi giáo dục đào tạo cùng với khoa học và công nghệ là quốc sách hàng đầu, là nhân tố quyết định tăng trưởng kinh tế và phát triển xã hội"
+            },
+            {
+              "label": "B",
+              "text": "Ban hành Nghị quyết xây dựng và phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc"
+            },
+            {
+              "label": "C",
+              "text": "Phát triển giáo dục đào tạo gắn với nhu cầu phát kinh tế xã hội, những tiến bộ khoa học công nghệ và củng quốc phòng an ninh"
+            },
+            {
+              "label": "D",
+              "text": "Vận dụng sáng tạo và phát triển chủ nghĩa Mác-Lênin, tư tưởng Hồ Chí Minh, kế thừa những giá trị văn hóa truyền thống của dân tộc, tiếp thu tinh hoa trí tuệ của nhân loại"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 36,
+          "number": 41,
+          "stem": "Quan điểm: “Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế, phấn đấu vì hòa bình, độc lập và phát triển” được Đảng đề ra tại Đại hội Đại biểu toàn quốc lần thứ mấy?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đại hội IX"
+            },
+            {
+              "label": "B",
+              "text": "Đại hội VIII"
+            },
+            {
+              "label": "C",
+              "text": "Đại hội X"
+            },
+            {
+              "label": "D",
+              "text": "Đại hội XI"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 37,
+          "number": 42,
+          "stem": "Đại hội IX đã đề ra Chiến lược phát triển kinh tế-xã hội 10 năm tiếp theo (2001-2010) với mục tiêu tổng quát là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại; tiếp tục đưa GDP năm 2010 lên gấp đôi so với năm 2000."
+            },
+            {
+              "label": "B",
+              "text": "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành một (_) nước công nghiệp theo hướng hiện đại; Đến giữa thế kỷ XXI đưa nước ta trở thành một nước công nghiệp hiện đại có thu nhập cao:"
+            },
+            {
+              "label": "C",
+              "text": "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành một (_) nước công nghiệp theo hướng hiện đại; tiếp tục đưa GDP năm 2010 lên gấp đồi so với năm 2000; Đến giữa thế kỷ XXI đưa nước ta trở thành một nước công nghiệp hiện đại có thu nhập cao"
+            },
+            {
+              "label": "D",
+              "text": "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại; tiếp tục đưa GDP năm 2010 lên gấp đôi so với năm 2000; Đến giữa thế kỷ XXI đưa nước ta trở thành một nước công nghiệp hiện đại có thu nhập cao, đời sống vật chất và tinh thần của nhân dân không ngừng nâng cao."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 38,
+          "number": 43,
+          "stem": "Đại hội X có sự tiếp thu, bổ sung 2 đặc trưng mới của chủ nghĩa xã hội mà nhân dân ta xây dựng so với Cương lĩnh năm 1991 là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "“Dân giàu, nước mạnh, công bằng, dân chủ, văn mình; có Nhà nước pháp quyền xã hội chủ nghĩa của dân, cho dân, vì dân dưới sự lãnh đạo của Đảng cộng sản”."
+            },
+            {
+              "label": "B",
+              "text": "“Dân giàu, nước mạnh, dân chủ, văn mình; có Nhà nước pháp quyền xã hội chủ nghĩa của dân, cho dân, vì dã dưới sự lãnh đạo của Đảng cộng sản”."
+            },
+            {
+              "label": "C",
+              "text": "“Dân giàu, nước mạnh, công bằng, văn minh; có Nhà nước pháp quyền xã hội chủ nghĩa của dân, cho dân, vì dân dưới sự lãnh đạo của Đảng cộng sản"
+            },
+            {
+              "label": "D",
+              "text": "“Dân giàu, nước mạnh, công bằng, dân chủ, văn minh; có Nhà nước dưới sự lãnh đạo của Đảng cộng sản”."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 39,
+          "number": 44,
+          "stem": "Quan điểm mới nổi bật của Đại hội X là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "cho phép Đảng viên làm kinh tế tư nhân, kế cả tư bản tư nhân nhưng yêu cầu phải tuân thủ điều lệ Đảng, nghị quyết của Đảng và quy định của pháp luật Nhà nước đồng thời nêu cao tính tiền phong gương mẫu củc người Đảng viên."
+            },
+            {
+              "label": "B",
+              "text": "Giữ vững hòa bình, ổn định để thực hiện thắng lợi sự nghiệp công nghiệp hóa, hiện đại hóa đất nước theo định hướng xã hội chủ nghĩa."
+            },
+            {
+              "label": "C",
+              "text": "Xây dựng Đảng là nhiệm vụ theo chốt, kết hợp chặt chẽ với bảo vệ Đảng, bảo vệ vững chắc an ninh chính trị nội bộ."
+            },
+            {
+              "label": "D",
+              "text": "lực thực hiện thắng lợi nhiệm vụ trung tâm là phát triển kinh tế gắn với giải quyết tốt các vấn đề xã hội, đây mạnh công nghiệp hóa, hiện đại hóa"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 40,
+          "number": 45,
+          "stem": "Nội dung nổi bật của Đại hội XI là thông qua cương lĩnh, chiến lược nào sau đây?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011); Chiến lược phát triển kinh tế- xã hội 2011- 2020"
+            },
+            {
+              "label": "B",
+              "text": "Cương lĩnh xây dựng Đảng thời kỳ đối mới; Chiến lược phát triển kinh tế- xã hội 2011đến 2030."
+            },
+            {
+              "label": "C",
+              "text": "Cương lĩnh xây dựng chủ nghĩa xã hội giai đoạn hội nhập quốc tế; Chiến lược biển Việt Nam 2011 đến 2030, tầm nhìn 2045."
+            },
+            {
+              "label": "D",
+              "text": "Cương lĩnh xây dựng quốc phòng, an ninh 2045; Chiến lược biển đảo đến 2030."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 41,
+          "number": 46,
+          "stem": "“Cương lĩnh xây dựng đất nước trong thời kỳ quả độ lên chủ nghĩa xã hội” được Đại hội XI thông qua có bổ sung hai đặc trưng bao trùm, tổng quát là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "“Dân giàu, nước mạnh, dân chủ, công bằng, văn minh”; “có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo”"
+            },
+            {
+              "label": "B",
+              "text": "“Dân giàu, nước mạnh, công bằng, dân chủ, văn minh”; “có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo”:"
+            },
+            {
+              "label": "C",
+              "text": "“Nước mạnh, dân giàu, dân chủ, công bằng, văn minh”; “có Nhà nước pháp quyền cộng sản chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo”"
+            },
+            {
+              "label": "D",
+              "text": "“Dân giàu, nước mạnh, dân chủ, công bằng, văn minh”; “có Nhà nước pháp quyền cộng sản chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo”"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 42,
+          "number": 47,
+          "stem": "Khẩu hiệu của Đại hội đại biểu toàn quốc lần thứ XII của Đảng là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đoàn kết-Dân chủ-Kỷ cương-Đổi mới"
+            },
+            {
+              "label": "B",
+              "text": "Đoàn kết-Dân chủ-Đổi mới-Sáng tạo"
+            },
+            {
+              "label": "C",
+              "text": "Dân chủ-Kỷ cương-Đổi mới-Sáng tạo"
+            },
+            {
+              "label": "D",
+              "text": "Đoàn kết-Kỷ cương-Đổi mới-Sáng tạo"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 43,
+          "number": 48,
+          "stem": "Thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XII của Đảng, Bộ Chính trị khoá XII bar hành Chỉ thị 05-CT/TW của Bộ Chính trị (5/2016) về vấn đề gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Tiếp tục đẩy mạnh “Học tập tư tưởng, đạo đức, phong cách Hồ Chí Minh\""
+            },
+            {
+              "label": "B",
+              "text": "“Toàn dân xây dựng đời sống văn hóa mới”."
+            },
+            {
+              "label": "C",
+              "text": "“Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc”."
+            },
+            {
+              "label": "D",
+              "text": "“Xung kích phát triển kinh tế - xã hội và Bảo vệ Tổ quốc”."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 44,
+          "number": 49,
+          "stem": "Đại hội XIII của Đảng đã xác định mục tiêu cụ thể đến năm 2025, kỷ niệm 50 năm giải phóng hoàn toàn miền Nam, thống nhất đất nước:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Việt Nam là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp"
+            },
+            {
+              "label": "B",
+              "text": "Việt Nam là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao"
+            },
+            {
+              "label": "C",
+              "text": "Việt Nam là nước phát triển, có công nghiệp hiện đại, thu nhập cao"
+            },
+            {
+              "label": "D",
+              "text": "Việt Nam là nước phát triển, công nghiệp hiện đại, thu nhập trung bình cao"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "at17",
+          "page": 45,
+          "number": 50,
+          "stem": "Đại hội XIII của Đảng đã xác định mục tiêu cụ thể đến năm 2030, kỷ niệm 100 năm thành lập Đảng là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Việt Nam là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao"
+            },
+            {
+              "label": "B",
+              "text": "Việt Nam là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp"
+            },
+            {
+              "label": "C",
+              "text": "Việt Nam là nước phát triển, có công nghiệp hiện đại, thu nhập cao"
+            },
+            {
+              "label": "D",
+              "text": "Việt Nam là nước phát triển, công nghiệp hiện đại, thu nhập trung bình cao"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        }
+      ]
+    },
+    "ct8": {
+      "source": "ct8",
+      "source_file": "Đề thi/Giua ki CT8.pdf",
+      "exam_title": "Kiểm tra giữa kỳ môn Lịch sử Đảng - CT8",
+      "total_questions": 61,
+      "questions": [
+        {
+          "source": "ct8",
+          "page": 28,
+          "number": 1,
+          "stem": "Trước khi Chủ nghĩa Mác - Lênin được truyền bá vào Việt Nam, phong trào yêu nước ở Việt Nam chịu ảnh hưởng với những hệ tư tưởng nào?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Tư tưởng phong kiến, tôn giáo"
+            },
+            {
+              "label": "B",
+              "text": "Tư tưởng phong kiến; tư sản"
+            },
+            {
+              "label": "C",
+              "text": "Tưtưởng tư sản, lập hiến"
+            },
+            {
+              "label": "D",
+              "text": "Tư tưởng canh tân, dân sinh"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 45,
+          "number": 2,
+          "stem": "Dưới chế độ thực dân phong kiến, giai cấp nông dân Việt Nam có yêu cầu bức thiết nhất là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "độc lập dân tộc"
+            },
+            {
+              "label": "B",
+              "text": "ruộng đất"
+            },
+            {
+              "label": "C",
+              "text": "quyền bình đẳng nam, nữ"
+            },
+            {
+              "label": "D",
+              "text": "được giảm tô, giảm tức"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 24,
+          "number": 3,
+          "stem": "Văn kiện nào của Đảng đặt nhiệm vụ chống đế quốc lên hàng đầu?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Luận cương chính trị tháng 10-1930"
+            },
+            {
+              "label": "B",
+              "text": "Thư của Trung ương gửi cho các cấp đảng bộ (12-1930)"
+            },
+            {
+              "label": "C",
+              "text": "(Nghị quyết Đại hội lần thứ nhất của Đảng (3-1935)"
+            },
+            {
+              "label": "D",
+              "text": "Chính cương văn tắt, Sách lược văn tắt (02/1930)"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 44,
+          "number": 4,
+          "stem": "Cùng với việc đề ra chủ trương cụ thể, trước mắt để lãnh đạo phong trào dân chủ 1936-1939, Ban Chấp hành Trung ương Đảng đã bắt đầu nhận thức lại vấn đề gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Vấn đề giải phóng dân tộc và xây dựng chủ nghĩa xã hội"
+            },
+            {
+              "label": "B",
+              "text": "Vấn đề giải phóng giai cấp và xây dựng chủ nghĩa cộng sản"
+            },
+            {
+              "label": "C",
+              "text": "Mối quan hệ giữa hai nhiệm vụ phản đế và điền địa"
+            },
+            {
+              "label": "D",
+              "text": "Vấn đề giải phóng dãn tộc, giải phóng giai cấp và giải phóng con người"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 4,
+          "number": 5,
+          "stem": "Một trong những chủ trương và sách lược của Trung ương Đảng trong việc đối phó với các lực lượng đế quốc sau Cách mạng tháng Tám năm 1945 là;",
+          "options": [
+            {
+              "label": "A",
+              "text": "Hạn - Việt thân thiện"
+            },
+            {
+              "label": "B",
+              "text": "Hoa - Việt hòa hảo"
+            },
+            {
+              "label": "C",
+              "text": "gi? Pháp = Việt thần thiện"
+            },
+            {
+              "label": "D",
+              "text": "Pháp = Việt hòa hảo"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 43,
+          "number": 6,
+          "stem": "Một trong những sách lược nhân nhượng của Đảng ta với quân Tưởng và tay sai ở miền Bắc sau Cách mạng tháng Tám là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Cung cấp toàn bộ lương thực, thực phẩm cho quân đội Tưởng và tay sai"
+            },
+            {
+              "label": "B",
+              "text": "Cho Việt Quốc, Việt Cách hai phần ba số ghế trong Quốc hội"
+            },
+            {
+              "label": "C",
+              "text": "Cho phép Tưởng đưa quân đội vào miền Nam nước ta"
+            },
+            {
+              "label": "D",
+              "text": "Chấp nhận cho quân Tưởng tiêu tiên quan kim, quốc tệ"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 2,
+          "number": 7,
+          "stem": "Nguyên nhãn của mọi nguyên nhãn dẫn tới thất bại của các phong trào yêu nước Việt Nam cuối thể kỷ XIX đấu thể kỷ XX là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "A., Không nhận thấy vai trò giai cấp lãnh đạo, mục tiêu cách mạng thiếu đúng đắn rõ ràng"
+            },
+            {
+              "label": "B",
+              "text": "Do hạn chế bởi điều kiện lịch sử, các nhà yêu nước đương đại đó không nhận thấy tính chất thời đại thay đổi"
+            },
+            {
+              "label": "C",
+              "text": "Thiếu một lý luận tiên phong soi đường, thiếu một đường lối cách mạng đúng đản, thiếu một giai cấp tiên tiến lãnh đạo"
+            },
+            {
+              "label": "D",
+              "text": "Các phong trào nố ra tự phát, lẻ tế thiếu sự liên kết thống nhất tạo thánh sức mạnh tổng hợp"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 29,
+          "number": 7,
+          "stem": "Ngay sau khi quyết định chọn chiến dịch Điện Biên Phủ là trận quyết chiến, chiến lược, ban đầu TW Đảng đã xác định phương châm tiến công là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đánh chắc thẳng chắc"
+            },
+            {
+              "label": "B",
+              "text": "Đánh nhanh thắng nhanh"
+            },
+            {
+              "label": "C",
+              "text": "Đánh nhanh, thắng chắc"
+            },
+            {
+              "label": "D",
+              "text": "Đánh chắc tiến chắc"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 3,
+          "number": 8,
+          "stem": "Phương hướng chiến lược” của cách mạng Việt Nam được đề ra trong Cương lĩnh chính trị đầu tiên do Nguyễn Ái Quốc soạn thảo là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chủ trương làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản"
+            },
+            {
+              "label": "B",
+              "text": "Chủ trương làm tư sản dân quyền cách mạng và địa tô cách mạng để đi tới cộng sản chủ nghĩa"
+            },
+            {
+              "label": "C",
+              "text": "Chủ trương làm địa tô cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản"
+            },
+            {
+              "label": "D",
+              "text": "Chủ trương làm tư sản dân quyền cách mạng để đi tới xã hội cộng sản"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 17,
+          "number": 8,
+          "stem": "Từ những năm 1950 trở đi, để quốc Mỹ đã can thiệp ngày càng sâu vào cuộc chiến tranh ở Đông Dương. Theo đó đến năm 1954, viện trợ của Mỹ cho Pháp đã chiếm bao nhiêu % trong ngân sách chiến tranh của Pháp ở Việt Nam?",
+          "options": [
+            {
+              "label": "A",
+              "text": "80%"
+            },
+            {
+              "label": "B",
+              "text": "90%"
+            },
+            {
+              "label": "C",
+              "text": "70%"
+            },
+            {
+              "label": "D",
+              "text": "60%"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 6,
+          "number": 9,
+          "stem": "Nội dung nào là sự bố sung, phát triển của Luận cương chính trị 10/1930 so với Cương lĩnh chính trị đầu tiên?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Cách mạng Đông Dương là cuộc cách mạng tư sản dân quyền do giai cấp công nhãn lãnh đạo, tiến thẳng lên CNXH, bỏ qua giai đoạn phát triển TRCN"
+            },
+            {
+              "label": "B",
+              "text": "Đánh đố để quốc và phong kiến, giành độc lập dân tộc và ruộng đất cho dẫn cày; đưa Đông Dương tiến thẳng lên CSCN, có thể bỏ qua giai đoạn phát triển TBCN"
+            },
+            {
+              "label": "C",
+              "text": "Giai cấp võ sản và nông dân là hai động lực chính của cách mạng, chủ trọng tập hợp và đoàn kết với các giai cấp, tăng lớp khác trong xã hội chống kẻ thử chung"
+            },
+            {
+              "label": "D",
+              "text": "Sự lãnh đạo của Đảng là nhãn tố quyết định mọi thắng lợi của cách mạng Việt Nam và Đông Dương, lấy lợi ích của công nông là cơ sở của mọi chủ trương"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 42,
+          "number": 9,
+          "stem": "Khó khăn nào lớn nhất đưa chính quyên cách mạng nước ta sau ngày 2-9- 1945 vào tình thế “ngàn cân treo sợi tóc\"?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Nạn đói, nạn dốt đang đe dọa nghiêm trọng."
+            },
+            {
+              "label": "B",
+              "text": "Âm mưu của Tưởng và Pháp."
+            },
+            {
+              "label": "C",
+              "text": "Các tổ chức phản cách mạng trong nước ngóc dậy chống phá cách mạng."
+            },
+            {
+              "label": "D",
+              "text": "Ngân quỹ nhà nước trống rỗng."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 35,
+          "number": 10,
+          "stem": "Điều khoản nào trong Hiệp định sơ bộ 06/3/1946 có lợi thực tế cho Việt Nam?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Pháp công nhận ta có chính phú, nghị viện, quân đội và tài chính riêng năm trong khối Liên hiệp Pháp."
+            },
+            {
+              "label": "B",
+              "text": "Chính phủ Việt Nam thỏa thuận cho 15.000 quân Pháp vào miền Bắc thay quân Tưởng."
+            },
+            {
+              "label": "C",
+              "text": "Hai bên thực hiện ngừng bắn ngay ở Nam Bộ."
+            },
+            {
+              "label": "D",
+              "text": "Pháp công nhận Việt Nam dân chủ cộng hoà là 1 quốc gia tự do."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 33,
+          "number": 11,
+          "stem": "Chiến thắng nào đã đưa cuộc kháng chiến chống Pháp sang giai đoạn phát triển cao hơn?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chiến dịch Biên Giới"
+            },
+            {
+              "label": "B",
+              "text": "Chiến dịch Thượng Lào"
+            },
+            {
+              "label": "C",
+              "text": "Chiến dịch Hà Nam Ninh"
+            },
+            {
+              "label": "D",
+              "text": "Chiến dịch Điện Biên Phủ"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 45,
+          "number": 12,
+          "stem": "Nét đặc sắc trong tác chiến có tính chất quyết định đến thẳng lợi của chiến dịch Điện Biên Phủ là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "đánh du kích và hầm hào"
+            },
+            {
+              "label": "B",
+              "text": "đánh hầm hào và bộc phá"
+            },
+            {
+              "label": "C",
+              "text": "đánh bộc phá và du kích"
+            },
+            {
+              "label": "D",
+              "text": "đánh hầm hào và pháo binh"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 5,
+          "number": 13,
+          "stem": "Ý nghĩa lớn nhất của chiến thắng Điện Biên Phủ trên không là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A.Buộc Mỹ phải ký Hiệp định Pari"
+            },
+            {
+              "label": "B",
+              "text": "Buộc Mỹ ngừng ném bom ở miền Bắc"
+            },
+            {
+              "label": "C",
+              "text": "Buộc Mỹ phải rút quân khỏi miền Bắc"
+            },
+            {
+              "label": "D",
+              "text": "Buộc Mỹ tuyên bố thất bại ở miền Nam"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 37,
+          "number": 13,
+          "stem": "Hình thức đấu tranh của phong trào \"Đồng khởi\" (1959-1960) là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Khởi nghĩa từng phãn tiến lên tổng khởi nghĩa"
+            },
+            {
+              "label": "B",
+              "text": "Kết hợp đấu tranh chính trị với đấu tranh vũ trang, khởi nghĩa giành chính quyền"
+            },
+            {
+              "label": "C",
+              "text": "Đấu tranh chính trị kết hợp với khởi nghĩa giành chính quyền"
+            },
+            {
+              "label": "D",
+              "text": "Đấu tranh chính trị là chủ yếu kết hợp với đấu tranh vũ trang"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 9,
+          "number": 14,
+          "stem": "Tính đúng đắn và sáng tạo của Đảng ta được thế hiện như thế nào trong cuộc kháng chiến chống Mỹ cứu nước (1954-1975)?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đưa miền Bắc tiến lên xã hội chủ nghĩa, tạo điều kiện giải phóng miền Nam"
+            },
+            {
+              "label": "B",
+              "text": "Xây dựng miền Bắc là hậu phương lớn và miền Nam là tiền tuyến lớn của cả nước"
+            },
+            {
+              "label": "C",
+              "text": "Tiến hành cách mạng xã hội chủ nghĩa ở hai miền đất nước"
+            },
+            {
+              "label": "D",
+              "text": "Tiến hành đồng thời cách mạng XHCN ở miền Bắc và cách mạng dần tộc dân chủ nhân dân ở miền Nam"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 42,
+          "number": 14,
+          "stem": "Hội nghị Trung ương lần thứ 11 (3/1965) và 12 (12/1965) đã đưa ra quyết tâm và mục tiêu chiến lược của cách mạng Việt Nam là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Kiên quyết đánh bại cuộc chiến tranh xâm lược của đế quốc Mỹ trong bất kì tình huống nào để bảo vệ miền Bắc, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước, tiến tới thực hiện hòa bình thống nhất nước nhà"
+            },
+            {
+              "label": "B",
+              "text": "Đánh đuối đế quốc Mỹ, bảo vệ vững chắc miền Bắc XHCN, thống nhất nước nhà, tiến tới xây dựng CNXH trên phạm vi cả nước"
+            },
+            {
+              "label": "C",
+              "text": "Đánh đuối đế quốc Mỹ và bọn phản động tay sai, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước"
+            },
+            {
+              "label": "D",
+              "text": "Đánh đuổi đế quốc Mỹ, tiêu diệt ngụy quyền phản động và phong kiến tay sai, bảo vệ vững chắc miền Bắc XHCN"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 1,
+          "number": 15,
+          "stem": "Dưỡng lối thế hiện sự lãnh đạo sảng suốt, độc đảo của Đảng ta ngay sau khi hiệp định Giơnevơ được kí kết là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Kết hợp chặt chẽ và giải quyết đúng đân mối quan hệ giữa hai nhiệm vụ cơ bản vừa kháng chiến vừa kiến quốc, chống đế quốc và chống phong kiến"
+            },
+            {
+              "label": "B",
+              "text": "Kháng chiến toàn diện trên tất cả các mặt trận, các lĩnh vực cá kinh tế, văn hóa, xã hồi, cải thiện đời sống nhãn dãn"
+            },
+            {
+              "label": "C",
+              "text": "Kết hợp nhuãn nhuyễn các hình thức đấu tranh trên các mặt trần, trong đó lấy đầu tranh quản sự làm năng cốt"
+            },
+            {
+              "label": "D",
+              "text": "Lấy xây dựng lực lượng vũ trang nhân dân làm chỗ dựa, nền táng đế củng cố, phái triển cơ sở hạ tăng chính trị - xã hội vững chắc"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 17,
+          "number": 15,
+          "stem": "Sau Hiệp định Giơnevơ năm 1954 về Đông Dương, nhân dân miền Bắc thực hiện nhiệm vụ cách mạng nào?",
+          "options": [
+            {
+              "label": "A",
+              "text": "((} Đấu tranh chống đế quốc Mỹ xâm lược và tay sai."
+            },
+            {
+              "label": "B",
+              "text": "Đấu tranh đòi thi hành Hiệp định Giơnevơ."
+            },
+            {
+              "label": "C",
+              "text": "Tiến hành cách mạng xã hội chủ nghĩa."
+            },
+            {
+              "label": "D",
+              "text": "Hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 6,
+          "number": 16,
+          "stem": "Mục tiêu nhất quán trong cương lĩnh và đường lối cách mạng của Đảng Cộng sản Việt Nam từ khi ra đời đến nay là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Kiên định mục tiêu độc lập dân tộc và chủ nghĩa xã hội"
+            },
+            {
+              "label": "B",
+              "text": "Kiên định và vận dụng, phát triển sáng tạo tư tưởng Hỗ Chí Minh"
+            },
+            {
+              "label": "C",
+              "text": "Kiên định đường lối đối mới của Đáng"
+            },
+            {
+              "label": "D",
+              "text": "Kiên định xây dựng chủ nghĩa xã hội"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 27,
+          "number": 16,
+          "stem": "Đại hội Đảng toàn quốc lần thứ III đã khẳng định vai trò của cách mạng miền Bắc là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Cách mạng miền Bắc có vai trò quyết định nhất đối với sự phát triển của cách mạng cả nước."
+            },
+            {
+              "label": "B",
+              "text": "Cách mạng miền Bắc có vai trò quyết định đối với sự nghiệp xây dựng chú nghĩa xã hội ở nước ta."
+            },
+            {
+              "label": "C",
+              "text": "Cách mạng miền Bắc có vai trò quyết định đối với sự nghiệp công nghiệp hóa hiện đại hóa đất nước."
+            },
+            {
+              "label": "D",
+              "text": "Cách mạng miền Bắc có vai trò quyết định nhất đối với sự thắng lợi của cách mạng miền Nam"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 21,
+          "number": 17,
+          "stem": "Với chiến thẳng của phong trào “Đồng Khởi”, quân và dân miền Nam đã làm phá sản chiến lược chiến tranh nào của Mỹ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chiến tranh đặc biệt"
+            },
+            {
+              "label": "B",
+              "text": "Chiến tranh đơn phương"
+            },
+            {
+              "label": "C",
+              "text": "Việt Nam hóa chiến tranh"
+            },
+            {
+              "label": "D",
+              "text": "Chiến tranh cục bộ"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 11,
+          "number": 18,
+          "stem": "Lý do nào là quan trọng nhất để Đảng ta chủ trương khi thì tạm thời hòa hoãn với Tưởng để chống Pháp, khi thì hoà hoãn với Pháp để đuổi Tướng?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chính quyền Việt Nam Dãn chủ Cộng hóa con non trẻ, không thế một lúc chống 2 thũ mạnh"
+            },
+            {
+              "label": "B",
+              "text": "Tưởng dũng bọn tay sai Việt quốc, Việt cách để phá cách mạng từ bên trong"
+            },
+            {
+              "label": "C",
+              "text": "Thực dân Pháp được sự giúp đỡ. hậu thuần của Anh, quay trở lại xâm lược Việt Nam lăn thử hai"
+            },
+            {
+              "label": "D",
+              "text": "Tưởng có nhiều ám mưu chống phá cách mạng Eri _ 5 c# 2 @ Search k. Lễ"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 37,
+          "number": 18,
+          "stem": "Quá trình khôi phục kinh tế, cải tạo xã hội chủ nghĩa ở miền Bắc (1954- 1960), Đảng đã chỉ đạo:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Lấy sản xuất nông nghiệp làm trọng tâm kết hợp với phát triển công nghiệp nặng"
+            },
+            {
+              "label": "B",
+              "text": "Lấy sản xuất nông nghiệp làm trọng tâm kết hợp với sản xuất hàng tiêu dùng"
+            },
+            {
+              "label": "C",
+              "text": "Lấy khôi phục và phát triển sản xuất nông nghiệp làm trọng tâm"
+            },
+            {
+              "label": "D",
+              "text": "Lấy khôi phục và phát triển công nghiệp nặng là trọng tâm"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 22,
+          "number": 19,
+          "stem": "Phương châm chiến lược trong đường lối kháng chiến chống Mỹ, cứu nước trong giai đoạn 1965-1975 của Đảng là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đánh lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành thắng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam"
+            },
+            {
+              "label": "B",
+              "text": "Toàn dân, lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành thẳng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam"
+            },
+            {
+              "label": "C",
+              "text": "Toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành thẳng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam"
+            },
+            {
+              "label": "D",
+              "text": "Toàn dân, dựa vào sức mình là chính, càng đánh càng mạnh; cần phải cố gắng đến mức độ cao, tập trung lực lượng của cả hai miền để mở những cuộc tiến công lớn, tranh thủ thời cơ giành thắng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 15,
+          "number": 20,
+          "stem": "Vì sao Chính phủ Việt Nam Dân chủ Cộng hòa ký với Pháp bản Hiệp định sơ bộ 6-3-1946?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Thực dân Pháp ö ạt tấn công, tăng cường khiêu khích và lấn chiếm"
+            },
+            {
+              "label": "B",
+              "text": "Tưởng rút quần về nước để đối phó với cách mạng Trung Quốc do Đảng Cộng sản Trung Quốc lãnh đạo"
+            },
+            {
+              "label": "C",
+              "text": "Lực lượng còn yếu so với Pháp, tránh đụng độ nhiều kẻ thù một lúc."
+            },
+            {
+              "label": "D",
+              "text": "Tập trung đánh Tướng, đuổi Tưởng về nước"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 7,
+          "number": 21,
+          "stem": "“Thắng lợi đó đã chứng minh sự đúng đắn của đường lối kháng chiến của Đảng, là mốc khởi đầu sự thay đối trong so sánh lực lượng có lợi cho cuộc kháng chiến của Việt Nam”. Là ý nghĩa của chiên dịch quản sự não?",
+          "options": [
+            {
+              "label": "A",
+              "text": "(}' A. Chiến dịch Biên Giới 1950"
+            },
+            {
+              "label": "B",
+              "text": "(Ca, B. Chiến dịch Việt Bắc 1947"
+            },
+            {
+              "label": "C",
+              "text": "Chiến địch Tây Bắc 1952"
+            },
+            {
+              "label": "D",
+              "text": "Chiến dịch Điện Biên Phù 1354"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 33,
+          "number": 21,
+          "stem": "Vì sao trong quá trình ra đi tìm đường cứu nước Nguyễn Ái Quốc lại lựa chọn cho Việt Nam con đường cách mạng vô sản?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Vì đó là con đường giúp giai cấp nõng dân của Việt Nam được giải phóng"
+            },
+            {
+              "label": "B",
+              "text": "Vì đó là con đường giải phóng được dân tộc, giải phóng giai cấp và giải phóng con người"
+            },
+            {
+              "label": "C",
+              "text": "Vì đó là con đường giải phóng được dần tộc Việt Nam đang bị áp bức"
+            },
+            {
+              "label": "D",
+              "text": "Vì đó là con đường giúp nhân dân Việt Nam đánh đổ được thực dân Pháp, đánh đố địa chủ, phong kiến"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 13,
+          "number": 22,
+          "stem": "Trong các điểm sau, chỉ ra điểm khác nhau giữa Cương lĩnh chính trị đầu tiên của Đảng và Luận cương chính trị 10/1530.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Vai trò lãnh đạo cách mạng"
+            },
+            {
+              "label": "B",
+              "text": "Phương pháp cách mạng"
+            },
+            {
+              "label": "C",
+              "text": "Chủ trương tập hợp lực lượng cách mạng"
+            },
+            {
+              "label": "D",
+              "text": "l@i Quan hệ giữa cách mạng Việt Nam với cách mạng thế giới."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 39,
+          "number": 23,
+          "stem": "Việc thành lập Đảng Cộng sản Việt Nam (tháng 2/1930), là một bước ngoặt vô cùng quan trọng trong lịch sử cách mạng Việt Nam. Điều này chứng tỏ:",
+          "options": [
+            {
+              "label": "A",
+              "text": "giai cấp vô sản ta đã trưởng thành và đủ sức lãnh đạo cách mạng"
+            },
+            {
+              "label": "B",
+              "text": "cách mạng Việt Nam đã trở thành một bộ phận khăng khít của cách mạng thế giới"
+            },
+            {
+              "label": "C",
+              "text": "cách mạng Việt Nam đã chấm dứt tình trạng khủng hoảng vẽ đường lối kéo dài mấy chục năm đầu thế ký XX"
+            },
+            {
+              "label": "D",
+              "text": "giai cấp vô sản và nông dân Việt Nam đã trở thành lực lượng cách mạng to lớn"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 14,
+          "number": 24,
+          "stem": "Vì sao nói: Đảng Cộng sản Việt Nam ra đời tháng 2/1930, là một bước ngoặt vĩ đại của cách mạng Việt Nam?",
+          "options": [
+            {
+              "label": "A",
+              "text": "từ đây, cách mạng Việt Nam sẽ đoàn kết với cách mạng thể giới và trở thánh một phán khăng khít của cách mạng thể giới"
+            },
+            {
+              "label": "B",
+              "text": "Vì từ đây, giai cấp công nhãn và nhân dân lao động Việt Nam sẽ tham gia một cách tự giác vào sự nghiệp đầu tranh cách mạng của nhãn dân thế giới"
+            },
+            {
+              "label": "C",
+              "text": "Vì đây là sự chuẩn bị tất yếu đầu tiên có tính chất quyết định cho những bước phải triển nhảy vọt trong tiến trình lịch sử của đán tộc Việt Nam,"
+            },
+            {
+              "label": "D",
+              "text": "Vi đã chấm dứt tình trạng khúng hoáng về đường lõi kéo dài mấy chục năm đầu thế kỹ XX và mở ra thời kỹ mới cho cách mạng Việt Nam"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 12,
+          "number": 25,
+          "stem": "Vị sao Đáng quyết định mở chiến dịch Biến giới 1950?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Tiêu diệt một bộ phần sinh lực địch, khai thông biên giới Việt - Trung, mở rộng vả củng cố căn cứ địa cách mạng"
+            },
+            {
+              "label": "B",
+              "text": "Tiêu diệt một bộ phận sinh lực địch, tạo điều kiện đế thúc đấy cuộc kháng chiến của Việt Nam tiến lên một bước"
+            },
+            {
+              "label": "C",
+              "text": "Tiêu diệt một bộ phần sinh lực địch, khai thông biên giới, mở đường liên lạc quốc giữa Việt Nam và Trung Quốc với các nước dân chủ thế giới"
+            },
+            {
+              "label": "D",
+              "text": "Tiêu diệt một bộ phần sinh lực địch, tạo điều kiện đế thúc đấy cuộc kháng chiến, tiến tới đánh bại kể hoạch Rơve"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 25,
+          "number": 26,
+          "stem": "Nguyên nhân trực tiếp nhất buộc Mỹ kí kết Hiệp định Pari (27/01/1973) về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Quân dân ta đã đập tan cuộc tập kích chiến lược đường không bằng máy bay B52 của Mỹ, làm nên trận “Điện Biên Phủ trên không”."
+            },
+            {
+              "label": "B",
+              "text": "Thất bại sau đòn bất ngờ của cuộc Tổng tiến công và nối dậy Xuân Mậu Thân 1968 và thất bại trong cuộc chiến tranh phá hoại miền Bắc lần thứ nhất."
+            },
+            {
+              "label": "C",
+              "text": "Thất bại nặng nẽ của Mỹ trong thực hiện chiến lược “Chiến tranh cục bộ” và chiến lược “Việt Nam hóa chiến tranh”"
+            },
+            {
+              "label": "D",
+              "text": "Cuộc Tiến công chiến lược năm 1972 đã chọc thủng ba phòng tuyến quan trọng của địch, buộc Mỹ phải tuyên bố “Mỹ hóa trở lại”."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 10,
+          "number": 27,
+          "stem": "Tiêu diệt một bộ phần quan trọng sinh lực địch; Khai thông biên giới Việt = Trung; Củng cố và mở rộng căn cứ địa Việt - Bắc. Đó là 3 mục đích trong chiến dịch nào của Việt Nam?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chiến dịch Việt Bắc thu đồng 1947"
+            },
+            {
+              "label": "B",
+              "text": "Chiến dịch Hoà Bình - Tây Bắc - Thượng Lảo,."
+            },
+            {
+              "label": "C",
+              "text": "Ghiến dịch Hoà Bình - Tây Bắc - Thượng Lào"
+            },
+            {
+              "label": "D",
+              "text": "Chiến dịch Biên giới thu đồng 1950"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 35,
+          "number": 28,
+          "stem": "Yếu tố nào góp phần tích cực cung cấp luận cứ cho việc xây dựng đường lối, chính sách, bảo vệ, phát triển nền tảng tư tưởng của Đảng, xây dựng, phát triển kinh tế, văn hóa, xã hội, con người Việt Nam và bảo vệ Tổ quốc?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Khoa học kỹ thuật, khoa học công nghệ"
+            },
+            {
+              "label": "B",
+              "text": "Khoa học xã hội và nhân văn, khoa học lý luận chính trị"
+            },
+            {
+              "label": "C",
+              "text": "Khoa học xã hội và nhân văn, khoa học công nghệ"
+            },
+            {
+              "label": "D",
+              "text": "Khoa học công nghệ, khoa học lý luận chính trị"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 7,
+          "number": 29,
+          "stem": "Điền vào chỗ chấm: “Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa có nhiều tiến bộ, tổ chức bộ máy nhà nước tiếp tục được hoàn thiện, hoạt động hiệu lực và hiệu quả hơn; bảo đảm thực hiện đồng bộ các quyền....” (Trích Văn kiện Đại hội đại biểu toàn quốc lần thứ XIII)",
+          "options": [
+            {
+              "label": "A",
+              "text": "(}: hợp pháp, hành pháp và tư pháp"
+            },
+            {
+              "label": "B",
+              "text": "hành pháp, lập pháp và tư pháp"
+            },
+            {
+              "label": "C",
+              "text": "hành pháp, tư pháp và lập pháp"
+            },
+            {
+              "label": "D",
+              "text": "lập pháp, hành pháp và tư pháp"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 27,
+          "number": 30,
+          "stem": "Khái quát cao những thành tựu của đất nước qua 35 năm đổi mới dưới sự lãnh đạo của Đảng, Văn kiện Đại hội đại biểu toàn quốc lần thứ XIII đã đưa ra khẳng định nào dưới đây?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đất nước ta chưa bao giờ có được uy tín, tiềm lực, vị thế và cơ đồ quốc tế như ngày nay"
+            },
+            {
+              "label": "B",
+              "text": "Đất nước ta chưa bao giờ có được cơ đồ, tiêm lực, vị thế và uy tín quốc tế như ngày nay"
+            },
+            {
+              "label": "C",
+              "text": "Đất nước ta chưa bao giờ có được tiêm lực, cơ đồ, vị thế và uy tín quốc tế như ngày nay"
+            },
+            {
+              "label": "D",
+              "text": "Đất nước ta chưa bao giờ có được tiềm lực, vị thế, cơ đồ và uy tín quốc tế như ngày nay"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 30,
+          "number": 31,
+          "stem": "Một trong những nguyên nhân chủ quan dẫn tới những hạn chế, khuyết điểm của đất nước qua 35 năm đổi mới đã được Đại hội XIII của Đảng chỉ ra là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đánh giá, sử dụng, bố trí cán bộ còn nể nang, cục bộ: chưa quan tâm đến việc xây dựng cơ chế, chính sách để trọng dụng người có đức, có tài"
+            },
+            {
+              "label": "B",
+              "text": "Đánh giá, sử dụng, bố trí cán bộ trong quá trình công tác còn nể nang, cục bộ; chưa quan tâm đến việc xây dựng cơ chế, chính sách để trọng dụng người có đức, có tài"
+            },
+            {
+              "label": "C",
+              "text": "Đánh giá, sử dụng, bố trí cán bộ tầm chiến lược còn nể nang, cục bộ; chưa quan tâm đến việc xây dựng cơ chế, chính sách để trọng dụng người có đức, có tài"
+            },
+            {
+              "label": "D",
+              "text": "Đánh giá, sử dụng, bố trí cán bộ cấp trung và cao cấp còn nể nang, cục bộ; chưa quan tâm đến việc xây dựng cơ chế, chính sách để trọng dụng người có đức, có tài"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 21,
+          "number": 32,
+          "stem": "Hội nghị lần thứ 4 Ban chấp hành Trung ương Đảng khóa XII đã họp và quyết nghị về vấn đề nào dưới đây?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Xây dựng, chỉnh đốn Đảng; ngăn chặn, đấy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống, những biểu hiện “tự diễn biến”, “tự chuyển hóa” trong nội bộ."
+            },
+            {
+              "label": "B",
+              "text": "Tăng cường xây dựng, chỉnh đốn Đảng; ngăn chặn, đấy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống, những biểu hiện “tự diễn biển”, “tự chuyển hóa” trong nội bộ."
+            },
+            {
+              "label": "C",
+              "text": "Chỉnh đốn Đảng và hệ thống chính trị; kiên quyết ngăn chặn, đấy lùi, xử lý nghiêm cán bộ, đảng viên suy thoái về tư tưởng chính trị, đạo đức, lối sống, biểu hiện “tự diễn biến”, “tự chuyến hóa."
+            },
+            {
+              "label": "D",
+              "text": "Đẩy mạnh xây dựng, chỉnh đốn Đảng và hệ thống chính trị; kiên quyết ngăn chặn, đẩy lùi, xử lý nghiêm cán bộ, đẳng viên suy thoái vẽ tư tưởng chính trị, đạo đức, lối sống, biểu hiện “tự diễn biến”, “tự chuyển hóa."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 41,
+          "number": 33,
+          "stem": "Thực dân Pháp đã đưa tổng số binh lực lên Điện Biên Phủ lúc cao nhất là 16.200 quân; bố trí thành 3 phân khu, 49 cứ điểm. Mục đích là nhằm biến Điện Biên Phủ thành:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Căn cứ quân sự mạnh nhất Đông Nam Á"
+            },
+            {
+              "label": "B",
+              "text": "Tập đoàn cứ điểm mạnh nhất Đông Nam Á"
+            },
+            {
+              "label": "C",
+              "text": "Một tập đoàn cứ điểm mạnh nhất Đông Dương"
+            },
+            {
+              "label": "D",
+              "text": "Căn cứ quân sự mạnh nhất Đông Dương"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 36,
+          "number": 34,
+          "stem": "Nhiệm vụ trung tâm của kế hoạch 5 năm lần thứ nhất ở miền Bắc thời kỳ 1961-1965 là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Cải tạo xã hội chủ nghĩa, đưa miền Bắc tiến nhanh, tiến mạnh, tiến vững chắc lên chủ nghĩa xã hội"
+            },
+            {
+              "label": "B",
+              "text": "Thực hiện công nghiệp hóa, hiện đại hóa, phát triển đồng bộ công nông nghiệp, văn hoá, giáo dục, y tế."
+            },
+            {
+              "label": "C",
+              "text": "Phát triển kinh tế xã hội, ổn định đời sống nhân dân, bảo đảm an ninh quốc phòng, tiến nhanh, tiến mạnh lên chủ nghĩa xã hội."
+            },
+            {
+              "label": "D",
+              "text": "Xây dựng bước đầu cơ sở vật chất kỹ thuật của chủ nghĩa xã hội, thực hiện một bước công nghiệp hoá xã hội chủ nghĩa."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 23,
+          "number": 35,
+          "stem": "Nghị quyết Bộ Chính trị tháng 9/1954 nêu rõ 3 nhiệm vụ cụ thể trước mắt của cách mạng miền Nam là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đấu tranh đòi thi hành Hiệp định Giơnevơ; chuyển hướng công tác cho phù hợp điều kiện mới; tập hợp mọi lực lượng dân tộc, dân chủ, hòa bình, thống nhất, độc lập, đấu tranh nhằm lật đổ chính quyền bù nhìn do Pháp dựng nên, hoàn thành thống nhất Tổ quốc"
+            },
+            {
+              "label": "B",
+              "text": "Đấu tranh đòi thi hành Hiệp định Giơnevơ; chuyển hướng công tác cho phù hợp điều kiện mới, tập hợp mọi lực lượng dân tộc, dân chủ, hòa bình, thống nhất, độc lập, đấu tranh nhằm lật đổ chính quyền bù nhìn thân Mỹ, hoàn thành thống nhất Tổ quốc"
+            },
+            {
+              "label": "C",
+              "text": "Đấu tranh đòi thi hành Hiệp định Giơnevơ; chuyển hướng công tác cho phù hợp điều kiện mới; tập hợp mọi lực lượng dẫn tộc, dân chủ, hòa bình, thống nhất, độc lập, đấu tranh nhằm lật đổ chính quyền bù nhìn của Pháp, hoàn thành thống nhất Tổ quốc"
+            },
+            {
+              "label": "D",
+              "text": "Đấu tranh đòi thi hành Hiệp định Giơnevơ; chuyển hướng công tác cho phù hợp điều kiện mới; tập hợp mọi lực lượng dân tộc, dân chủ, hòa bình, thống nhất, độc lập, đấu tranh nhắm lật đổ chính quyền bù nhìn thân Pháp, hoàn thành thống nhất Tổ quốc"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 43,
+          "number": 36,
+          "stem": "Từ năm 1961, đế quốc Mỹ thực hiện “Chiến lược chiến tranh đặc biệt” ở miền Nam Việt Nam với công thức chiến tranh là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Cố vấn, vũ khí Mỹ và quân chủ lực Việt Nam Cộng hòa"
+            },
+            {
+              "label": "B",
+              "text": "Quân đội viễn chinh, vũ khí Mỹ và quân chủ lực Việt Nam Cộng hòa"
+            },
+            {
+              "label": "C",
+              "text": "Quân đội chư hãu, vũ khí Mỹ và quân chủ lực Việt Nam Cộng hòa"
+            },
+            {
+              "label": "D",
+              "text": "Tù binh, vũ khí Mỹ và quân chủ lực Việt Nam Cộng hòa"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 29,
+          "number": 37,
+          "stem": "Tư tưởng chỉ đạo của Trung ương Đảng đối với cuộc cách mạng của nhân dân miền Nam trong hội nghị lần thứ 21 (7/1973) là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chủ động phản công, chuẩn bị tiến lên hoàn toàn giải phóng miền Nam, thống nhất tổ quốc"
+            },
+            {
+              "label": "B",
+              "text": "Tích cực phản công, chuấn bị tiến lên hoàn toàn giải phóng miền Nam, thống nhất tổ quốc"
+            },
+            {
+              "label": "C",
+              "text": "Kiên quyết phản công, chuẩn bị tiến lên hoàn toàn giải phóng miền Nam, thống nhất tổ quốc"
+            },
+            {
+              "label": "D",
+              "text": "Kiên trì phản công, chuẩn bị tiến lên hoàn toàn giải phóng miền Nam, thống nhất tổ quốc"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 4,
+          "number": 38,
+          "stem": "Đại hội đại biểu toàn quốc lần thứ IV xác định đường lõi xây dựng, phát triển kinh tế, trong đó nối bật là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Coi phát triển nông nghiệp là mặt trận hàng đầu trên cơ sở phát triển công nghiệp nhẹ và sản xuất hàng tiếu dũng"
+            },
+            {
+              "label": "B",
+              "text": "Kết hợp phát triển nông nghiệp và công nghiệp nhẹ, trên cơ sở phát triển công nghiệp nặng một cách hợp lý"
+            },
+            {
+              "label": "C",
+              "text": "Tập trung vào sản xuất ba chương trình kinh tế lớn: Lương thực thực phẩm, hàng tiêu dùng và hàng xuất khấu"
+            },
+            {
+              "label": "D",
+              "text": "Ưu tiên phát triển công nghiệp năng một cách hợp lý trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 2,
+          "number": 39,
+          "stem": "Đại hội đại biểu toàn quốc lần thứ V đã khẳng định:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Nước ta đang ở chặng đường đãu tiên của thời kỹ quá độ lên chủ nghĩa xã hội với những khó khăn vẽ kinh tế, chính trị, văn. hóa, xã hội"
+            },
+            {
+              "label": "B",
+              "text": "Nước ta đang ở chặng đường đầu tiên của thời kỳ đấy mạnh công nghiệp hóa, hiên đại hóa đất nước"
+            },
+            {
+              "label": "C",
+              "text": "Nước 1a đang ở chặng đường đầu tiền của thời kỳ đấy mạnh công nghiệp hóa, hiện đại hóa đất nước, phát triển nên kinh tế trí thức"
+            },
+            {
+              "label": "D",
+              "text": "Nước ta đang ở chẳng đường đấu tiền của thời kỹ khu vực hóa, quốc tế hóa"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 28,
+          "number": 40,
+          "stem": "Đại hội V của Đảng xác định nhiệm vụ của chặng đường đầu tiên trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Giữ ổn định, tiến lên cải thiện một bước đời sống tình cảm của nhân dân. Tiếp tục xây dựng cơ sở vật chất - kĩ thuật của chủ nghĩa xã hội, chủ yếu nhằm thúc đấy sản xuất nông nghiệp, hàng tiêu dùng và xuất khẩu, đáp ứng nhu cầu của công cuộc phòng thủ đất nước, củng cố quốc phòng, giữ vững an ninh, trật tự xã hội"
+            },
+            {
+              "label": "B",
+              "text": "Giữ ổn định, tiến lên cải thiện một bước đời sống vật chất và tinh thần của nhân dân. Tiếp tục xây dựng cơ sở vật chất - kĩ thuật của chủ nghĩa xã hội, chủ yếu nhằm thúc đấy sản xuất nông nghiệp, hàng tiêu dùng và xuất khẩu, đáp ứng nhu cầu của công cuộc phòng thủ đất nước, củng cố quốc phòng, giữ vững an ninh, trật tự xã hội"
+            },
+            {
+              "label": "C",
+              "text": "Giữ ổn định, tiến lên cải thiện một bước đời sống vật chất và tinh thần của nhân dân. Tiếp tục xây dựng cơ sở khoa học - kĩ thuật của chủ nghĩa xã hội, chủ yếu nhắm thúc đấy sản xuất nông nghiệp, hàng tiêu dùng và xuất khẩu, đáp ứng nhu cầu của công cuộc phòng thủ đất nước, củng cố quốc phòng, giữ vững an ninh, trật tự xã hội"
+            },
+            {
+              "label": "D",
+              "text": "Giữ ổn định, tiến lên cải thiện một bước đời sống vật chất và tinh thần của nhân dân. Tiếp tục xây dựng cơ sở vật chất - kĩ thuật của chủ nghĩa xã hội, chủ yếu nhắm thúc z AI: mÃn vist - rxh Ất triÖn x7 E cắt `: nh ch An nhan niên vị xxx L1 E91 BnY r AI KnA nh lê km nh hen ri fan rÏ U + nan hiền"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 39,
+          "number": 42,
+          "stem": "Tại Đại hội VI, Đảng đã cụ thể hóa nội dung công nghiệp hóa trong chặng đường đầu tiên của thời kỳ quá độ là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chú trọng đẩy mạnh công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn"
+            },
+            {
+              "label": "B",
+              "text": "Chú trọng ba chương trình kinh tế lớn về lương thực, thực phẩm; hàng tiêu dùng và hàng xuất khẩu"
+            },
+            {
+              "label": "C",
+              "text": "Chú trọng đấy mạnh công nghiệp hóa, hiện đại hóa gắn với phát triển kinh tế tri thức"
+            },
+            {
+              "label": "D",
+              "text": "Chú trọng xây dựng ngành công nghiệp nặng dựa trên cơ sở phát triển ngành nông nghiệp và công nghiệp nhẹ"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 3,
+          "number": 43,
+          "stem": "Quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng đánh đổ chính quyền Mỹ - Diệm là nội dung quan trọng của hội nghị nào?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A,Hội nghị lần thứ 13 Ban Chấp hành Trung ương Đáng (12/1957)"
+            },
+            {
+              "label": "B",
+              "text": "Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng (01/1959)"
+            },
+            {
+              "label": "C",
+              "text": "Hội nghị lân thứ 14 Ban Chấp hành Trung ương Đảng (11/1958)"
+            },
+            {
+              "label": "D",
+              "text": "Hội nghị lãn thử 6 Ban Chấp hành Trung ương Đáng (4/1959)"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 44,
+          "number": 43,
+          "stem": "Điền tiếp cụm từ để hoàn thiện mệnh đề sau: “Đối mới đã trở thành...và đòi hỏi bức thiết của tình hình đất nước”",
+          "options": [
+            {
+              "label": "A",
+              "text": "xu thể cấp bách"
+            },
+            {
+              "label": "B",
+              "text": "quá trình tất yếu"
+            },
+            {
+              "label": "C",
+              "text": "xu thể của thời đại"
+            },
+            {
+              "label": "D",
+              "text": "xu thế tất yếu"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 24,
+          "number": 44,
+          "stem": "Điểm mới nổi bật bao trùm của Đại hội VII (1991) là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Thông qua 2 văn kiện quan trọng Cương lĩnh xây dựng đất nước trong thời kỳ quá lên CNXH và Chiến lược ổn định, phát triển kinh tế xã hội đến năm 2000"
+            },
+            {
+              "label": "B",
+              "text": "Lãn đầu tiên Đại hội nêu rõ 6 đặc trưng cơ bản và 7 phương hướng lớn của xã hội hội chủ nghĩa do nhân dân ta xây dựng"
+            },
+            {
+              "label": "C",
+              "text": "Lần đầu tiên đưa ra chủ trương tự đối mới, tự chỉnh đốn Đảng; học tập và làm theo tấm gương đạo đức Hồ Chí Minh"
+            },
+            {
+              "label": "D",
+              "text": "Chủ trương mở rộng đa dạng hóa, đa phương hóa quan hệ đối ngoại cả về chính trị, kinh tế, văn hóa và khoa học kỹ thuật, cả về Đảng, Nhà nước và các đoàn thể nhân dân."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 18,
+          "number": 45,
+          "stem": "Chọn phương án chính xác nhất điền vào khoảng trống để hoàn thiện mệnh đề sau: “Kết hợp chặt chẽ ngay từ đầu đối mới kinh tế với đối mới chính trị;.„„- đồng thời từng bước....” (Văn kiện Đại hội đại biểu toàn quốc lần thứ VIII-1996)",
+          "options": [
+            {
+              "label": "A",
+              "text": "lấy đổi mới kinh tế làm trọng tâm - đổi mới về chính trị"
+            },
+            {
+              "label": "B",
+              "text": "B.lấy đổi mới về chính trị làm trọng tâm - đổi mới về kinh tế"
+            },
+            {
+              "label": "C",
+              "text": "lấy đổi mới kinh tế làm then chốt - đổi mới về chính trị"
+            },
+            {
+              "label": "D",
+              "text": "chú trọng đổi mới về chính trị - đổi mới về kinh tế"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 9,
+          "number": 46,
+          "stem": "Tại sao sau Hiệp định Pari 1973 vẽ Việt Nam, tương quan lực lượng ở miền Nam thay đối có lợi cho cách mạng?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A.Mỹ và đồng minh của Mỹ rút khỏi miền Nam"
+            },
+            {
+              "label": "B",
+              "text": "Vùng giải phóng được mở rộng và phát triển vẽ mọi mặt"
+            },
+            {
+              "label": "C",
+              "text": "Miền Nam có hai chính quyền, hai quản đội, hai vùng kiếm soát"
+            },
+            {
+              "label": "D",
+              "text": "Miễn Bắc đã chỉ viện cho miễn Nam một khối lượng lớn vẽ nhân lực và vật lực"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 20,
+          "number": 46,
+          "stem": "Đại hội IX đã đề ra Chiến lược phát triển kinh tế-xã hội 10 năm tiếp theo (2001-2010) với mục tiêu tổng quát là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nến tảng để đến năm 2020 nước ta bán trở thành một nước công nghiệp theo hướng hiện đại; Đến giữa thế ký XXI đưa nước ta trở thành một nước công nghiệp hiện đại có thu nhập cao"
+            },
+            {
+              "label": "B",
+              "text": "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nền tảng để đến năm 2020 nước cơ bản trở thành một nước công nghiệp theo hướng hiện đại; tiếp tục đưa GDP năm 2010 lên gấp đôi so với năm 2000; Đến giữa thế kỷ XXI đưa nước 1a trở thành một nước công nghiệp hiện đại có thu nhập cao"
+            },
+            {
+              "label": "C",
+              "text": "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nên tảng để đến năm 2020 nước cơ bản trở thành một nước công nghiệp theo hướng hiện đại; tiếp tục đưa GDP năm 2010 lên gấp đôi so với năm 2000; Đến giữa thế ký XXI đưa nước ta trở thành một nước công nghiệp hiện đại có thu nhập cao, đời sống vật chất vả tình thần của nhân dân không ngừng nâng cao."
+            },
+            {
+              "label": "D",
+              "text": "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nên tảng để đến năm 2020 nước ta bản trở thành một nước công nghiệp theo hướng hiện đại; tiếp tục đưa GDP năm 2010 lên gấp đôi so với năm 2000."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 12,
+          "number": 47,
+          "stem": "Đại hội X có sự tiếp thu, bố sung 2 đặc trưng mới của chủ nghĩa xã hội mà nhãn dãn ta xây dụng so với Cương lĩnh năm 1939] là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "\"Dãn giảu, nước mạnh, công băng, dân chủ, văn mình; có Nhà nước dưới sự lãnh đạo của Đảng cộng sản"
+            },
+            {
+              "label": "B",
+              "text": "“Dân giàu, nước mạnh, công băng, dân chủ, văn mình; có Nhà nước pháp quyền xã hội chủ nghĩa của dân, cho dân, vì dân dưới sự lãnh đạo của Đảng cống sản”"
+            },
+            {
+              "label": "C",
+              "text": "“Dân giàu, nước mạnh, dán chủ, văn mình; có Nhà nước pháp quyền xã hội chủ nghĩa của dân, cho dân, vì dẫn dưới sự lãnh đạo của Đáng công sản”"
+            },
+            {
+              "label": "D",
+              "text": "“Dãn giàu, nước mạnh, công bảng, văn mình; có Nhà nước pháp quyền xã hội chủ nghĩa của dân, cho dân, vì dần dưới sự lãnh đạo của Đảng công sản"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 32,
+          "number": 48,
+          "stem": "Nội dung nổi bật của Đại hội XI là thông qua cương lĩnh, chiến lược nào sau đây?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011); Chiến lược phát triển kinh tế- xã hội 2011- 2020"
+            },
+            {
+              "label": "B",
+              "text": "Cương lĩnh xây dựng Đảng thời kỳ đổi mới; Chiến lược phát triển kinh tế- xã hội 2011đến 2030."
+            },
+            {
+              "label": "C",
+              "text": "Cương lĩnh xây dựng chủ nghĩa xã hội giai đoạn hội nhập quốc tế: Chiến lược biến Việt Nam 2011 đến 2030, tãm nhìn 2045."
+            },
+            {
+              "label": "D",
+              "text": "Cương lĩnh xây dựng quốc phòng, an ninh 2045; Chiến lược biển đảo đến 2030."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 8,
+          "number": 49,
+          "stem": "Thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XIl của Đảng, Bộ Chính trị khoá XII ban hành Chỉ thị 05-CT/TW của Bộ Chính trị (5/2016) vẽ văn đề gi?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Tãng cưỡng xây dựng, chính đốn Đảng; ngăn chặn đấy lùi sự suy thoại về tư tướng chính trị, đạo đức lối sống của cán bỏ đáng viên"
+            },
+            {
+              "label": "B",
+              "text": "Tăng cường công tác bảo vệ, chăm sóc và năng Cao 5ưc khỏe nhân dẫn trong tình hinh mới"
+            },
+            {
+              "label": "C",
+              "text": "(ải cách chính s sách tiền lượng đối với căn bộ, công phức, viên chức, lực lượng vũ trang và người lao động trong doanh nghiệp"
+            },
+            {
+              "label": "D",
+              "text": "CD, Đấy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chỉ Minh"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 1,
+          "number": 50,
+          "stem": "Sau ngày tuyên bố độc lặp, Chính phủ lãm thời Việt Nam Dãn chủ Cộng hỏa đã xác định nhiệm vụ cấp bách căn giải quyết là:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Diệt giặc đói, giặc dõt và giác ngoại xám"
+            },
+            {
+              "label": "B",
+              "text": "Diệt giặc đói và giặc ngoại xâm"
+            },
+            {
+              "label": "C",
+              "text": "Chống ngoại xăm và nội phản"
+            },
+            {
+              "label": "D",
+              "text": "Phảt triển kinh tế xã hội 5 năm giai đoạn 1945-1950"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "ct8",
+          "page": 16,
+          "number": 50,
+          "stem": "Đại hội XIII của Đảng xác định phương hướng, mục tiêu xây dựng Quân đội như thế nào?",
+          "options": [
+            {
+              "label": "A",
+              "text": "\"Xây dựng Quân đội nhân dân cách mạng, chính quy, tỉnh nhuệ, từng bước hiện đại, một số quân chủng, binh chủng, lực lượng tiến thẳng lên hiện đại. Đến năm 2025, cơ bản xây dựng Quân đội tỉnh, gọn, mạnh, tạo tiền đề vững chắc, phấn đấu năm 2030, xây dựng Quân đội nhân dân cách mạng, chính quy, tĩnh nhuệ, hiện đại; vững mạnh chính trị, tư tưởng, đạo đức, tổ chức và cán bộ”"
+            },
+            {
+              "label": "B",
+              "text": "\"Xây dựng Quần đội nhân dân cách mạng, chính quy, tỉnh nhuệ, từng bước hiện đại, một số quân chủng, binh chủng, lực lượng tiến thẳng lên hiện đại. Đến năm 2030, cơ bản xây dựng Quân đội tỉnh, gọn, mạnh, tạo tiên đề vững chắc, phấn đấu năm 2055, xây dựng Quân đội nhân dân cách mạng, chính quy, tình nhuệ, hiện đại; vững mạnh chính trị, tư tưởng, đạo đức, tố chức và cán bộ”"
+            },
+            {
+              "label": "C",
+              "text": "\"Xây dựng Quân đội nhân dân cách mạng, chính quy, tình nhuệ, từng bước hiện đại. Đến năm 2025, cơ bản xây dựng Quân đội tỉnh, gọn, mạnh, tạo tiền đẽ vững chắc, phấn đấu năm 2035, xây dựng Quân đội nhân dân cách mạng, chính quy, tĩnh nhuệ, hiện đại; vững mạnh vẽ chính trị, tư tưởng, đạo đức, tổ chức và cán bộ”"
+            },
+            {
+              "label": "D",
+              "text": "“Xây dựng Quân đội nhân dân cách mạng, chính quy, tĩnh nhuệ, từng bước hiện đại, một số quân chủng, binh chủng, lực lượng tiến thẳng lên hiện đại. Đến năm 2025, cơ bán xây dựng Quân đội tinh, gọn, mạnh, tạo tiền đẽ vững chắc, phấn đấu năm 2030, xây dựng Quân đội nhân dân cách mạng, chính quy, tình nhuệ, hiện đại”."
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        }
+      ]
+    },
+    "kthp-2020-2021": {
+      "source": "kthp-2020-2021",
+      "source_files": [
+        "Đề thi/Đề khác/177118346_844226602971844_7201058757513253164_n.jpg",
+        "Đề thi/Đề khác/176328468_570252910570847_2902004067372149373_n.png",
+        "Đề thi/Đề khác/176255390_846016282924406_4546048805259059865_n.jpg",
+        "Đề thi/Đề khác/177472589_371911317396646_4920873216176996037_n.jpg"
+      ],
+      "exam_title": "Thi KTHP 2020-2021 (Đề khác)",
+      "total_questions": 15,
+      "questions": [
+        {
+          "source": "kthp-2020-2021",
+          "number": 1,
+          "stem": "Đại hội IV của Đảng (1976), ở lĩnh vực kinhh tê, Đảng đã đề ra chủ trương trọng tâm nào dưới mi",
+          "options": [
+            {
+              "label": "A",
+              "text": "Coi phát triển nông nghiệp là mặt trận hàng đầu"
+            },
+            {
+              "label": "B",
+              "text": "Coi trọng phát triển công nghiệp nhẹ"
+            },
+            {
+              "label": "C",
+              "text": "Phát triển công nghiệp năng trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ"
+            },
+            {
+              "label": "D",
+              "text": "Kết hợp phát triển nông nghiệp và công nghiệp nhẹ"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 2,
+          "stem": "Tại Đại hội nào, Đảng cộng sản Việt Nam đã đề ra quan điềm “Giáo dục là quốc sách hàng đâu”?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đại hội V (1982)"
+            },
+            {
+              "label": "B",
+              "text": "Đạihôi VII (1991)"
+            },
+            {
+              "label": "C",
+              "text": "Đại hội VIII (1996)"
+            },
+            {
+              "label": "D",
+              "text": "Đại hội VI (1986)"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 3,
+          "stem": "Quan niệm nên văn hoá Việt Nam có đặc trưng “Tiên tiền, đậm đà bản sắc dân tộc” lần đâu tiên được đưa ra tại đại hội nào của Đảng?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đại hội X (2006)"
+            },
+            {
+              "label": "B",
+              "text": "Đại hôi VII (1991)"
+            },
+            {
+              "label": "C",
+              "text": "Đại hội IX (2001)"
+            },
+            {
+              "label": "D",
+              "text": "Đại hội VI (1986)"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 4,
+          "stem": "Đại hội IV (1976) của Đảng xác định đường lồi xây dựng, phát triển kinh tê với những đặc điềm nỏi bật gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Xây dựng cơ cầu kinh tế cõng-nông nghiệp; Ưu tiên phát triển công nghiệp nặng; Kết hợp Kinh tế trung ương với kinh tế địa phương"
+            },
+            {
+              "label": "B",
+              "text": "Kết hợp kinh tể trung ương với kinh tế địa phương, tranh thủ phát triển kinh tế có vốn đầu tư nước ngoài"
+            },
+            {
+              "label": "C",
+              "text": "Xây dưng cơ cầu kinh tế công-nông nghiệp; Đưa nông nghiệp trở thành ngành mũi nhọn"
+            },
+            {
+              "label": "D",
+              "text": "Ưu tiên phát triển công nghiệp nặng, ra sức phát triển công nghiệp nhẹ một cách bên vững"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 5,
+          "stem": "Nội dung nào là sự bố sung, phát triển của Luận cương chính trị tháng 10/1930 so với Cương lĩnh chỉnh trị dầu tiên?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Giai cấp vô sản và nông dân là hai đông lực chính của cách mạng"
+            },
+            {
+              "label": "B",
+              "text": "Đánh đồ đề quốc và phong Kiến, giảnh độc lập dân tộc và ruồng đất cho dân cây cách tư sản dân quyền do giai cấp công nhân lãnh đạo tiền thẳng lên CNXH, bỏ qua giai đoạn phát triển TRCN"
+            },
+            {
+              "label": "C",
+              "text": "Cách mạng Đông Dương là cuộc mạng"
+            },
+            {
+              "label": "D",
+              "text": "Sư lãnh đạo của Đảng là nhân t ó quyết định mọi thắng lợi c ủa cách mạng chiên tiền công quy mô lớn. Đó là: vả th ẻ chủ động, tháng 6/1950, lần dầu tiền Trung Ương Đảng đã chủ trượn g mở dịch"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 6,
+          "stem": "Đề phá thế bao vây cô lập, phát triển lực lượng giảnh",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chiến dịch Việt Bắc"
+            },
+            {
+              "label": "B",
+              "text": "Chiến dịch Thượng Lảo"
+            },
+            {
+              "label": "C",
+              "text": "Chiến dịch Biên Giới"
+            },
+            {
+              "label": "D",
+              "text": "Chiến dịch Tây Bắc"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 32,
+          "stem": "Nghị quyết Dại hội XI (2011) đã thể hiện bước Phát triển mới về tư dụ đồi",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chuyển từ “Việt nam muồn là bạn\" y ngoại! so với Dại hội X (2006) như thẻ nào? thành “Việt n am muôn làm bạn”"
+            },
+            {
+              "label": "B",
+              "text": "Chuyến tử “Việt nam muốn là bạn” thành “Việt nam sẵn sảng làm đổi tác tin cây"
+            },
+            {
+              "label": "C",
+              "text": "Chuyến từ “Việt nam muốn là bạn\" thành “Viết nam sẵn Sàng làm bạn”"
+            },
+            {
+              "label": "D",
+              "text": "Chuyến từ “hội nhập kinh tế Quốc tế\" thành “hội nhập quốc tế\""
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 33,
+          "stem": "Ba chương trình kinh tẻ lớn được đề ra trong kẻ hoạch 5 năm (1986-1990) ở Việt Nam là gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "(1)Lương thực, (2) Thực phẩm, (3) Hàng tiêu đùng"
+            },
+            {
+              "label": "B",
+              "text": "(1) Lương thực, thực phẩm. (2) Hàng xuất khẩu, (3) Hàng tiêu dùng"
+            },
+            {
+              "label": "C",
+              "text": "(1) Lương thực, thực phẩm, (2) Hàng may mắc, hàng tiều dùng, () Hàng xuất khẩu"
+            },
+            {
+              "label": "D",
+              "text": "(1) Lương thực, thực phẩm, (2) Hàng tiểu dùng, (3) Hàng xuất khẩu"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 34,
+          "stem": "Chọn cụm từ đúng điển vảo dầu ba chắm đề hoàn chỉnh câu nói sau; “Nước Việt Nam có quyền hưởng Và thật sự đã thành một nước tự do độc lập. Toàn thể Dân tộc Việt Nam quyết đem tất cả tính thẳn!| mạng và của cải đề giữvững quyền tự do độc lập ấy.” (Trích Tuyền ngón Độc lập - Hồ Chỉ Mính)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Hỏa bình, tự do và độc lập"
+            },
+            {
+              "label": "B",
+              "text": "Tự do và độc lập"
+            },
+            {
+              "label": "C",
+              "text": "Độc lập và tự đo"
+            },
+            {
+              "label": "D",
+              "text": "Độc lập, hòa bình và tư do"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 44,
+          "stem": "Hội nghị lân thử 18 Ban Chấp hành Trung ương Đảng (1 1970) và Hội nghị Bộ Chinh",
+          "options": [
+            {
+              "label": "A",
+              "text": "Đánh mạnh về kinh tế trị (6-1970) đã q."
+            },
+            {
+              "label": "B",
+              "text": "Đánh mạnh về chính trị"
+            },
+            {
+              "label": "C",
+              "text": "Đánh mạnh về quân sự"
+            },
+            {
+              "label": "D",
+              "text": "Đánh mạnh về ngoại giao"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 45,
+          "stem": "Ngay sau khi quyết định chọn chiên dịch Điệ",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chắc thắng mới đánh, không chắc thắng không đánh"
+            },
+            {
+              "label": "B",
+              "text": "Đánh chắc, tiến chắc"
+            },
+            {
+              "label": "C",
+              "text": "Đánh nhanh, thắng nhanh"
+            },
+            {
+              "label": "D",
+              "text": "Đánh nhanh, tiêu diệt gọn"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 46,
+          "stem": "Cảm nhận đây đủ ủ “lực” “lực” và “thê” ” của củ đắt nước sau 15 năm đỏi mới, Đại hội IX (2001) IhIIllljililiiplIhilliillpii/iJJW# đã ẻ",
+          "options": [
+            {
+              "label": "A",
+              "text": "Việt Nam sẵn sàng là bạn,: là đôi tác tin cậy của các nước t rong cộng Ông đồng đổi quốc tế, h phần đầu vì hòa bình, H độc! lập và? phái triể |"
+            },
+            {
+              "label": "B",
+              "text": "Việt Nam sẵn sàng làm bạn, là đồi tác tin cậy của các nước trong cộng đồng quốc tề"
+            },
+            {
+              "label": "C",
+              "text": "Việt Nam sẵn sàng ng làm bạn, là đôi tác á tin cậy của Ủ các nước trong công đồng quốc tề, phần đấu vì hóa bình, độc lập và phát triển | SN am sàng là đội tác x tin cậy ˆ của ` các nước trong cộng đồng quốc tế, phần đầu vì hòa bình, độc lập và phát triển"
+            },
+            {
+              "label": "D",
+              "text": "Việt Nam sẵn sàng là đồi tác tin cậy của các nước trong công đồng quốc tế, phần đầu vì hòa bình, độc lập và phát triển"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 47,
+          "stem": "Đại ih hội Đảng 3 lần thứ Ú IX (2001) xác định quan điểm é phát ằ triển ẻ nhanh và bền vững, theo đó táng trưởng kinh tẻ phải đi đói với vắn đề \" gì?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Thực hiện tiến bộ, công bằng xã hội và bảo vệ môi trường"
+            },
+            {
+              "label": "B",
+              "text": "Đẫấy mạnh phát triển khoa học công nghệ là"
+            },
+            {
+              "label": "C",
+              "text": "Hội nhập kinh tế quốc tế"
+            },
+            {
+              "label": "D",
+              "text": "Phát triển kết cầu hạ tằng kỹ thuật và dịch vụ cảng sâu vào chiên ¿ tranh ở ở Đông Đô Dương. Theo đó, 5, đên đên năm nã 1954, viện Ễ trợ của ủa Mỹ Mỹ cho thực dân Pháp äp đã đã tăng tăng bao nhiều %"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 48,
+          "stem": "Từ những nãi m 1950 trở đi, để quóc Mỹ đã can thiệp ngày cảng sâu vào chiến tranh ở Đông Dương. Theo đó, đến năm 1954, viện trợ của Mỹ cho thực dân Pháp đã tăng bao nhiều % trong n( gàn sách chiên tranh ở Đồng Dương?",
+          "options": [
+            {
+              "label": "A",
+              "text": "90%"
+            },
+            {
+              "label": "B",
+              "text": "80%"
+            },
+            {
+              "label": "C",
+              "text": "73%"
+            },
+            {
+              "label": "D",
+              "text": "50% đề Cương lĩnh chính trị đầu tiền do Nguyễn Ái Quóc soạn thảo là g hướng chiến lược” c ủa ủa các cách mạng ạ Việt Nam được: ra trong"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        },
+        {
+          "source": "kthp-2020-2021",
+          "number": 49,
+          "stem": "“Phương hướng chiên lược” của cách mạng Việt Nam được Chủ làm tư sản dân quyền cách mạng và thổ địa cách mạng đề đi tới xã hôi công sản",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chủ trương làm tư Ghủ làm tư sản dân quyền cách mạng đế đi tới xã hội cộng sản"
+            },
+            {
+              "label": "B",
+              "text": "trương"
+            },
+            {
+              "label": "C",
+              "text": "Chủ trương làm địa tô cách mạng"
+            },
+            {
+              "label": "D",
+              "text": "Chủ trương làm tư sản đắn quyền cách mạng sản Việt Nam ra đời là sự kết hợp chặt chế của những yêu tố nào?"
+            }
+          ],
+          "source_marked_answer": null,
+          "needs_repair": false
+        }
+      ]
+    }
+  }
+}

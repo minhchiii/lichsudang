@@ -1,0 +1,4086 @@
+[
+  {
+    "id": "Q169",
+    "question": "Bức điện mật với nội dung “Thần tốc, thần tốc hơn nữa, táo bạo, táo bạo hơn nữa, tranh thủ từng phút, từng giờ, xốc tới mặt trận, giải phóng miền Nam. Quyết chiến và toàn thắng. Truyền đạt tức khắc đến đảng viên, chiến sĩ” của Đại tướng Võ Nguyên Giáp được gửi đi vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "07/4/1975"
+      },
+      {
+        "id": "opt_2",
+        "text": "01/4/1975"
+      },
+      {
+        "id": "opt_3",
+        "text": "15/4/1975"
+      },
+      {
+        "id": "opt_4",
+        "text": "30/4/1975"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 40
+      }
+    ],
+    "explanation": "Ngày 7/4/1975, trước đà thắng lợi dồn dập ở Tây Nguyên, Huế, Đà Nẵng, Đại tướng, Tổng Tư lệnh Võ Nguyên Giáp đã ra mệnh lệnh bức điện mật nổi tiếng: “Thần tốc, thần tốc hơn nữa...”. Các mốc 01/4, 15/4 hay 30/4/1975 đều không đúng (ngày 30/4/1975 là ngày kết thúc toàn thắng Chiến dịch Hồ Chí Minh).",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2.b",
+      "printedPage": "232",
+      "pdfPage": 112,
+      "pageImages": [
+        "/textbook_pages/p232.webp"
+      ],
+      "verbatimQuote": "Ngày 7/4/1975, Đại tướng, Tổng Tư lệnh Võ Nguyên Giáp ra mệnh lệnh: “Thần tốc, thần tốc hơn nữa, táo bạo, táo bạo hơn nữa, tranh thủ từng giờ, từng phút, xốc tới mặt trận, giải phóng miền Nam. Quyết chiến và toàn thắng”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q170",
+    "question": "Ngày 3/9/1945, trong phiên họp đầu tiên của Hội đồng Chính phủ, Chủ tịch Hồ Chí Minh đã trình bày với các Bộ trưởng 6 nhiệm vụ cấp bách của Nhà nước Việt Nam Dân chủ Cộng hòa, trong đó có 2 nhiệm vụ cấp bách thuộc về văn hóa là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chống nạn mù chữ và giáo dục lại tinh thần nhân dân"
+      },
+      {
+        "id": "opt_2",
+        "text": "Diệt giặc đói và giặc dốt"
+      },
+      {
+        "id": "opt_3",
+        "text": "Diệt giặc dốt và xây dựng nền văn hóa xã hội chủ nghĩa"
+      },
+      {
+        "id": "opt_4",
+        "text": "Xây dựng nền văn hóa xã hội chủ nghĩa và diệt giặc đói"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 41
+      }
+    ],
+    "explanation": "Trong 6 nhiệm vụ cấp bách trình bày tại phiên họp Chính phủ đầu tiên ngày 3/9/1945, hai nhiệm vụ thuộc lĩnh vực văn hóa là chống nạn mù chữ (diệt giặc dốt, mở phong trào Bình dân học vụ) và giáo dục lại tinh thần nhân dân (xây dựng nếp sống mới, đẩy lùi hủ tục). Các phương án khác gộp nhầm diệt giặc đói (kinh tế) hoặc nhiệm vụ xây dựng văn hóa XHCN của giai đoạn sau năm 1954.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1.b",
+      "printedPage": "131, 134",
+      "pdfPage": 61,
+      "pageImages": [
+        "/textbook_pages/p131.webp",
+        "/textbook_pages/p134.webp"
+      ],
+      "verbatimQuote": "Ngày 3/9/1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của Chủ tịch Hồ Chí Minh đã xác định ngay nhiệm vụ lớn trước mắt là: diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm.",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 tr. 131 nêu phiên họp ngày 3/9/1945 xác định 3 nhiệm vụ lớn (diệt giặc đói, dốt, ngoại xâm) và tr. 134 nêu phát động Bình dân học vụ, xây dựng nếp sống mới; cụm từ chi tiết 2 trong 6 nhiệm vụ cấp bách ('chống nạn mù chữ và giáo dục lại tinh thần nhân dân') trích theo Hồ Chí Minh Toàn tập, tập 4."
+    }
+  },
+  {
+    "id": "Q171",
+    "question": "Tình hình đất nước ta sau Cách mạng Tháng Tám năm 1945 được ví như hình ảnh:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Ngàn cân treo sợi tóc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nước sôi lửa bỏng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Dầu sôi nước bỏng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Trứng nước"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 42
+      }
+    ],
+    "explanation": "Sau Cách mạng Tháng Tám năm 1945, chính quyền cách mạng non trẻ cùng lúc phải đối mặt với nạn đói, nạn dốt, khó khăn tài chính và thù trong giặc ngoài (quân Tưởng, quân Anh, thực dân Pháp, tàn quân Nhật), nên được ví như tình thế “ngàn cân treo sợi tóc”. Ba phương án còn lại không phải hình ảnh kinh điển được giáo trình sử dụng.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1.a",
+      "printedPage": "131",
+      "pdfPage": 61,
+      "pageImages": [
+        "/textbook_pages/p131.webp"
+      ],
+      "verbatimQuote": "Tình hình đó đã đặt nền độc lập và chính quyền cách mạng non trẻ của Việt Nam trước tình thế “ngàn cân treo sợi tóc” cùng một lúc phải đối phó với nạn đói, nạn dốt và thù trong, giặc ngoài.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q172",
+    "question": "Câu nói: “Chiến tranh có thể kéo dài 5 năm, 10 năm, 20 năm hoặc lâu hơn nữa. Hà Nội, Hải Phòng và một số thành phố, xí nghiệp có thể bị tàn phá, song nhân dân Việt Nam quyết không sợ. Không có gì quý hơn độc lập, tự do. Đến ngày thắng lợi, nhân dân ta sẽ xây dựng lại đất nước ta đàng hoàng hơn, to đẹp hơn” của Chủ tịch Hồ Chí Minh viết vào thời gian nào? Trong tác phẩm nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "“Lời kêu gọi” ngày 17/7/1966"
+      },
+      {
+        "id": "opt_2",
+        "text": "“Mỹ nhất định thua” ngày 01/02/1966"
+      },
+      {
+        "id": "opt_3",
+        "text": "“Di chúc” ngày 10/5/1968"
+      },
+      {
+        "id": "opt_4",
+        "text": "“Di chúc” ngày 10/5/1969"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 45
+      }
+    ],
+    "explanation": "Ngày 17/7/1966, trước việc đế quốc Mỹ leo thang mở rộng chiến tranh phá hoại miền Bắc, Chủ tịch Hồ Chí Minh đã ra Lời kêu gọi chống Mỹ, cứu nước, khẳng định chân lý “Không có gì quý hơn độc lập, tự do!”. Các phương án về “Di chúc” (1968, 1969) hoặc “Mỹ nhất định thua” đều không phải xuất xứ của lời kêu gọi này.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2.a",
+      "printedPage": "211",
+      "pdfPage": 101,
+      "pageImages": [
+        "/textbook_pages/p211.webp"
+      ],
+      "verbatimQuote": "Quyết tâm đó đã được thể hiện trong Lời kêu gọi của Chủ tịch Hồ Chí Minh, ngày 17/7/1966: “Chiến tranh có thể kéo dài 5 năm, 10 năm, 20 năm hoặc lâu hơn nữa. Hà Nội, Hải Phòng và một số thành phố, xí nghiệp có thể bị tàn phá, song nhân dân Việt Nam quyết không sợ! Không có gì quý hơn độc lập, tự do.”",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q173",
+    "question": "Mệnh lệnh “Thần tốc, thần tốc hơn nữa, táo bạo, táo bạo hơn nữa, tranh thủ từng giờ từng phút, xốc tới mặt trận, giải phóng miền Nam. Quyết chiến và toàn thắng” do ai đưa ra?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đại tướng Võ Nguyên Giáp"
+      },
+      {
+        "id": "opt_2",
+        "text": "Thủ tướng Phạm Văn Đồng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đại tướng Văn Tiến Dũng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Tổng Bí thư Lê Duẩn"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 46
+      }
+    ],
+    "explanation": "Bức điện mật ngày 7/4/1975 truyền đạt mệnh lệnh “Thần tốc, thần tốc hơn nữa...” là do Đại tướng, Tổng Tư lệnh Võ Nguyên Giáp ký gửi các đơn vị tham gia Tổng tiến công và nổi dậy mùa xuân 1975. Cần phân biệt: Đại tướng Văn Tiến Dũng là Tư lệnh Chiến dịch Hồ Chí Minh (bắt đầu 26/4/1975), còn đồng chí Lê Duẩn là Bí thư thứ nhất Ban Chấp hành Trung ương Đảng.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2.b",
+      "printedPage": "232",
+      "pdfPage": 112,
+      "pageImages": [
+        "/textbook_pages/p232.webp"
+      ],
+      "verbatimQuote": "Ngày 7/4/1975, Đại tướng, Tổng Tư lệnh Võ Nguyên Giáp ra mệnh lệnh: “Thần tốc, thần tốc hơn nữa, táo bạo, táo bạo hơn nữa, tranh thủ từng giờ, từng phút, xốc tới mặt trận, giải phóng miền Nam. Quyết chiến và toàn thắng”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q174",
+    "question": "Chiến dịch Hồ Chí Minh lịch sử bắt đầu vào ngày nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "26/04/1975"
+      },
+      {
+        "id": "opt_2",
+        "text": "23/04/1975"
+      },
+      {
+        "id": "opt_3",
+        "text": "25/04/1975"
+      },
+      {
+        "id": "opt_4",
+        "text": "22/04/1975"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 47
+      }
+    ],
+    "explanation": "Trên cơ sở thế và lực đã tạo được sau thắng lợi Tây Nguyên, Huế, Đà Nẵng, ngày 26/4/1975, Chiến dịch Hồ Chí Minh giải phóng Sài Gòn - Gia Định chính thức mở màn và giành toàn thắng trưa ngày 30/4/1975. Các ngày 22, 23, 25/4/1975 là phương án nhiễu.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục II.2.b",
+      "printedPage": "232",
+      "pdfPage": 112,
+      "pageImages": [
+        "/textbook_pages/p232.webp"
+      ],
+      "verbatimQuote": "Trên cơ sở thế và lực đã có, ngày 26/4/1975, Chiến dịch Hồ Chí Minh giải phóng Sài Gòn - Gia Định bắt đầu.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q175",
+    "question": "Anh (chị) hãy cho biết nét tương đồng về nghệ thuật quân sự của Chiến dịch Điện Biên Phủ (1954) và Chiến dịch Hồ Chí Minh (1975) là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tập trung lực lượng, bao vây, tiến công hiệp đồng binh chủng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tập trung lực lượng, xiết chặt vòng vây, tiến công hiệp đồng binh chủng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tập trung lực lượng chủ lực, bao vây, tiến công hiệp đồng binh chủng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Tập trung 3 lực lượng, bao vây quy mô, tiến công hiệp đồng quân binh chủng"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 48
+      }
+    ],
+    "explanation": "Cả Chiến dịch Điện Biên Phủ (1954) và Chiến dịch Hồ Chí Minh (1975) đều là những trận quyết chiến chiến lược đỉnh cao của nghệ thuật quân sự Việt Nam với đặc trưng tập trung lực lượng áp đảo, thực hiện bao vây chia cắt và tiến công hiệp đồng binh chủng tiêu diệt hoàn toàn đầu não địch. Các phương án còn lại thay đổi từ ngữ hoặc ghép thêm “3 lực lượng”, “xiết chặt vòng vây” không chuẩn bằng đáp án gốc.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3.c & II.2.b",
+      "printedPage": "171-172, 232",
+      "pdfPage": 81,
+      "pageImages": [
+        "/textbook_pages/p171.webp",
+        "/textbook_pages/p232.webp"
+      ],
+      "verbatimQuote": "Thực hiện quyết tâm chiến lược đó, ta đã tập trung khoảng 5 vạn quân với mọi nỗ lực và quyết tâm cao nhất bao vây chặt quân địch ở Điện Biên Phủ.",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 trình bày diễn biến Chiến dịch Điện Biên Phủ (tr. 171-172) và Chiến dịch Hồ Chí Minh (tr. 232) ở hai mục riêng; nhận định khái quát nét tương đồng về nghệ thuật quân sự giữa hai chiến dịch được tổng hợp từ hai mục này."
+    }
+  },
+  {
+    "id": "Q176",
+    "question": "Nội dung nào không nằm trong chủ trương giải quyết các vấn đề xã hội của Đảng thời kỳ đổi mới?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Bình dân học vụ, hũ gạo cứu đói"
+      },
+      {
+        "id": "opt_2",
+        "text": "Khuyến khích mọi người dân làm giàu theo pháp luật, thực hiện có hiệu quả mục tiêu xóa đói, giảm nghèo"
+      },
+      {
+        "id": "opt_3",
+        "text": "Phát triển hệ thống y tế công bằng và hiệu quả"
+      },
+      {
+        "id": "opt_4",
+        "text": "Bảo đảm cung ứng dịch vụ công thiết yếu, bình đẳng cho mọi người dân, tạo việc làm và thu nhập, chăm sóc sức khỏe cộng đồng"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 54
+      }
+    ],
+    "explanation": "“Bình dân học vụ” và “hũ gạo cứu đói” (hũ gạo tiết kiệm) là các phong trào cấp bách do Đảng và Chủ tịch Hồ Chí Minh phát động ngay sau Cách mạng Tháng Tám năm 1945 để diệt giặc đói, giặc dốt (tr. 133-134). Ba phương án còn lại đều thuộc chủ trương giải quyết các vấn đề xã hội, bảo đảm an sinh và giảm nghèo bền vững trong thời kỳ đổi mới.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1.b",
+      "printedPage": "133-134",
+      "pdfPage": 62,
+      "pageImages": [
+        "/textbook_pages/p133.webp",
+        "/textbook_pages/p134.webp"
+      ],
+      "verbatimQuote": "Đảng và Chủ tịch Hồ Chí Minh chủ trương phát động phong trào “Bình dân học vụ”, toàn dân học chữ quốc ngữ để từng bước xóa bỏ nạn dốt; vận động toàn dân xây dựng nếp sống mới, đời sống văn hóa mới để đẩy lùi các tệ nạn, hủ tục, thói quen cũ, lạc hậu cản trở tiến bộ.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q177",
+    "question": "Ngày 15/10/1947, để đối phó với cuộc tấn công của thực dân Pháp lên căn cứ Việt Bắc, Trung ương Đảng đã đề ra văn kiện nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chỉ thị Phá tan cuộc tấn công mùa đông của giặc Pháp"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chỉ thị Kháng chiến thành công"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chỉ thị Kháng chiến thắng lợi"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chỉ thị Kháng chiến kiến quốc"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 174
+      }
+    ],
+    "explanation": "Trước cuộc tiến công quy mô lớn của thực dân Pháp lên căn cứ địa Việt Bắc thu đông 1947, ngày 15/10/1947, Ban Thường vụ Trung ương Đảng ra Chỉ thị “Phải phá tan cuộc tấn công mùa đông của giặc Pháp”. Chỉ thị Kháng chiến kiến quốc (25/11/1945) ra đời sớm hơn để bảo vệ chính quyền sau Cách mạng Tháng Tám; hai tên gọi còn lại không tồn tại.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2.b",
+      "printedPage": "154",
+      "pdfPage": 73,
+      "pageImages": [
+        "/textbook_pages/p154.webp"
+      ],
+      "verbatimQuote": "Để đối phó với cuộc tấn công của địch lên Việt Bắc, ngày 15/10/1947, Ban Thường vụ Trung ương Đảng đã ra Chỉ thị Phải phá tan cuộc tấn công mùa đông của giặc Pháp, trong đó nêu rõ quyết tâm của quân và dân ta, vạch ra thế yếu của địch và đề ra các nhiệm vụ quân sự cho các chiến trường...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q178",
+    "question": "Trong kháng chiến chống Pháp, Đảng đã mở rộng khối đại đoàn kết dân tộc bằng sự kiện nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Thống nhất Việt Minh và Liên Việt"
+      },
+      {
+        "id": "opt_2",
+        "text": "Thành lập Ban Đại đoàn kết dân tộc"
+      },
+      {
+        "id": "opt_3",
+        "text": "Thành lập Bộ Đoàn kết dân tộc"
+      },
+      {
+        "id": "opt_4",
+        "text": "Xây dựng Hội người Việt Nam ở hải ngoại"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 176
+      }
+    ],
+    "explanation": "Trong kháng chiến chống thực dân Pháp, sau khi thành lập Hội Liên hiệp quốc dân Việt Nam (Liên Việt) năm 1946 để tập hợp rộng rãi mọi tầng lớp nhân dân, đến tháng 3/1951 Đảng đã chủ trương hợp nhất Mặt trận Việt Minh và Hội Liên Việt thành Mặt trận Liên Việt nhằm mở rộng khối đại đoàn kết toàn dân tộc. Ba phương án còn lại đều không có trong lịch sử tổ chức mặt trận của Đảng thời kỳ này.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1.b & I.3.b",
+      "printedPage": "135",
+      "pdfPage": 63,
+      "pageImages": [
+        "/textbook_pages/p135.webp"
+      ],
+      "verbatimQuote": "Mặt trận dân tộc thống nhất tiếp tục được mở rộng nhằm tăng cường thực lực cách mạng, tập trung chống Pháp ở Nam Bộ. Hội Liên hiệp quốc dân Việt Nam (Liên Việt) được thành lập do Huỳnh Thúc Kháng làm Hội trưởng, Tôn Đức Thắng làm Hội phó...",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 tr. 135 ghi nhận việc thành lập Hội Liên Việt và tr. 166 nêu củng cố Mặt trận dân tộc thống nhất; chi tiết Đại hội thống nhất Việt Minh - Liên Việt (3/1951) là kiến thức lịch sử bổ sung chưa ghi nguyên văn trong giáo trình."
+    }
+  },
+  {
+    "id": "Q179",
+    "question": "Đảng ta đã phát động phong trào gì để ủng hộ nhân lực cho Nam Bộ kháng chiến chống Pháp ngày 23/9/1945?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nam tiến"
+      },
+      {
+        "id": "opt_2",
+        "text": "Vì miền Nam thành đồng Tổ quốc"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hướng về miền Nam ruột thịt"
+      },
+      {
+        "id": "opt_4",
+        "text": "Tất cả vì tiền tuyến lớn"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 177
+      }
+    ],
+    "explanation": "Sau khi thực dân Pháp nổ súng xâm lược Sài Gòn - Chợ Lớn ngày 23/9/1945, Đảng và nhân dân miền Bắc nhanh chóng hưởng ứng chi viện bằng phong trào “Nam tiến” (ngày 26/9/1945 các chi đội đầu tiên lên đường vào Nam). Danh hiệu “Thành đồng Tổ quốc” do Chủ tịch Hồ Chí Minh tặng nhân dân Nam Bộ, còn “Tất cả vì miền Nam ruột thịt” / “Tất cả vì tiền tuyến lớn” thuộc thời kỳ kháng chiến chống Mỹ.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1.c",
+      "printedPage": "137",
+      "pdfPage": 64,
+      "pageImages": [
+        "/textbook_pages/p137.webp"
+      ],
+      "verbatimQuote": "Nhân dân miền Bắc nhanh chóng hưởng ứng và kịp thời chi viện, chia lửa với đồng bào Nam Bộ kháng chiến. Ngày 26/9/1945, những chi đội đầu tiên ưu tú nhất của quân đội, được trang bị vũ khí tốt nhất, đã lên đường Nam tiến chi viện cho Nam Bộ.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q180",
+    "question": "Phong trào mà Đảng đã vận động nhân dân chống nạn mù chữ diễn ra sau Cách mạng Tháng Tám năm 1945 là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Bình dân học vụ"
+      },
+      {
+        "id": "opt_2",
+        "text": "Phổ thông học vụ"
+      },
+      {
+        "id": "opt_3",
+        "text": "Phổ thông quốc ngữ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Bình dân quốc ngữ"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 182
+      }
+    ],
+    "explanation": "Để thực hiện nhiệm vụ cấp bách “diệt giặc dốt”, xóa nạn mù chữ sau Cách mạng Tháng Tám 1945, Đảng và Chủ tịch Hồ Chí Minh đã phát động phong trào “Bình dân học vụ” toàn dân học chữ quốc ngữ. Đến cuối năm 1946, cả nước đã có hơn 2,5 triệu người biết đọc, biết viết. Các tên gọi còn lại là phương án nhiễu.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1.b",
+      "printedPage": "134",
+      "pdfPage": 63,
+      "pageImages": [
+        "/textbook_pages/p134.webp"
+      ],
+      "verbatimQuote": "Đảng và Chủ tịch Hồ Chí Minh chủ trương phát động phong trào “Bình dân học vụ”, toàn dân học chữ quốc ngữ để từng bước xóa bỏ nạn dốt; vận động toàn dân xây dựng nếp sống mới, đời sống văn hóa mới để đẩy lùi các tệ nạn, hủ tục, thói quen cũ, lạc hậu cản trở tiến bộ.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q181",
+    "question": "Hội nghị Văn hóa toàn quốc lần thứ hai diễn ra vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "7/1948"
+      },
+      {
+        "id": "opt_2",
+        "text": "8/1948"
+      },
+      {
+        "id": "opt_3",
+        "text": "9/1948"
+      },
+      {
+        "id": "opt_4",
+        "text": "6/1948"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 183
+      }
+    ],
+    "explanation": "Tháng 7/1948, Hội nghị Văn hóa toàn quốc (lần thứ hai) được tổ chức và nhất trí thông qua đường lối, phương châm xây dựng nền văn hóa mới mang tính chất dân tộc, khoa học, đại chúng (Hội nghị Văn hóa toàn quốc lần thứ nhất tổ chức năm 1946 tại Hà Nội). Các tháng 6, 8, 9/1948 đều sai.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2.b",
+      "printedPage": "156",
+      "pdfPage": 74,
+      "pageImages": [
+        "/textbook_pages/p156.webp"
+      ],
+      "verbatimQuote": "Hội nghị Văn hóa toàn quốc được tổ chức tháng 7/1948 đã nhất trí thông qua đường lối, phương châm xây dựng nền văn hóa mới mang tính chất dân tộc, khoa học, đại chúng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q182",
+    "question": "Ban Thường vụ Trung ương Đảng đã ra chỉ thị phát động phong trào thi đua ái quốc vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "27/3/1948"
+      },
+      {
+        "id": "opt_2",
+        "text": "26/3/1948"
+      },
+      {
+        "id": "opt_3",
+        "text": "25/3/1948"
+      },
+      {
+        "id": "opt_4",
+        "text": "11/6/1948"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 184
+      }
+    ],
+    "explanation": "Ngày 27/3/1948, Ban Thường vụ Trung ương Đảng ra Chỉ thị phát động phong trào thi đua ái quốc nhằm động viên toàn dân tăng gia sản xuất và chiến đấu. Cần phân biệt với mốc ngày 11/6/1948 là ngày Chủ tịch Hồ Chí Minh ra “Lời kêu gọi Thi đua ái quốc” hưởng ứng và đẩy mạnh phong trào trên cả nước.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.2.b",
+      "printedPage": "155",
+      "pdfPage": 73,
+      "pageImages": [
+        "/textbook_pages/p155.webp"
+      ],
+      "verbatimQuote": "Các ngành, các giới, các đoàn thể phát động rộng rãi, mạnh mẽ và tổ chức sâu rộng nhiều cuộc vận động thi đua ái quốc theo Lời kêu gọi Thi đua ái quốc của Chủ tịch Hồ Chí Minh ngày 11/6/1948.",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 tr. 155 dẫn trực tiếp mốc ngày 11/6/1948 (Lời kêu gọi Thi đua ái quốc của Chủ tịch Hồ Chí Minh), không ghi rõ ngày 27/3/1948 của Chỉ thị Ban Thường vụ Trung ương Đảng."
+    }
+  },
+  {
+    "id": "Q183",
+    "question": "Đại hội Đảng toàn quốc lần thứ II diễn ra khi nào và ở đâu?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "02/1951 tại Chiêm Hóa, Tuyên Quang"
+      },
+      {
+        "id": "opt_2",
+        "text": "03/1951 tại Tân Trào, Tuyên Quang"
+      },
+      {
+        "id": "opt_3",
+        "text": "02/1951 tại Tân Trào, Tuyên Quang"
+      },
+      {
+        "id": "opt_4",
+        "text": "03/1951 tại Chiêm Hóa, Tuyên Quang"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [
+      "DH-II"
+    ],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 185
+      }
+    ],
+    "explanation": "Đại hội đại biểu toàn quốc lần thứ II của Đảng họp từ ngày 11 đến ngày 19/2/1951 tại xã Vinh Quang (nay là Kim Bình), huyện Chiêm Hóa, tỉnh Tuyên Quang. Cần tránh nhầm với Tân Trào (huyện Sơn Dương, nơi họp Quốc dân Đại hội 8/1945) hoặc tháng 3/1951 (tháng 3/1935 là Đại hội I).",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3.a",
+      "printedPage": "160",
+      "pdfPage": 76,
+      "pageImages": [
+        "/textbook_pages/p160.webp"
+      ],
+      "verbatimQuote": "Đại hội đại biểu lần thứ II của Đảng họp từ ngày 11 đến ngày 19/2/1951, tại xã Vinh Quang (nay là Kim Bình), huyện Chiêm Hóa, tỉnh Tuyên Quang.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q184",
+    "question": "Đầu năm 1953, nhằm cứu vãn tình thế ngày càng sa lầy và tìm kiếm giải pháp chính trị có danh dự, Pháp (với sự viện trợ của Mỹ) đã cử một viên tướng Pháp sang làm Tổng chỉ huy quân đội Pháp ở Đông Dương và lập kế hoạch tên là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nava"
+      },
+      {
+        "id": "opt_2",
+        "text": "Rơve"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đờ Cát"
+      },
+      {
+        "id": "opt_4",
+        "text": "Lơcléc"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 186
+      }
+    ],
+    "explanation": "Tháng 5/1953, Pháp cử Đại tướng Hăngri Nava (H. Navarre) sang làm Tổng chỉ huy quân đội viễn chinh Pháp ở Đông Dương và đến tháng 7/1953 vạch ra “Kế hoạch Nava” dự kiến trong 18 tháng nhằm “chuyển bại thành thắng”. Rơve (1949) và Đờ Cát (Chỉ huy trưởng tập đoàn cứ điểm Điện Biên Phủ) hay Lơcléc (1945-1946) đều không phải người lập kế hoạch quân sự năm 1953.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3.c",
+      "printedPage": "169",
+      "pdfPage": 80,
+      "pageImages": [
+        "/textbook_pages/p169.webp"
+      ],
+      "verbatimQuote": "Tháng 5/1953, Pháp cử Đại tướng Hăngri Nava (H. Navarre) đang đảm nhiệm chức vụ Tổng Tham mưu trưởng lục quân khối NATO sang làm Tổng chỉ huy quân đội viễn chinh Pháp ở Đông Dương. Tháng 7/1953, Nava đã vạch ra kế hoạch chính trị - quân sự mới lấy tên là “Kế hoạch Nava”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q185",
+    "question": "Kỳ họp Quốc hội thứ nhất thành lập Chính phủ đầu tiên của nước Việt Nam Dân chủ Cộng hòa diễn ra ngày tháng năm nào và ở đâu?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Ngày 2/3/1946 - Nhà hát Lớn Hà Nội"
+      },
+      {
+        "id": "opt_2",
+        "text": "Ngày 05/3/1946 - Quảng trường Ba Đình"
+      },
+      {
+        "id": "opt_3",
+        "text": "Ngày 04/3/1946 - Việt Bắc"
+      },
+      {
+        "id": "opt_4",
+        "text": "Ngày 03/3/1945 - Tân Trào"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 187
+      }
+    ],
+    "explanation": "Sau cuộc Tổng tuyển cử ngày 6/1/1946 bầu ra 333 đại biểu Quốc hội, ngày 2/3/1946, Quốc hội khóa I họp phiên đầu tiên tại Nhà hát Lớn Hà Nội và lập ra Chính phủ chính thức do Hồ Chí Minh làm Chủ tịch. Các ngày và địa điểm còn lại đều sai.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1.b",
+      "printedPage": "134-135",
+      "pdfPage": 63,
+      "pageImages": [
+        "/textbook_pages/p134.webp",
+        "/textbook_pages/p135.webp"
+      ],
+      "verbatimQuote": "Ngày 2/3/1946, Quốc hội khóa I đã họp phiên đầu tiên tại Nhà hát Lớn Hà Nội, lập ra Chính phủ chính thức, gồm 10 bộ và kiện toàn nhân sự bộ máy Chính phủ do Hồ Chí Minh làm Chủ tịch.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q186",
+    "question": "Hiệp định Sơ bộ giữa Việt Nam và Pháp được ký kết vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "06/3/1946"
+      },
+      {
+        "id": "opt_2",
+        "text": "05/3/1946"
+      },
+      {
+        "id": "opt_3",
+        "text": "04/3/1946"
+      },
+      {
+        "id": "opt_4",
+        "text": "07/3/1946"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 189
+      }
+    ],
+    "explanation": "Thực hiện chủ trương “hòa để tiến” nhằm đẩy nhanh 20 vạn quân Tưởng về nước, ngày 6/3/1946 tại Hà Nội, Chủ tịch Hồ Chí Minh thay mặt Chính phủ Việt Nam Dân chủ Cộng hòa ký với J. Xanhtơny bản Hiệp định Sơ bộ. Các ngày 4, 5, 7/3/1946 đều sai (ngày 3/3/1946 là ngày Đảng ra Chỉ thị Tình hình và chủ trương).",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.1.c",
+      "printedPage": "140-141",
+      "pdfPage": 66,
+      "pageImages": [
+        "/textbook_pages/p140.webp",
+        "/textbook_pages/p141.webp"
+      ],
+      "verbatimQuote": "Ngày 6/3/1946, tại Hà Nội, Chủ tịch Hồ Chí Minh thay mặt Chính phủ Việt Nam Dân chủ Cộng hòa ký với đại diện Chính phủ Cộng hòa Pháp tại Hà Nội là J. Xanhtơny (Jean Sainteny) bản Hiệp định sơ bộ.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q187",
+    "question": "Đại hội Đảng toàn quốc lần thứ VIII (1996) đề ra mục tiêu “đưa nước ta cơ bản trở thành một nước công nghiệp” vào năm nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Năm 2025"
+      },
+      {
+        "id": "opt_2",
+        "text": "Năm 2020"
+      },
+      {
+        "id": "opt_3",
+        "text": "Năm 2030"
+      },
+      {
+        "id": "opt_4",
+        "text": "Năm 2045"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VIII"
+    ],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 2
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 69
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 98
+      }
+    ],
+    "explanation": "Đại hội VIII (1996) đánh dấu bước chuyển sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước với mục tiêu phấn đấu đến năm 2020 đưa nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại (mục tiêu này tiếp tục được khẳng định tại Đại hội IX tr. 297). Các mốc 2025, 2030, 2045 là mục tiêu của Đại hội XIII (2021).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.a & II.2.b",
+      "printedPage": "286, 297",
+      "pdfPage": 139,
+      "pageImages": [
+        "/textbook_pages/p286.webp",
+        "/textbook_pages/p297.webp"
+      ],
+      "verbatimQuote": "Nhiệm vụ đề ra cho chặng đường đầu của thời kỳ quá độ là chuẩn bị tiền đề cho công nghiệp hóa đã cơ bản hoàn thành, cho phép chuyển sang thời kỳ mới: đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước.",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 phần Đại hội VIII (tr. 285-288) nêu chuyển sang thời kỳ đẩy mạnh CNH, HĐH; mốc năm 2020 được nêu rõ trong Văn kiện Đại hội VIII và nhắc lại tại Đại hội IX (tr. 297)."
+    }
+  },
+  {
+    "id": "Q188",
+    "question": "Chiến lược phát triển khoa học và công nghệ, giáo dục và đào tạo đã được Đảng đề ra từ năm nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "1986"
+      },
+      {
+        "id": "opt_2",
+        "text": "1996"
+      },
+      {
+        "id": "opt_3",
+        "text": "2016"
+      },
+      {
+        "id": "opt_4",
+        "text": "2006"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 5
+      }
+    ],
+    "explanation": "Trong phần tổng kết thành tựu công cuộc đổi mới (tr. 396), giáo trình khẳng định: Chiến lược phát triển khoa học và công nghệ, giáo dục và đào tạo đã được đề ra từ năm 1996 (gắn với Nghị quyết Trung ương 2 khóa VIII ngày 24/12/1996) nhằm thúc đẩy mạnh mẽ sự nghiệp công nghiệp hóa, hiện đại hóa đất nước. Các mốc 1986, 2006, 2016 đều không đúng.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.3.a",
+      "printedPage": "396",
+      "pdfPage": 194,
+      "pageImages": [
+        "/textbook_pages/p396.webp"
+      ],
+      "verbatimQuote": "Chiến lược phát triển khoa học và công nghệ, giáo dục và đào tạo đã được đề ra từ năm 1996 nhằm thúc đẩy mạnh mẽ sự nghiệp công nghiệp hóa, hiện đại hóa đất nước.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q189",
+    "question": "Bốn nhóm chính sách xã hội nào đã được khẳng định trong đường lối đổi mới toàn diện do Đại hội VI đề ra?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "An sinh xã hội, kế hoạch hóa dân số, giải quyết việc làm cho người lao động; thực hiện công bằng xã hội, bảo đảm an toàn xã hội, khôi phục trật tự, kỷ cương trong mọi lĩnh vực xã hội; chăm lo đáp ứng các nhu cầu giáo dục, văn hóa, bảo vệ và tăng cường sức khỏe của nhân dân; xây dựng chính sách bảo trợ xã hội"
+      },
+      {
+        "id": "opt_2",
+        "text": "Kế hoạch hóa dân số, giải quyết việc làm cho người lao động; thực hiện công bằng xã hội trong từng bước phát triển, bảo đảm an toàn xã hội, khôi phục trật tự, kỷ cương trong mọi lĩnh vực xã hội; chăm lo đáp ứng các nhu cầu giáo dục, văn hóa, bảo vệ và tăng cường sức khỏe của nhân dân; xây dựng chính sách bảo trợ xã hội"
+      },
+      {
+        "id": "opt_3",
+        "text": "An sinh xã hội, giải quyết việc làm cho người lao động; thực hiện công bằng xã hội, bảo đảm an toàn xã hội, khôi phục trật tự, kỷ cương trong mọi lĩnh vực xã hội; chăm lo đáp ứng các nhu cầu giáo dục, văn hóa, bảo vệ và tăng cường sức khỏe của nhân dân; xây dựng chính sách bảo trợ xã hội"
+      },
+      {
+        "id": "opt_4",
+        "text": "Kế hoạch hóa dân số, giải quyết việc làm cho người lao động; thực hiện công bằng xã hội, bảo đảm an toàn xã hội, khôi phục trật tự, kỷ cương trong mọi lĩnh vực xã hội; chăm lo đáp ứng các nhu cầu giáo dục, văn hóa, bảo vệ và tăng cường sức khỏe của nhân dân; xây dựng chính sách bảo trợ xã hội"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VI"
+    ],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 10
+      }
+    ],
+    "explanation": "Theo Giáo trình 2021 (tr. 263), Đại hội VI (12/1986) xác định 4 nhóm chính sách xã hội gồm: (1) Kế hoạch hóa dân số, giải quyết việc làm cho người lao động; (2) Thực hiện công bằng xã hội, bảo đảm an toàn xã hội, khôi phục trật tự, kỷ cương; (3) Chăm lo đáp ứng nhu cầu giáo dục, văn hóa, bảo vệ và tăng cường sức khỏe nhân dân; (4) Xây dựng chính sách bảo trợ xã hội. Ba phương án nhiễu đều chèn thêm cụm từ “an sinh xã hội” hoặc “trong từng bước phát triển” không có trong nguyên văn Đại hội VI.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.a",
+      "printedPage": "263",
+      "pdfPage": 127,
+      "pageImages": [
+        "/textbook_pages/p263.webp"
+      ],
+      "verbatimQuote": "Bốn nhóm chính sách xã hội là: Kế hoạch hóa dân số, giải quyết việc làm cho người lao động; thực hiện công bằng xã hội, bảo đảm an toàn xã hội, khôi phục trật tự, kỷ cương trong mọi lĩnh vực xã hội; chăm lo đáp ứng các nhu cầu giáo dục, văn hóa, bảo vệ và tăng cường sức khỏe của nhân dân; xây dựng chính sách bảo trợ xã hội.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q190",
+    "question": "Đại hội đại biểu toàn quốc lần thứ IV của Đảng xác định nhiệm vụ trung tâm của cả thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đẩy mạnh công nghiệp hóa xã hội chủ nghĩa"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đẩy mạnh hiện đại hóa cộng sản chủ nghĩa"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đẩy mạnh hiện đại hóa xã hội chủ nghĩa"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đẩy mạnh công nghiệp hóa cộng sản chủ nghĩa"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-IV"
+    ],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 18
+      }
+    ],
+    "explanation": "Trong đường lối chung xây dựng chủ nghĩa xã hội do Đại hội IV (12/1976) đề ra, Đảng xác định “đẩy mạnh công nghiệp hóa xã hội chủ nghĩa là nhiệm vụ trung tâm của cả thời kỳ quá độ lên chủ nghĩa xã hội”. Ba phương án còn lại thay sai thuật ngữ thành “hiện đại hóa” hoặc “cộng sản chủ nghĩa”.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.1.b",
+      "printedPage": "244",
+      "pdfPage": 118,
+      "pageImages": [
+        "/textbook_pages/p244.webp"
+      ],
+      "verbatimQuote": "Đại hội xác định đường lối chung của cách mạng xã hội chủ nghĩa trong giai đoạn mới của nước ta là: “Nắm vững chuyên chính vô sản, phát huy quyền làm chủ tập thể của nhân dân lao động, tiến hành đồng thời ba cuộc cách mạng... đẩy mạnh công nghiệp hóa xã hội chủ nghĩa là nhiệm vụ trung tâm của cả thời kỳ quá độ lên chủ nghĩa xã hội...”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q191",
+    "question": "Khái quát cao những thành tựu của đất nước qua 35 năm đổi mới dưới sự lãnh đạo của Đảng, Văn kiện Đại hội đại biểu toàn quốc lần thứ XIII khẳng định nội dung nào dưới đây?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đất nước ta chưa bao giờ có được tiềm lực, vị thế, cơ đồ và uy tín quốc tế như ngày nay"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đất nước ta chưa bao giờ có được uy tín, tiềm lực, vị thế và cơ đồ quốc tế như ngày nay"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đất nước ta chưa bao giờ có được tiềm lực, cơ đồ, vị thế và uy tín quốc tế như ngày nay"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XIII"
+    ],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 19
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 30
+      }
+    ],
+    "explanation": "Văn kiện Đại hội XIII (2021) tổng kết 35 năm đổi mới đã đưa ra nhận định kinh điển đúng theo thứ tự từ khóa: “Đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay”. Các phương án nhiễu đảo lộn trật tự 4 danh từ “cơ đồ - tiềm lực - vị thế - uy tín quốc tế”.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.3.a",
+      "printedPage": "402",
+      "pdfPage": 197,
+      "pageImages": [
+        "/textbook_pages/p402.webp"
+      ],
+      "verbatimQuote": "“Đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay”. Đó là sự khái quát cao những thành tựu của đất nước qua 35 năm đổi mới dưới sự lãnh đạo của Đảng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q192",
+    "question": "Tại Đại hội đại biểu toàn quốc lần thứ VII, ai được bầu làm Tổng Bí thư của Đảng?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nguyễn Văn Linh"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nông Đức Mạnh"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đỗ Mười"
+      },
+      {
+        "id": "opt_4",
+        "text": "Lê Duẩn"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VII"
+    ],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 28
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 113
+      }
+    ],
+    "explanation": "Tại Đại hội đại biểu toàn quốc lần thứ VII (6/1991), đồng chí Đỗ Mười được bầu làm Tổng Bí thư của Đảng. Cần phân biệt: đồng chí Nguyễn Văn Linh là Tổng Bí thư khóa VI (1986), đồng chí Nông Đức Mạnh là Tổng Bí thư khóa IX và X (2001, 2006), còn đồng chí Lê Duẩn là Tổng Bí thư khóa IV và V.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.b",
+      "printedPage": "272",
+      "pdfPage": 132,
+      "pageImages": [
+        "/textbook_pages/p272.webp"
+      ],
+      "verbatimQuote": "Đại hội lần thứ VII của Đảng họp tại Hà Nội từ ngày 24 đến ngày 27/6/1991... Đại hội đã bầu 146 ủy viên Trung ương, Bộ Chính trị gồm 13 ủy viên; đồng chí Đỗ Mười được bầu làm Tổng Bí thư của Đảng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q193",
+    "question": "Hội nghị nào được coi là bước đột phá thứ hai trong quá trình tìm tòi, đổi mới kinh tế của Đảng?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hội nghị Trung ương 7 (12/1984)"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hội nghị Trung ương 6 (8/1979)"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hội nghị Bộ Chính trị (8/1986)"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hội nghị Trung ương 8 khóa V (6/1985)"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 29
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 77
+      }
+    ],
+    "explanation": "Ba bước đột phá đổi mới kinh tế trước Đại hội VI gồm: (1) Hội nghị Trung ương 6 khóa IV (8/1979) — bước đột phá đầu tiên; (2) Hội nghị Trung ương 8 khóa V (6/1985) — bước đột phá thứ hai (lấy giá - lương - tiền làm khâu đột phá xóa bỏ bao cấp); (3) Hội nghị Bộ Chính trị khóa V (8/1986) — bước đột phá thứ ba.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.2.b",
+      "printedPage": "255",
+      "pdfPage": 123,
+      "pageImages": [
+        "/textbook_pages/p255.webp"
+      ],
+      "verbatimQuote": "Hội nghị Trung ương 8 (6/1985) được coi là bước đột phá thứ hai trong quá trình tìm tòi, đổi mới kinh tế của Đảng. Tại Hội nghị này, Trung ương chủ trương xóa bỏ cơ chế tập trung quan liêu hành chính bao cấp, lấy giá - lương - tiền là khâu đột phá để chuyển sang cơ chế hạch toán, kinh doanh xã hội chủ nghĩa.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q194",
+    "question": "Đâu là đặc trưng tổng quát về mục tiêu xây dựng chủ nghĩa xã hội ở Việt Nam đã được bổ sung trong Báo cáo chính trị của Đại hội VIII?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Có nền văn hóa tiên tiến đậm đà bản sắc dân tộc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Các dân tộc trong nước bình đẳng, đoàn kết và giúp đỡ lẫn nhau cùng tiến bộ"
+      },
+      {
+        "id": "opt_3",
+        "text": "Dân giàu, nước mạnh, xã hội công bằng, văn minh"
+      },
+      {
+        "id": "opt_4",
+        "text": "Do nhân dân lao động làm chủ"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VIII"
+    ],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 31
+      },
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 39
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 120
+      }
+    ],
+    "explanation": "Báo cáo chính trị tại Đại hội VIII (1996) đã bổ sung đặc trưng tổng quát về mục tiêu xây dựng chủ nghĩa xã hội ở Việt Nam là: “Dân giàu, nước mạnh, xã hội công bằng, văn minh” (sau này đến Đại hội X bổ sung thêm thành tố “dân chủ”). Ba phương án còn lại là các đặc trưng cụ thể đã nêu trong Cương lĩnh năm 1991 (Đại hội VII).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.a",
+      "printedPage": "285",
+      "pdfPage": 138,
+      "pageImages": [
+        "/textbook_pages/p285.webp"
+      ],
+      "verbatimQuote": "Báo cáo chính trị của Ban Chấp hành Trung ương tại Đại hội VIII đã bổ sung đặc trưng tổng quát về mục tiêu xây dựng chủ nghĩa xã hội ở Việt Nam là: Dân giàu, nước mạnh, xã hội công bằng, văn minh...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q195",
+    "question": "Đại hội XIII đã xác định ba mốc mục tiêu cụ thể trong định hướng phát triển đất nước, đó là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "2025, 2030, 2045"
+      },
+      {
+        "id": "opt_2",
+        "text": "2025, 2035, 2055"
+      },
+      {
+        "id": "opt_3",
+        "text": "2025, 2030, 2035"
+      },
+      {
+        "id": "opt_4",
+        "text": "2030, 2040, 2050"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XIII"
+    ],
+    "examSources": [
+      {
+        "examId": "at20-2025",
+        "examName": "Cuối kỳ AT20 (2025)",
+        "originalNumber": 36
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 165
+      }
+    ],
+    "explanation": "Đại hội XIII (2021) xác định 3 mốc chiến lược gắn với các sự kiện lịch sử trọng đại của đất nước: năm 2025 (50 năm giải phóng hoàn toàn miền Nam, thống nhất đất nước), năm 2030 (100 năm thành lập Đảng) và tầm nhìn năm 2045 (100 năm thành lập nước). Các bộ mốc thời gian còn lại không đúng với Văn kiện Đại hội XIII.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.e",
+      "printedPage": "387",
+      "pdfPage": 189,
+      "pageImages": [
+        "/textbook_pages/p387.webp"
+      ],
+      "verbatimQuote": "Đại hội XIII của Đảng đã... đề ra phương hướng, nhiệm vụ phát triển kinh tế - xã hội 5 năm 2021 - 2025 (kỷ niệm 50 năm giải phóng hoàn toàn miền Nam, thống nhất đất nước); xác định mục tiêu, phương hướng đến năm 2030 (kỷ niệm 100 năm thành lập Đảng) và tầm nhìn phát triển đất nước đến năm 2045 (kỷ niệm 100 năm thành lập nước Việt Nam Dân chủ Cộng hòa, nay là nước Cộng hòa xã hội chủ nghĩa Việt Nam).",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q196",
+    "question": "Hội nghị nào được coi là bước đột phá đầu tiên đổi mới kinh tế của Đảng với chủ trương khắc phục khuyết điểm, sai lầm trong quản lý kinh tế và trong cải tạo xã hội chủ nghĩa?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hội nghị Trung ương 6 (8/1979)"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hội nghị Bộ Chính trị (8/1986)"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hội nghị Trung ương 7 (12/1984)"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hội nghị Trung ương 8 (6/1985)"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 1
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 74
+      }
+    ],
+    "explanation": "Hội nghị Trung ương 6 khóa IV (8/1979) được coi là bước đột phá đầu tiên về đổi mới kinh tế của Đảng với chủ trương khắc phục khuyết điểm trong quản lý kinh tế, phá bỏ rào cản để cho “sản xuất bung ra”. Hội nghị Trung ương 8 (6/1985) là bước đột phá thứ hai và Hội nghị Bộ Chính trị (8/1986) là bước đột phá thứ ba.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.1.b",
+      "printedPage": "246-247",
+      "pdfPage": 119,
+      "pageImages": [
+        "/textbook_pages/p246.webp",
+        "/textbook_pages/p247.webp"
+      ],
+      "verbatimQuote": "Hội nghị Trung ương 6 (8/1979) được cho là bước đột phá đầu tiên đổi mới kinh tế của Đảng với chủ trương khắc phục những khuyết điểm, sai lầm trong quản lý kinh tế, trong cải tạo xã hội chủ nghĩa, phá bỏ những rào cản để cho “sản xuất bung ra”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q197",
+    "question": "Tháng 1 năm 1981, Ban Bí thư đã ban hành Chỉ thị số 100-CT/TW về vấn đề gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Về chuyển sang hạch toán kinh doanh xã hội chủ nghĩa."
+      },
+      {
+        "id": "opt_2",
+        "text": "Về khoán sản phẩm đến nhóm và người lao động trong các hợp tác xã nông nghiệp."
+      },
+      {
+        "id": "opt_3",
+        "text": "Về xây dựng nền kinh tế thị trường định hướng xã hội chủ nghĩa."
+      },
+      {
+        "id": "opt_4",
+        "text": "Về chiến lược biển Việt Nam giai đoạn 1981 - 2021."
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 2
+      }
+    ],
+    "explanation": "Ngày 13/1/1981, Ban Bí thư ban hành Chỉ thị số 100-CT/TW (gọi tắt là Khoán 100) về khoán sản phẩm đến nhóm và người lao động trong các hợp tác xã nông nghiệp. Các phương án khác nhầm sang nội dung của Hội nghị TW 8 (1985), Đại hội IX (2001) hoặc Chiến lược biển (2007, 2018).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.1.b",
+      "printedPage": "247",
+      "pdfPage": 119,
+      "pageImages": [
+        "/textbook_pages/p247.webp"
+      ],
+      "verbatimQuote": "Trước hiện tượng “khoán chui” trong hợp tác xã nông nghiệp ở một số địa phương, sau khi tổ chức thí điểm, Ban Bí thư đã ban hành Chỉ thị số 100-CT/TW (ngày 13/1/1981) về khoán sản phẩm đến nhóm và người lao động trong các hợp tác xã nông nghiệp (gọi tắt là Khoán 100).",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q198",
+    "question": "Hai nhiệm vụ chiến lược của cách mạng Việt Nam được đề ra tại Đại hội đại biểu toàn quốc lần thứ V (27 - 31/3/1982) là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Xóa bỏ cơ chế kinh tế bao cấp và chuyển sang xây dựng nền kinh tế thị trường."
+      },
+      {
+        "id": "opt_2",
+        "text": "Phát triển kinh tế thị trường và xây dựng nhà nước pháp quyền."
+      },
+      {
+        "id": "opt_3",
+        "text": "Xây dựng thành công chủ nghĩa xã hội và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa."
+      },
+      {
+        "id": "opt_4",
+        "text": "Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa và bảo vệ an ninh trật tự xã hội nền quốc phòng toàn dân."
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-V"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 3
+      }
+    ],
+    "explanation": "Đại hội V (3/1982) xác định cách mạng Việt Nam có hai nhiệm vụ chiến lược có quan hệ mật thiết với nhau là: xây dựng thành công chủ nghĩa xã hội và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa (trong đó đặt lên hàng đầu nhiệm vụ xây dựng CNXH). Ba phương án còn lại đều gán nhầm các khái niệm thời kỳ Đổi mới (sau 1986/2001).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.2.a",
+      "printedPage": "253",
+      "pdfPage": 122,
+      "pageImages": [
+        "/textbook_pages/p253.webp"
+      ],
+      "verbatimQuote": "Cách mạng Việt Nam có hai nhiệm vụ chiến lược là: xây dựng thành công chủ nghĩa xã hội và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q199",
+    "question": "Hội nghị Trung ương 8 khóa V (6/1985) được coi là bước đột phá thứ hai trong quá trình tìm tòi, đổi mới kinh tế khi Trung ương Đảng chủ trương:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Trao quyền tự chủ cho các doanh nghiệp."
+      },
+      {
+        "id": "opt_2",
+        "text": "Khoán sản phẩm cuối cùng đến nhóm hộ và hộ xã viên (gọi tắt là Khoán 10)."
+      },
+      {
+        "id": "opt_3",
+        "text": "Xóa bỏ chế độ tập trung, bao cấp, chuyển hoạt động của các đơn vị kinh tế quốc doanh sang kinh doanh xã hội chủ nghĩa nhằm tạo ra động lực mạnh mẽ, giải phóng mọi năng lực sản xuất, thúc đẩy tiến bộ khoa học - kỹ thuật, phát triển kinh tế hàng hóa theo hướng đi lên chủ nghĩa xã hội với năng suất, chất lượng, hiệu quả ngày càng cao."
+      },
+      {
+        "id": "opt_4",
+        "text": "Xóa bỏ cơ chế tập trung quan liêu hành chính bao cấp, lấy giá - lương - tiền là khâu đột phá để chuyển sang cơ chế hạch toán, kinh doanh xã hội chủ nghĩa."
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 4
+      }
+    ],
+    "explanation": "Tại Hội nghị Trung ương 8 khóa V (6/1985), Đảng chủ trương xóa bỏ cơ chế tập trung quan liêu hành chính bao cấp, thực hiện cơ chế một giá và lấy giá - lương - tiền là khâu đột phá để chuyển sang hạch toán, kinh doanh xã hội chủ nghĩa. Khoán 10 thuộc Nghị quyết 10 Bộ Chính trị (4/1988), còn trao quyền tự chủ cho xí nghiệp quốc doanh gắn với Quyết định 25/CP (1981) và Quyết định 217/HĐBT (1987).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.2.b",
+      "printedPage": "255",
+      "pdfPage": 123,
+      "pageImages": [
+        "/textbook_pages/p255.webp"
+      ],
+      "verbatimQuote": "Tại Hội nghị này, Trung ương chủ trương xóa bỏ cơ chế tập trung quan liêu hành chính bao cấp, lấy giá - lương - tiền là khâu đột phá để chuyển sang cơ chế hạch toán, kinh doanh xã hội chủ nghĩa.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q200",
+    "question": "“Thực hiện nhất quán chính sách phát triển nhiều thành phần kinh tế. Đổi mới cơ chế quản lý, xóa bỏ cơ chế tập trung quan liêu, hành chính, bao cấp, chuyển sang hạch toán, kinh doanh, kết hợp kế hoạch với thị trường” là chủ trương được Trung ương Đảng đưa ra tại Đại hội nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đại hội VI"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đại hội VII"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đại hội VIII"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đại hội IX"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VI"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 5
+      }
+    ],
+    "explanation": "Đoạn trích trên là đường lối đổi mới cơ chế quản lý kinh tế và cơ cấu nhiều thành phần kinh tế được đề ra ngay tại Đại hội VI (12/1986) — Đại hội mở đầu công cuộc đổi mới toàn diện đất nước. Các Đại hội VII, VIII, IX tiếp tục phát triển mô hình kinh tế thị trường định hướng XHCN trên nền tảng đường lối này.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.a",
+      "printedPage": "262",
+      "pdfPage": 127,
+      "pageImages": [
+        "/textbook_pages/p262.webp"
+      ],
+      "verbatimQuote": "Thực hiện nhất quán chính sách phát triển nhiều thành phần kinh tế. Đổi mới cơ chế quản lý, xóa bỏ cơ chế tập trung quan liêu, hành chính, bao cấp, chuyển sang hạch toán, kinh doanh, kết hợp kế hoạch với thị trường.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q201",
+    "question": "Quan điểm: “Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế, phấn đấu vì hòa bình, độc lập và phát triển” được Đảng đề ra tại Đại hội đại biểu toàn quốc lần thứ mấy?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đại hội IX"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đại hội VIII"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đại hội X"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đại hội XI"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-IX"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 6
+      },
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 41
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 125
+      }
+    ],
+    "explanation": "Tại Đại hội IX (4/2001), Đảng tiếp tục mở rộng đường lối đối ngoại độc lập tự chủ, đa phương hóa, đa dạng hóa với phương châm: “Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế, phấn đấu vì hòa bình, độc lập và phát triển”. Cần phân biệt với Đại hội VII (“muốn là bạn”) và Đại hội X–XI (“là bạn, đối tác tin cậy”).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.b",
+      "printedPage": "300-301",
+      "pdfPage": 146,
+      "pageImages": [
+        "/textbook_pages/p300.webp",
+        "/textbook_pages/p301.webp"
+      ],
+      "verbatimQuote": "Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế, phấn đấu vì hòa bình, độc lập và phát triển.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q202",
+    "question": "Chủ đề của Đại hội đại biểu toàn quốc lần thứ X (2006) là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đổi mới toàn diện, đồng bộ, đưa đất nước tiến lên theo con đường xã hội chủ nghĩa."
+      },
+      {
+        "id": "opt_2",
+        "text": "Tiếp tục đổi mới, đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước."
+      },
+      {
+        "id": "opt_3",
+        "text": "Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển."
+      },
+      {
+        "id": "opt_4",
+        "text": "Phát huy sức mạnh toàn dân tộc, đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước."
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-X"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 7
+      }
+    ],
+    "explanation": "Chủ đề chính thức của Đại hội X (4/2006) gồm 4 thành tố trọng tâm: nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển. Ba phương án còn lại đều khuyết thành tố hoặc sai mục tiêu của Đại hội X.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.c",
+      "printedPage": "310",
+      "pdfPage": 151,
+      "pageImages": [
+        "/textbook_pages/p310.webp"
+      ],
+      "verbatimQuote": "...nổi bật là nhiệm vụ trọng tâm, tổng quát thể hiện trong chủ đề của Đại hội: “Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q203",
+    "question": "Đại hội X có sự tiếp thu, bổ sung hai đặc trưng mới của chủ nghĩa xã hội mà nhân dân ta xây dựng so với Cương lĩnh năm 1991 là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "“Dân giàu, nước mạnh, công bằng, dân chủ, văn minh; có Nhà nước pháp quyền xã hội chủ nghĩa của dân, cho dân, vì dân dưới sự lãnh đạo của Đảng Cộng sản”."
+      },
+      {
+        "id": "opt_2",
+        "text": "“Dân giàu, nước mạnh, dân chủ, văn minh; có Nhà nước pháp quyền xã hội chủ nghĩa của dân, cho dân, vì dân dưới sự lãnh đạo của Đảng Cộng sản”."
+      },
+      {
+        "id": "opt_3",
+        "text": "“Dân giàu, nước mạnh, công bằng, văn minh; có Nhà nước pháp quyền xã hội chủ nghĩa của dân, cho dân, vì dân dưới sự lãnh đạo của Đảng Cộng sản”."
+      },
+      {
+        "id": "opt_4",
+        "text": "“Dân giàu, nước mạnh, công bằng, dân chủ, văn minh; có Nhà nước dưới sự lãnh đạo của Đảng Cộng sản”."
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VII",
+      "DH-X"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 9
+      },
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 43
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 47
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 134
+      }
+    ],
+    "explanation": "So với 6 đặc trưng trong Cương lĩnh năm 1991, Đại hội X (2006) đã bổ sung hai đặc trưng mới là: “Dân giàu, nước mạnh, công bằng, dân chủ, văn minh” và “có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân dưới sự lãnh đạo của Đảng Cộng sản”. Các phương án nhiễu bỏ sót chữ “công bằng”, “dân chủ” hoặc “pháp quyền xã hội chủ nghĩa”.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.c",
+      "printedPage": "311-312",
+      "pdfPage": 151,
+      "pageImages": [
+        "/textbook_pages/p311.webp",
+        "/textbook_pages/p312.webp"
+      ],
+      "verbatimQuote": "Đại hội X có sự tiếp thu, bổ sung hai đặc trưng mới của chủ nghĩa xã hội mà nhân dân ta xây dựng so với Cương lĩnh năm 1991, đó là: Dân giàu, nước mạnh, công bằng, dân chủ, văn minh; có Nhà nước pháp quyền xã hội chủ nghĩa...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q204",
+    "question": "Đại hội X đặt chú trọng hàng đầu đến nhiệm vụ then chốt nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Xây dựng, chỉnh đốn Đảng."
+      },
+      {
+        "id": "opt_2",
+        "text": "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc."
+      },
+      {
+        "id": "opt_3",
+        "text": "Coi giáo dục và đào tạo cùng với khoa học và công nghệ là quốc sách hàng đầu."
+      },
+      {
+        "id": "opt_4",
+        "text": "Củng cố an ninh, quốc phòng toàn dân."
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-X"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 10
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 135
+      }
+    ],
+    "explanation": "Đại hội X (2006) xác định nhiệm vụ then chốt đứng đầu trong chủ đề Đại hội là “xây dựng, chỉnh đốn Đảng” (nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng). Các phương án khác thuộc lĩnh vực văn hóa, giáo dục - khoa học công nghệ hoặc quốc phòng - an ninh.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.c",
+      "printedPage": "312",
+      "pdfPage": 152,
+      "pageImages": [
+        "/textbook_pages/p312.webp"
+      ],
+      "verbatimQuote": "Đại hội X xác định nhiệm vụ then chốt là xây dựng, chỉnh đốn Đảng. Đây là thành tố đầu tiên của chủ đề Đại hội.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q205",
+    "question": "Quan điểm mới nổi bật của Đại hội X là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đã cho phép đảng viên làm kinh tế tư nhân, kể cả tư bản tư nhân nhưng yêu cầu phải tuân thủ Điều lệ Đảng, nghị quyết của Đảng và quy định của pháp luật Nhà nước đồng thời nêu cao tính tiền phong gương mẫu của người đảng viên."
+      },
+      {
+        "id": "opt_2",
+        "text": "Giữ vững hòa bình, ổn định để thực hiện thắng lợi sự nghiệp công nghiệp hóa, hiện đại hóa đất nước theo định hướng xã hội chủ nghĩa."
+      },
+      {
+        "id": "opt_3",
+        "text": "Xây dựng Đảng là nhiệm vụ then chốt, kết hợp chặt chẽ với bảo vệ Đảng, bảo vệ vững chắc an ninh chính trị nội bộ."
+      },
+      {
+        "id": "opt_4",
+        "text": "Nỗ lực thực hiện thắng lợi nhiệm vụ trung tâm là phát triển kinh tế gắn với giải quyết tốt các vấn đề xã hội, đẩy mạnh công nghiệp hóa, hiện đại hóa, không ngừng nâng cao đời sống nhân dân, bảo đảm công bằng xã hội, xây dựng nền kinh tế độc lập tự chủ, đồng thời chủ động hội nhập kinh tế quốc tế. Phát huy sức mạnh khối đại đoàn kết toàn dân tộc, mở rộng dân chủ xã hội chủ nghĩa đi đôi với việc tăng cường trật tự kỷ cương, chú trọng giải quyết các vấn đề dân tộc, tôn giáo, nâng cao vai trò của Mặt trận Tổ quốc và các đoàn thể nhân dân trong sự nghiệp bảo vệ Tổ quốc."
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-X"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 11
+      },
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 44
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 136
+      }
+    ],
+    "explanation": "Điểm đột phá mới nổi bật tại Đại hội X (2006) là cho phép đảng viên làm kinh tế tư nhân, kể cả tư bản tư nhân, với điều kiện tuân thủ Điều lệ Đảng, pháp luật và giữ vững tính tiền phong gương mẫu (tr. 313). Ba phương án còn lại là các nhiệm vụ cơ bản về bảo vệ Tổ quốc do Hội nghị Trung ương 8 khóa IX (7/2003) đề ra (tr. 309).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.c",
+      "printedPage": "313",
+      "pdfPage": 152,
+      "pageImages": [
+        "/textbook_pages/p313.webp"
+      ],
+      "verbatimQuote": "Quan điểm mới nổi bật của Đại hội X là đã cho phép đảng viên làm kinh tế tư nhân, kể cả tư bản tư nhân, nhưng yêu cầu phải tuân thủ Điều lệ Đảng, nghị quyết của Đảng và pháp luật của Nhà nước, đồng thời nêu cao tính tiền phong gương mẫu của người đảng viên.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q206",
+    "question": "Đảng đã ban hành “Nghị quyết chuyên đề về tăng cường sự lãnh đạo của Đảng đối với công tác thanh niên thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa” tại Hội nghị Trung ương nào sau đây?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hội nghị Trung ương 7 khóa X (7/2008)"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hội nghị Trung ương 9 khóa XI (5/2014)"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hội nghị Trung ương 8 khóa VII (01/1995)"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hội nghị Trung ương 8 khóa IX (7/2003)"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 12
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 137
+      }
+    ],
+    "explanation": "Ngày 25/7/2008, Hội nghị Trung ương 7 khóa X đã ban hành Nghị quyết số 25-NQ/TW về tăng cường sự lãnh đạo của Đảng đối với công tác thanh niên thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa. Các hội nghị khác lần lượt bàn về văn hóa - con người (HNTW 9 khóa XI), xây dựng Nhà nước pháp quyền (HNTW 8 khóa VII) và Chiến lược bảo vệ Tổ quốc (HNTW 8 khóa IX).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.c",
+      "printedPage": "326",
+      "pdfPage": 159,
+      "pageImages": [
+        "/textbook_pages/p326.webp"
+      ],
+      "verbatimQuote": "Trước yêu cầu của thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước và hội nhập quốc tế, sự biến đổi nhanh chóng của tình hình thanh niên, Hội nghị Trung ương 7 khóa X đã ban hành Nghị quyết số 25-NQ/TW ngày 25/7/2008 về tăng cường sự lãnh đạo của Đảng đối với công tác thanh niên thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa.",
+      "status": "verified"
+    },
+    "correctionNote": "Bản chép đề thầy Cường (câu 12) chọn nhầm C (Hội nghị Trung ương 8 khóa VII - 01/1995); đối chiếu Giáo trình 2021 tr. 326 và Ngân hàng 238 câu (câu 137), đáp án đúng là Hội nghị Trung ương 7 khóa X (7/2008)."
+  },
+  {
+    "id": "Q207",
+    "question": "Tháng 11/2006, Bộ Chính trị khóa X quyết định tổ chức cuộc vận động nào trong toàn Đảng, toàn dân?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Học tập và làm theo tấm gương đạo đức Hồ Chí Minh."
+      },
+      {
+        "id": "opt_2",
+        "text": "Học tập, noi gương và làm theo tấm gương đạo đức Hồ Chí Minh."
+      },
+      {
+        "id": "opt_3",
+        "text": "Học tập theo tấm gương đạo đức, phong cách Hồ Chí Minh."
+      },
+      {
+        "id": "opt_4",
+        "text": "Học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh."
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-X"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 13
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 138
+      }
+    ],
+    "explanation": "Tháng 11/2006, Bộ Chính trị khóa X quyết định tổ chức Cuộc vận động “Học tập và làm theo tấm gương đạo đức Hồ Chí Minh” trong toàn Đảng, toàn dân. Cần phân biệt với Chỉ thị số 05-CT/TW ngày 15/5/2016 của Bộ Chính trị khóa XII với tên gọi mở rộng là “Đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh”.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.c",
+      "printedPage": "329",
+      "pdfPage": 160,
+      "pageImages": [
+        "/textbook_pages/p329.webp"
+      ],
+      "verbatimQuote": "Tháng 11/2006, Bộ Chính trị khóa X quyết định tổ chức Cuộc vận động “Học tập và làm theo tấm gương đạo đức Hồ Chí Minh” trong toàn Đảng, toàn dân.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q208",
+    "question": "Nội dung nổi bật của Đại hội XI là thông qua cương lĩnh, chiến lược nào sau đây?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) và Chiến lược phát triển kinh tế - xã hội 2011 - 2020."
+      },
+      {
+        "id": "opt_2",
+        "text": "Cương lĩnh xây dựng Đảng thời kỳ đổi mới; Chiến lược phát triển kinh tế - xã hội 2011 đến 2030."
+      },
+      {
+        "id": "opt_3",
+        "text": "Cương lĩnh xây dựng chủ nghĩa xã hội giai đoạn hội nhập quốc tế; Chiến lược biển Việt Nam 2011 đến 2030, tầm nhìn 2045."
+      },
+      {
+        "id": "opt_4",
+        "text": "Cương lĩnh xây dựng quốc phòng, an ninh 2045; Chiến lược biển đảo đến 2030."
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XI"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 14
+      },
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 45
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 48
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 146
+      }
+    ],
+    "explanation": "Đại hội XI (1/2011) có hai văn kiện nổi bật nhất là Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) và Chiến lược phát triển kinh tế - xã hội 2011 - 2020. Ba phương án còn lại đều ghép sai tên Cương lĩnh hoặc mốc thời gian chiến lược.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "335",
+      "pdfPage": 163,
+      "pageImages": [
+        "/textbook_pages/p335.webp"
+      ],
+      "verbatimQuote": "Nội dung nổi bật của Đại hội XI là thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011); Chiến lược phát triển kinh tế - xã hội 2011 - 2020.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q209",
+    "question": "Mục tiêu, nhiệm vụ của quốc phòng, an ninh được Đại hội đại biểu toàn quốc lần thứ XI xác định là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Bảo vệ vững chắc độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Tổ quốc, bảo vệ Đảng, Nhà nước, nhân dân và chế độ xã hội chủ nghĩa, giữ vững hòa bình, ổn định chính trị, bảo đảm an ninh quốc gia và trật tự, an toàn xã hội; chủ động ngăn chặn, làm thất bại mọi âm mưu và hành động chống phá của các thế lực thù địch đối với sự nghiệp cách mạng của nhân dân ta."
+      },
+      {
+        "id": "opt_2",
+        "text": "Giữ vững vai trò lãnh đạo của Đảng, kiên định mục tiêu độc lập dân tộc gắn với chủ nghĩa xã hội; kết hợp chặt chẽ hai nhiệm vụ chiến lược: xây dựng và bảo vệ Tổ quốc; xây dựng sức mạnh tổng hợp, phát huy nội lực kết hợp với ngoại lực."
+      },
+      {
+        "id": "opt_3",
+        "text": "Kết hợp chặt chẽ giữa chiến lược và sách lược, tạo sự đồng thuận cao của nhân dân ta ở trong nước và nước ngoài; tranh thủ sự đồng tình, ủng hộ cao nhất của dư luận quốc tế, đặc biệt coi trọng mối quan hệ giữa yếu tố bên trong và bên ngoài, đoàn kết toàn dân tộc."
+      },
+      {
+        "id": "opt_4",
+        "text": "Thực hiện nhất quán đường lối đối ngoại độc lập, tự chủ, hòa bình, hợp tác và phát triển; đa phương hóa, đa dạng hóa quan hệ, chủ động và tích cực hội nhập quốc tế, nâng cao vị thế của đất nước, vì lợi ích quốc gia, dân tộc, vì một nước Việt Nam xã hội chủ nghĩa giàu mạnh; là bạn, đối tác tin cậy và thành viên có trách nhiệm trong cộng đồng quốc tế, góp phần vào sự nghiệp hòa bình, độc lập dân tộc, dân chủ và tiến bộ xã hội trên thế giới."
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XI"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 15
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 147
+      }
+    ],
+    "explanation": "Theo Cương lĩnh (bổ sung, phát triển năm 2011) tại Đại hội XI (tr. 345), mục tiêu, nhiệm vụ của quốc phòng, an ninh là bảo vệ vững chắc độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ, bảo vệ Đảng, Nhà nước, nhân dân, chế độ XHCN, giữ vững hòa bình, ổn định, an ninh và làm thất bại âm mưu chống phá của các thế lực thù địch. Phương án B và C thuộc quan điểm Chiến lược bảo vệ Tổ quốc (HNTW 8 khóa XI, tr. 364), còn D là đường lối đối ngoại (tr. 345).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "345",
+      "pdfPage": 168,
+      "pageImages": [
+        "/textbook_pages/p345.webp"
+      ],
+      "verbatimQuote": "Mục tiêu, nhiệm vụ của quốc phòng, an ninh là bảo vệ vững chắc độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Tổ quốc, bảo vệ Đảng, Nhà nước, nhân dân và chế độ xã hội chủ nghĩa, giữ vững hòa bình, ổn định chính trị, bảo đảm an ninh quốc gia và trật tự, an toàn xã hội; chủ động ngăn chặn, làm thất bại mọi âm mưu và hành động chống phá của các thế lực thù địch đối với sự nghiệp cách mạng của nhân dân ta.",
+      "status": "verified"
+    },
+    "correctionNote": "Bản chép đề thầy Cường (câu 15) đánh dấu nhầm đáp án B; đối chiếu Giáo trình 2021 tr. 345 và Ngân hàng 238 câu (câu 147), đáp án đúng là “Bảo vệ vững chắc độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Tổ quốc...”."
+  },
+  {
+    "id": "Q210",
+    "question": "Đại hội lần thứ VII (1991) của Đảng bầu ai giữ chức vụ Tổng Bí thư?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Lê Khả Phiêu"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nông Đức Mạnh"
+      },
+      {
+        "id": "opt_3",
+        "text": "Nguyễn Phú Trọng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đỗ Mười"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VII"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 16
+      }
+    ],
+    "explanation": "Tại Đại hội VII (6/1991), đồng chí Đỗ Mười được bầu giữ chức vụ Tổng Bí thư của Đảng. Cần phân biệt: đồng chí Lê Khả Phiêu được bầu làm Tổng Bí thư tại Hội nghị Trung ương 4 khóa VIII (12/1997), đồng chí Nông Đức Mạnh tại Đại hội IX (2001) và X (2006), đồng chí Nguyễn Phú Trọng tại Đại hội XI (2011), XII (2016) và XIII (2021).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.b",
+      "printedPage": "272",
+      "pdfPage": 132,
+      "pageImages": [
+        "/textbook_pages/p272.webp"
+      ],
+      "verbatimQuote": "Đại hội đã bầu 146 ủy viên Trung ương, Bộ Chính trị gồm 13 ủy viên; đồng chí Đỗ Mười được bầu làm Tổng Bí thư của Đảng.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q211",
+    "question": "“Chủ trương phát triển công nghiệp, công nghệ và xây dựng giai cấp công nhân trong giai đoạn mới” được Trung ương Đảng khóa VII đưa ra tại hội nghị nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hội nghị Trung ương 7 (7/1994)"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hội nghị Trung ương 8 (1/1995)"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hội nghị Trung ương 3 (6/1992)"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hội nghị Trung ương 5 (6/1993)"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VII"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 17
+      }
+    ],
+    "explanation": "Tháng 7/1994, Hội nghị Trung ương 7 khóa VII đã ban hành chủ trương phát triển công nghiệp, công nghệ và xây dựng giai cấp công nhân trong giai đoạn mới. Các hội nghị khác khóa VII bàn về: tự đổi mới, chỉnh đốn Đảng (HNTW 3, 6/1992), nông nghiệp - nông thôn (HNTW 5, 6/1993) và xây dựng Nhà nước CHXHCN Việt Nam (HNTW 8, 1/1995).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.b",
+      "printedPage": "278",
+      "pdfPage": 135,
+      "pageImages": [
+        "/textbook_pages/p278.webp"
+      ],
+      "verbatimQuote": "Hội nghị Trung ương 7 khóa VII (7/1994) chủ trương phát triển công nghiệp, công nghệ và xây dựng giai cấp công nhân trong giai đoạn mới.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q212",
+    "question": "Việt Nam trở thành thành viên đầy đủ của Hiệp hội các quốc gia Đông Nam Á (ASEAN) vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Ngày 27/8/1995"
+      },
+      {
+        "id": "opt_2",
+        "text": "Ngày 28/7/1995"
+      },
+      {
+        "id": "opt_3",
+        "text": "Ngày 18/7/1995"
+      },
+      {
+        "id": "opt_4",
+        "text": "Ngày 17/8/1995"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 18
+      }
+    ],
+    "explanation": "Ngày 28/7/1995, Việt Nam chính thức gia nhập và trở thành thành viên đầy đủ của Hiệp hội các quốc gia Đông Nam Á (ASEAN) — ngay sau khi thiết lập quan hệ ngoại giao Việt Nam - Hoa Kỳ (11/7/1995). Các ngày còn lại là phương án nhiễu.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.b",
+      "printedPage": "281",
+      "pdfPage": 136,
+      "pageImages": [
+        "/textbook_pages/p281.webp"
+      ],
+      "verbatimQuote": "...trở thành thành viên đầy đủ của Hiệp hội các quốc gia Đông Nam Á ngày 28/7/1995 (ASEAN) và thiết lập quan hệ ngoại giao Việt Nam - Hoa Kỳ ngày 11/7/1995.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q213",
+    "question": "Đại hội nào đánh dấu bước ngoặt của Đảng, đưa đất nước sang thời kỳ mới đẩy mạnh công nghiệp hóa, hiện đại hóa, xây dựng nước Việt Nam độc lập, dân chủ, giàu mạnh, xã hội công bằng, văn minh theo định hướng xã hội chủ nghĩa?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đại hội VI"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đại hội IX"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đại hội VIII"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đại hội X"
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VIII"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 19
+      }
+    ],
+    "explanation": "Đại hội VIII (1996) tổng kết 10 năm đổi mới, khẳng định đất nước đã ra khỏi khủng hoảng kinh tế - xã hội, chuẩn bị xong tiền đề để chuyển sang thời kỳ mới đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước. Đại hội VI (1986) khởi xướng đổi mới toàn diện, Đại hội IX (2001) mở đầu thế kỷ XXI, còn Đại hội X (2006) tổng kết 20 năm đổi mới.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.a",
+      "printedPage": "288",
+      "pdfPage": 140,
+      "pageImages": [
+        "/textbook_pages/p288.webp"
+      ],
+      "verbatimQuote": "Đại hội VIII đánh dấu bước ngoặt của Đảng, đưa đất nước sang thời kỳ mới, đẩy mạnh công nghiệp hóa, hiện đại hóa, xây dựng nước Việt Nam độc lập, dân chủ, giàu mạnh, xã hội công bằng, văn minh theo định hướng xã hội chủ nghĩa.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q214",
+    "question": "Đến năm 2015, Việt Nam đã thiết lập quan hệ đối tác chiến lược với bao nhiêu quốc gia trên thế giới?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "14"
+      },
+      {
+        "id": "opt_2",
+        "text": "17"
+      },
+      {
+        "id": "opt_3",
+        "text": "16"
+      },
+      {
+        "id": "opt_4",
+        "text": "15"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 20
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 169
+      }
+    ],
+    "explanation": "Theo Giáo trình 2021 (tr. 365), đến năm 2015, Việt Nam đã thiết lập quan hệ đối tác chiến lược với 15 nước (cùng đối tác toàn diện với 10 nước và đối tác chiến lược lĩnh vực với Hà Lan). Đến năm 2018 (tr. 420), con số đối tác chiến lược tăng lên 16 nước — cần chú ý mốc thời gian hỏi “đến năm 2015” để chọn đúng 15.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "365",
+      "pdfPage": 178,
+      "pageImages": [
+        "/textbook_pages/p365.webp"
+      ],
+      "verbatimQuote": "Đến năm 2015, Việt Nam đã thiết lập quan hệ đối tác chiến lược với 15 nước; đối tác toàn diện với 10 nước; đối tác chiến lược lĩnh vực với Vương quốc Hà Lan.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q215",
+    "question": "Chủ đề của Đại hội đại biểu toàn quốc lần thứ XII (2016) là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "“Tăng cường xây dựng Đảng trong sạch, vững mạnh; phát huy sức mạnh toàn dân tộc, dân chủ xã hội chủ nghĩa; đẩy mạnh toàn diện, đồng bộ công cuộc đổi mới; bảo vệ vững chắc Tổ quốc, giữ vững môi trường hòa bình, ổn định; phấn đấu sớm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại”."
+      },
+      {
+        "id": "opt_2",
+        "text": "“Đoàn kết - Dân chủ - Kỷ cương - Sáng tạo”."
+      },
+      {
+        "id": "opt_3",
+        "text": "“Đoàn kết - Dân chủ - Kỷ cương - Đổi mới”."
+      },
+      {
+        "id": "opt_4",
+        "text": "“Phát huy sức mạnh đại đoàn kết dân tộc”."
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XII"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 21
+      }
+    ],
+    "explanation": "Chủ đề chính thức của Đại hội XII (1/2016) nêu đầy đủ 5 thành tố từ xây dựng Đảng trong sạch, vững mạnh đến phấn đấu sớm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại (tr. 367). Phương án C (“Đoàn kết - Dân chủ - Kỷ cương - Đổi mới”) là phương châm của Đại hội XII, không phải chủ đề Đại hội.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "367",
+      "pdfPage": 179,
+      "pageImages": [
+        "/textbook_pages/p367.webp"
+      ],
+      "verbatimQuote": "Chủ đề của Đại hội là: “Tăng cường xây dựng Đảng trong sạch, vững mạnh; phát huy sức mạnh toàn dân tộc, dân chủ xã hội chủ nghĩa; đẩy mạnh toàn diện, đồng bộ công cuộc đổi mới; bảo vệ vững chắc Tổ quốc, giữ vững môi trường hòa bình, ổn định; phấn đấu sớm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q216",
+    "question": "Hội nghị Trung ương 4, khóa XII (10/2016) đã ra Nghị quyết về vấn đề gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tiếp tục đẩy mạnh “Học tập tư tưởng, đạo đức, phong cách Hồ Chí Minh”."
+      },
+      {
+        "id": "opt_2",
+        "text": "Tiếp tục đổi mới mô hình tăng trưởng, nâng cao chất lượng tăng trưởng, năng suất lao động và sức cạnh tranh của nền kinh tế."
+      },
+      {
+        "id": "opt_3",
+        "text": "Cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức, lực lượng vũ trang và người lao động trong doanh nghiệp."
+      },
+      {
+        "id": "opt_4",
+        "text": "Cải cách chính sách bảo hiểm xã hội."
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XII"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 22
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 154
+      }
+    ],
+    "explanation": "Tại Hội nghị Trung ương 4 khóa XII (10/2016), Trung ương đã ban hành Nghị quyết số 05-NQ/TW (ngày 1/11/2016) về tiếp tục đổi mới mô hình tăng trưởng, nâng cao chất lượng tăng trưởng, năng suất lao động, sức cạnh tranh của nền kinh tế (cùng Nghị quyết số 04-NQ/TW về xây dựng, chỉnh đốn Đảng). Phương án A thuộc Chỉ thị 05-CT/TW (5/2016), còn C và D thuộc Hội nghị Trung ương 7 khóa XII (5/2018).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "371-372",
+      "pdfPage": 181,
+      "pageImages": [
+        "/textbook_pages/p371.webp",
+        "/textbook_pages/p372.webp"
+      ],
+      "verbatimQuote": "Hội nghị Trung ương 4 khóa XII đã ra Nghị quyết số 05-NQ/TW ngày 1/11/2016 về một số chủ trương, chính sách lớn nhằm tiếp tục đổi mới mô hình tăng trưởng, nâng cao chất lượng tăng trưởng, năng suất lao động, sức cạnh tranh của nền kinh tế.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q217",
+    "question": "Nhằm tiếp tục phát triển kinh tế tư nhân, Hội nghị Trung ương 5, khóa XII (5/2017) đã có chủ trương gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tăng cường xây dựng, chỉnh đốn Đảng; ngăn chặn, đẩy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống, những biểu hiện “tự diễn biến”, “tự chuyển hóa” trong nội bộ."
+      },
+      {
+        "id": "opt_2",
+        "text": "Tập trung xây dựng đội ngũ cán bộ các cấp, nhất là cấp chiến lược, đủ phẩm chất, năng lực và uy tín, ngang tầm nhiệm vụ."
+      },
+      {
+        "id": "opt_3",
+        "text": "Phát triển kinh tế tư nhân trở thành một động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa."
+      },
+      {
+        "id": "opt_4",
+        "text": "Tăng cường công tác bảo vệ, chăm sóc và nâng cao sức khỏe nhân dân trong tình hình mới."
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XII"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 23
+      }
+    ],
+    "explanation": "Hội nghị Trung ương 5 khóa XII đã ban hành Nghị quyết số 10-NQ/TW ngày 3/6/2017 về phát triển kinh tế tư nhân trở thành một động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa. Các phương án khác lần lượt là nội dung của HNTW 4 (10/2016), HNTW 7 (5/2018) và HNTW 6 (10/2017).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "377-378",
+      "pdfPage": 184,
+      "pageImages": [
+        "/textbook_pages/p377.webp",
+        "/textbook_pages/p378.webp"
+      ],
+      "verbatimQuote": "Hội nghị Trung ương 5 khóa XII đã ra Nghị quyết số 10-NQ/TW ngày 3/6/2017 về phát triển kinh tế tư nhân trở thành một động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q218",
+    "question": "Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045 được Trung ương Đảng khóa XII đưa ra tại hội nghị nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Hội nghị Trung ương 6 (10/2017)"
+      },
+      {
+        "id": "opt_2",
+        "text": "Hội nghị Trung ương 7 (5/2018)"
+      },
+      {
+        "id": "opt_3",
+        "text": "Hội nghị Trung ương 4 (10/2016)"
+      },
+      {
+        "id": "opt_4",
+        "text": "Hội nghị Trung ương 8 (10/2018)"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XII"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 24
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 156
+      }
+    ],
+    "explanation": "Hội nghị Trung ương 8 khóa XII đã ban hành Nghị quyết số 36-NQ/TW ngày 22/10/2018 về Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045. Cần phân biệt với Chiến lược biển Việt Nam đến năm 2020 được ban hành tại Hội nghị Trung ương 4 khóa X (2007).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "380",
+      "pdfPage": 186,
+      "pageImages": [
+        "/textbook_pages/p380.webp"
+      ],
+      "verbatimQuote": "Hội nghị Trung ương 8 khóa XII ra Nghị quyết số 36-NQ/TW ngày 22/10/2018 về Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q219",
+    "question": "Thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XII của Đảng, Bộ Chính trị khóa XII ban hành Chỉ thị 05-CT/TW (5/2016) về vấn đề gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tiếp tục đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh."
+      },
+      {
+        "id": "opt_2",
+        "text": "“Toàn dân xây dựng đời sống văn hóa mới”."
+      },
+      {
+        "id": "opt_3",
+        "text": "“Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc”."
+      },
+      {
+        "id": "opt_4",
+        "text": "“Xung kích phát triển kinh tế - xã hội và bảo vệ Tổ quốc”."
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XII"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 25
+      },
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 48
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 157
+      }
+    ],
+    "explanation": "Ngày 15/5/2016, thực hiện Nghị quyết Đại hội XII, Bộ Chính trị ban hành Chỉ thị số 05-CT/TW về đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh (phát triển toàn diện hơn từ Chỉ thị 03-CT/TW khóa XI). Các phương án còn lại là khẩu hiệu/chủ trương về văn hóa hoặc thanh niên.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "381",
+      "pdfPage": 186,
+      "pageImages": [
+        "/textbook_pages/p381.webp"
+      ],
+      "verbatimQuote": "Thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XII của Đảng, Bộ Chính trị ban hành Chỉ thị số 05-CT/TW ngày 15/5/2016 về đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh, coi đây là nội dung quan trọng của công tác xây dựng, chỉnh đốn Đảng...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q220",
+    "question": "Ngày 23/10/2018, tại kỳ họp thứ 6, Quốc hội khóa XIV đã bầu ai giữ cương vị Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam nhiệm kỳ 2016 - 2021?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nguyễn Xuân Phúc"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nguyễn Phú Trọng"
+      },
+      {
+        "id": "opt_3",
+        "text": "Nguyễn Tấn Dũng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Trần Đại Quang"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 26
+      }
+    ],
+    "explanation": "Sau khi Chủ tịch nước Trần Đại Quang từ trần (9/2018), ngày 23/10/2018 tại kỳ họp thứ 6 Quốc hội khóa XIV đã bầu Tổng Bí thư Nguyễn Phú Trọng giữ cương vị Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam nhiệm kỳ 2016 - 2021. Các phương án còn lại đều không đúng vị trí này tại thời điểm 10/2018.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "384",
+      "pdfPage": 188,
+      "pageImages": [
+        "/textbook_pages/p384.webp"
+      ],
+      "verbatimQuote": "Ngày 23/10/2018, tại kỳ họp thứ 6 Quốc hội khóa XIV đã bầu Tổng Bí thư Nguyễn Phú Trọng giữ cương vị Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam nhiệm kỳ 2016 - 2021.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q221",
+    "question": "Đến năm 2018, Việt Nam có quan hệ ngoại giao với bao nhiêu nước trong tổng số 193 nước thành viên Liên hợp quốc?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "188 nước"
+      },
+      {
+        "id": "opt_2",
+        "text": "180 nước"
+      },
+      {
+        "id": "opt_3",
+        "text": "175 nước"
+      },
+      {
+        "id": "opt_4",
+        "text": "178 nước"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 28
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 170
+      }
+    ],
+    "explanation": "Theo Giáo trình 2021 (tr. 420), đến năm 2018, quan hệ đối ngoại của Việt Nam không ngừng mở rộng: Việt Nam đã có quan hệ ngoại giao với 188 nước trong tổng số 193 nước thành viên Liên hợp quốc và quan hệ đối tác chiến lược với 16 nước. Các con số 175, 178, 180 đều không chính xác.",
+    "citation": {
+      "chapterSection": "Kết luận",
+      "printedPage": "420",
+      "pdfPage": 206,
+      "pageImages": [
+        "/textbook_pages/p420.webp"
+      ],
+      "verbatimQuote": "Quan hệ đối ngoại mở rộng, Việt Nam có quan hệ ngoại giao với 188 nước trong tổng số 193 nước thành viên Liên hợp quốc, quan hệ đối tác chiến lược với 16 nước, tạo môi trường hòa bình, hợp tác, phát triển, tích cực, chủ động hội nhập quốc tế.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q222",
+    "question": "Nguyên nhân khách quan nào dẫn tới những khuyết điểm, hạn chế trong quá trình Đảng lãnh đạo nhân dân ta tiến hành công cuộc đổi mới từ 1986 đến năm 2018?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đổi mới là một sự nghiệp to lớn, toàn diện, lâu dài, rất khó khăn, phức tạp, chưa có tiền lệ trong lịch sử. Tình hình thế giới và khu vực có những mặt tác động không thuận lợi; sự chống phá quyết liệt của các thế lực thù địch, phản động và cơ hội chính trị."
+      },
+      {
+        "id": "opt_2",
+        "text": "Công tác nghiên cứu lý luận, tổng kết thực tiễn chưa được quan tâm đúng mức, đổi mới tư duy lý luận chưa kiên quyết, mạnh mẽ, có mặt còn lạc hậu, hạn chế so với chuyển biến nhanh của thực tiễn."
+      },
+      {
+        "id": "opt_3",
+        "text": "Dự báo tình hình chậm và thiếu chính xác làm ảnh hưởng đến chất lượng các quyết sách, chủ trương, đường lối của Đảng."
+      },
+      {
+        "id": "opt_4",
+        "text": "Nhận thức, phương pháp và cách thức chỉ đạo tổ chức thực hiện chủ trương, đường lối, nghị quyết của Đảng và chính sách, pháp luật của Nhà nước còn nhiều hạn chế. Quyền hạn và chế độ trách nhiệm, nhất là quyền hạn và trách nhiệm của người đứng đầu không được quy định rõ ràng; thiếu cơ chế để kiểm soát quyền lực. Nhiều chủ trương, nghị quyết đúng không được tích cực triển khai thực hiện, kết quả đạt thấp. Một số chính sách không phù hợp với thực tiễn, chậm được sửa đổi, bổ sung."
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 29
+      }
+    ],
+    "explanation": "Giáo trình 2021 (tr. 403-404) phân chia rõ hai nhóm nguyên nhân của hạn chế trong công cuộc đổi mới: nguyên nhân khách quan (sự nghiệp mới chưa có tiền lệ, tác động bất lợi từ thế giới và sự chống phá của các thế lực thù địch) và nguyên nhân chủ quan là chủ yếu (như nghiên cứu lý luận, dự báo, tổ chức thực hiện, kiểm soát quyền lực...). Do đó B, C, D đều là nguyên nhân chủ quan.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.3.c",
+      "printedPage": "403",
+      "pdfPage": 197,
+      "pageImages": [
+        "/textbook_pages/p403.webp"
+      ],
+      "verbatimQuote": "Về khách quan: Đổi mới là một sự nghiệp to lớn, toàn diện, lâu dài, rất khó khăn, phức tạp, chưa có tiền lệ trong lịch sử. Tình hình thế giới và khu vực có những mặt tác động không thuận lợi; sự chống phá quyết liệt của các thế lực thù địch, phản động và cơ hội chính trị.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q223",
+    "question": "Đại hội nào được coi là “Đại hội khởi xướng đường lối đổi mới toàn diện, đánh dấu bước ngoặt phát triển mới trong thời kỳ quá độ lên chủ nghĩa xã hội”?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đại hội VIII (1996)"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đại hội VI (1986)"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đại hội X (2006)"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đại hội XII (2016)"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VI"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 30
+      }
+    ],
+    "explanation": "Đại hội VI (12/1986) được lịch sử ghi nhận là Đại hội khởi xướng đường lối đổi mới toàn diện đất nước, mở ra bước ngoặt phát triển mới trong thời kỳ quá độ lên CNXH ở Việt Nam. Các Đại hội VIII (1996), X (2006), XII (2016) là những kỳ Đại hội tiếp tục đẩy mạnh công nghiệp hóa, hiện đại hóa và hoàn thiện đường lối đổi mới.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.a",
+      "printedPage": "264",
+      "pdfPage": 128,
+      "pageImages": [
+        "/textbook_pages/p264.webp"
+      ],
+      "verbatimQuote": "Đại hội VI của Đảng là Đại hội khởi xướng đường lối đổi mới toàn diện, đánh dấu bước phát triển mới trong thời kỳ quá độ lên chủ nghĩa xã hội.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q224",
+    "question": "Đại hội Đảng toàn quốc lần thứ II của Đảng Lao động Việt Nam đã thông qua một văn kiện mang tính chất cương lĩnh. Đó là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Cương lĩnh cách mạng Việt Nam."
+      },
+      {
+        "id": "opt_2",
+        "text": "Luận cương về cách mạng Việt Nam."
+      },
+      {
+        "id": "opt_3",
+        "text": "Chính cương của Đảng Lao động Việt Nam."
+      },
+      {
+        "id": "opt_4",
+        "text": "Cương lĩnh của Đảng Lao động Việt Nam."
+      }
+    ],
+    "correctOptionId": "opt_3",
+    "chapter": 2,
+    "chapterTitle": "Chương 2 (1945 - 1975)",
+    "congressTags": [
+      "DH-II"
+    ],
+    "examSources": [
+      {
+        "examId": "thay-cuong",
+        "examName": "Giữa kỳ thầy Cường",
+        "originalNumber": 35
+      }
+    ],
+    "explanation": "Tại Đại hội đại biểu toàn quốc lần thứ II (2/1951), Đảng ra hoạt động công khai lấy tên là Đảng Lao động Việt Nam và thông qua bản “Chính cương của Đảng Lao động Việt Nam” do Tổng Bí thư Trường Chinh trình bày — văn kiện có giá trị như cương lĩnh hoàn chỉnh đường lối cách mạng dân tộc dân chủ nhân dân tiến lên CNXH. Ba tên gọi còn lại không chính xác.",
+    "citation": {
+      "chapterSection": "Chương 2, Mục I.3.a",
+      "printedPage": "162",
+      "pdfPage": 77,
+      "pageImages": [
+        "/textbook_pages/p162.webp"
+      ],
+      "verbatimQuote": "Báo cáo của Tổng Bí thư Trường Chinh đã trình bày toàn bộ đường lối cách mạng Việt Nam, đó là đường lối cách mạng dân tộc dân chủ nhân dân tiến lên chủ nghĩa xã hội. Chính cương Đảng Lao động Việt Nam được Đại hội thông qua...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q225",
+    "question": "Đại hội đại biểu toàn quốc lần thứ V của Đảng diễn ra vào thời gian nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "1982"
+      },
+      {
+        "id": "opt_2",
+        "text": "1986"
+      },
+      {
+        "id": "opt_3",
+        "text": "1976"
+      },
+      {
+        "id": "opt_4",
+        "text": "1979"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-V"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 31
+      }
+    ],
+    "explanation": "Đại hội đại biểu toàn quốc lần thứ V của Đảng họp từ ngày 27 đến ngày 31/3/1982 tại Hà Nội. Cần ghi nhớ hệ thống mốc các kỳ Đại hội sau 1975: Đại hội IV (1976), Đại hội V (1982), Đại hội VI (1986), còn 1979 là năm diễn ra Hội nghị Trung ương 6 khóa IV.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.2.a",
+      "printedPage": "251",
+      "pdfPage": 121,
+      "pageImages": [
+        "/textbook_pages/p251.webp"
+      ],
+      "verbatimQuote": "Đại hội V của Đảng họp từ ngày 27 đến ngày 31/3/1982 trong bối cảnh tình hình thế giới và trong nước có một số mặt thuận lợi, nhưng nhiều khó khăn, thách thức.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q226",
+    "question": "Một trong ba đặc điểm lớn của cách mạng Việt Nam trong giai đoạn mới mà Đại hội IV đã chỉ ra là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nền kinh tế còn phổ biến là sản xuất nhỏ tiến thẳng lên chủ nghĩa xã hội, bỏ qua giai đoạn phát triển tư bản chủ nghĩa."
+      },
+      {
+        "id": "opt_2",
+        "text": "Nền kinh tế đã được khôi phục và hàn gắn sau chiến tranh, cho phép tiến thẳng, tiến mạnh lên chủ nghĩa xã hội."
+      },
+      {
+        "id": "opt_3",
+        "text": "Nền kinh tế đã có những bước phát triển mới, cho phép bước sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa."
+      },
+      {
+        "id": "opt_4",
+        "text": "Nền kinh tế còn phổ biến là sản xuất nhỏ song đã có những bước phát triển mới về khoa học kỹ thuật."
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-IV"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 32
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 80
+      }
+    ],
+    "explanation": "Đại hội IV (12/1976) chỉ ra ba đặc điểm lớn của cách mạng Việt Nam khi cả nước bước vào thời kỳ quá độ, trong đó đặc điểm đầu tiên và lớn nhất quy định bước đi của cách mạng XHCN là: nước ta đang ở trong quá trình từ một xã hội mà nền kinh tế còn phổ biến là sản xuất nhỏ tiến thẳng lên CNXH, bỏ qua giai đoạn phát triển TBCN. Các phương án nhiễu mô tả sai trình độ kinh tế năm 1976.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.1.b",
+      "printedPage": "243",
+      "pdfPage": 117,
+      "pageImages": [
+        "/textbook_pages/p243.webp"
+      ],
+      "verbatimQuote": "Đại hội đã phân tích tình hình thế giới, trong nước và nêu lên ba đặc điểm lớn của cách mạng Việt Nam trong giai đoạn mới: “Một là, nước ta đang ở trong quá trình từ một xã hội mà nền kinh tế còn phổ biến là sản xuất nhỏ tiến thẳng lên chủ nghĩa xã hội, bỏ qua giai đoạn phát triển tư bản chủ nghĩa...”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q227",
+    "question": "Đại hội V của Đảng đã chỉ rõ nội dung, bước đi, cách làm thực hiện công nghiệp hóa xã hội chủ nghĩa trong chặng đường đầu tiên là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tập trung sức phát triển mạnh nông nghiệp, coi nông nghiệp là mặt trận hàng đầu"
+      },
+      {
+        "id": "opt_2",
+        "text": "Ra sức phát triển công nghiệp nặng, trên cơ sở phát triển nông nghiệp"
+      },
+      {
+        "id": "opt_3",
+        "text": "Công nghiệp hóa, hiện đại hóa là nhiệm vụ trung tâm trong suốt thời kỳ quá độ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Ưu tiên nhiệm vụ công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-V"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 33
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 85
+      }
+    ],
+    "explanation": "Khắc phục phần nào sự nóng vội ưu tiên công nghiệp nặng của Đại hội IV, Đại hội V (1982) xác định nội dung, bước đi công nghiệp hóa trong chặng đường đầu tiên là: tập trung sức phát triển mạnh nông nghiệp, coi nông nghiệp là mặt trận hàng đầu, kết hợp nông nghiệp, công nghiệp hàng tiêu dùng và công nghiệp nặng hợp lý. Phương án B sai thứ tự ưu tiên; C và D dùng khái niệm “hiện đại hóa” từ Đại hội VIII trở về sau.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.2.a",
+      "printedPage": "253-254",
+      "pdfPage": 122,
+      "pageImages": [
+        "/textbook_pages/p253.webp",
+        "/textbook_pages/p254.webp"
+      ],
+      "verbatimQuote": "Nội dung, bước đi, cách làm để thực hiện công nghiệp hóa xã hội chủ nghĩa trong chặng đường đầu tiên là: tập trung sức phát triển mạnh nông nghiệp, coi nông nghiệp là mặt trận hàng đầu, đưa nông nghiệp một bước lên sản xuất lớn xã hội chủ nghĩa...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q228",
+    "question": "Tại Hội nghị Trung ương 8 khóa V (6/1985), Trung ương Đảng đã đề ra chủ trương gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Xóa bỏ cơ chế tập trung quan liêu hành chính bao cấp, lấy giá - lương - tiền là khâu đột phá để chuyển sang hạch toán, kinh doanh xã hội chủ nghĩa."
+      },
+      {
+        "id": "opt_2",
+        "text": "Xóa bỏ cơ chế kinh tế kế hoạch hóa tập trung quan liêu bao cấp sang thực hiện nền kinh tế nhiều thành phần."
+      },
+      {
+        "id": "opt_3",
+        "text": "Xóa bỏ cơ chế kinh tế kế hoạch hóa tập trung quan liêu bao cấp sang thực hiện nền kinh tế thị trường định hướng xã hội chủ nghĩa."
+      },
+      {
+        "id": "opt_4",
+        "text": "Xóa bỏ cơ chế kinh tế kế hoạch hóa tập trung quan liêu bao cấp sang thực hiện công nghiệp hóa, hiện đại hóa đất nước."
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-V"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 34
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 87
+      }
+    ],
+    "explanation": "Hội nghị Trung ương 8 khóa V (6/1985) — bước đột phá thứ hai về đổi mới kinh tế — chủ trương xóa bỏ cơ chế tập trung quan liêu hành chính bao cấp, lấy giá - lương - tiền làm khâu đột phá để chuyển sang cơ chế hạch toán, kinh doanh XHCN. Các khái niệm kinh tế nhiều thành phần (ĐH VI), kinh tế thị trường định hướng XHCN (ĐH IX) và CNH-HĐH (ĐH VIII) ra đời ở các giai đoạn sau.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.2.b",
+      "printedPage": "255",
+      "pdfPage": 123,
+      "pageImages": [
+        "/textbook_pages/p255.webp"
+      ],
+      "verbatimQuote": "Tại Hội nghị này, Trung ương chủ trương xóa bỏ cơ chế tập trung quan liêu hành chính bao cấp, lấy giá - lương - tiền là khâu đột phá để chuyển sang cơ chế hạch toán, kinh doanh xã hội chủ nghĩa.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q229",
+    "question": "Đại hội VI được coi là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đại hội khởi xướng đường lối đổi mới toàn diện, đánh dấu bước ngoặt phát triển mới trong thời kỳ quá độ lên chủ nghĩa xã hội"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đại hội khởi xướng đường lối đổi mới toàn diện, đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đại hội khởi xướng đường lối đổi mới toàn diện, đẩy mạnh công nghiệp hóa gắn với kinh tế tri thức"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đại hội khởi xướng đường lối đổi mới toàn diện, phát huy thế mạnh mọi thành phần kinh tế"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VI"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 35
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 105
+      }
+    ],
+    "explanation": "Giáo trình 2021 (tr. 264) đánh giá tổng quát: Đại hội VI (12/1986) là Đại hội khởi xướng đường lối đổi mới toàn diện, đánh dấu bước phát triển mới trong thời kỳ quá độ lên chủ nghĩa xã hội. Các cụm từ “đẩy mạnh công nghiệp hóa, hiện đại hóa” thuộc Đại hội VIII (1996) và “gắn với kinh tế tri thức” thuộc Đại hội X (2006).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.a",
+      "printedPage": "264",
+      "pdfPage": 128,
+      "pageImages": [
+        "/textbook_pages/p264.webp"
+      ],
+      "verbatimQuote": "Đại hội VI của Đảng là Đại hội khởi xướng đường lối đổi mới toàn diện, đánh dấu bước phát triển mới trong thời kỳ quá độ lên chủ nghĩa xã hội.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q230",
+    "question": "Điền tiếp vào dấu ba chấm để hoàn thiện mệnh đề sau: “Về cải tạo xã hội chủ nghĩa, Nhà nước công nhận sự tồn tại lâu dài của nhiều thành phần kinh tế. Nâng cao vai trò chủ đạo của ..., phát huy khả năng tích cực của các thành phần kinh tế khác” (Văn kiện Đại hội VI của Đảng Cộng sản Việt Nam).",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Kinh tế quốc doanh"
+      },
+      {
+        "id": "opt_2",
+        "text": "Kinh tế tập thể"
+      },
+      {
+        "id": "opt_3",
+        "text": "Kinh tế có vốn đầu tư nước ngoài"
+      },
+      {
+        "id": "opt_4",
+        "text": "Kinh tế tư bản tư nhân"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VI"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 36
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 111
+      }
+    ],
+    "explanation": "Thực hiện Nghị quyết Đại hội VI, trong cải tạo xã hội chủ nghĩa, Nhà nước công nhận sự tồn tại lâu dài của nhiều thành phần kinh tế, đồng thời nâng cao vai trò chủ đạo của nền kinh tế quốc doanh (tiền thân của thuật ngữ kinh tế nhà nước sau này) và phát huy khả năng tích cực của các thành phần kinh tế khác. Ba thành phần kinh tế còn lại không giữ vai trò chủ đạo.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.a",
+      "printedPage": "267",
+      "pdfPage": 129,
+      "pageImages": [
+        "/textbook_pages/p267.webp"
+      ],
+      "verbatimQuote": "Về cải tạo xã hội chủ nghĩa, Nhà nước công nhận sự tồn tại lâu dài của nhiều thành phần kinh tế. Nâng cao vai trò chủ đạo của nền kinh tế quốc doanh, phát huy khả năng tích cực của các thành phần kinh tế khác.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q231",
+    "question": "Trong các đặc trưng về xã hội xã hội chủ nghĩa ở Việt Nam sau đây, đặc trưng nào được nêu trong Cương lĩnh năm 1991 (Đại hội VII) của Đảng?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Xã hội do nhân dân lao động làm chủ"
+      },
+      {
+        "id": "opt_2",
+        "text": "Xây dựng chế độ làm chủ tập thể xã hội chủ nghĩa"
+      },
+      {
+        "id": "opt_3",
+        "text": "Xây dựng con người mới xã hội chủ nghĩa"
+      },
+      {
+        "id": "opt_4",
+        "text": "Xây dựng nền sản xuất lớn xã hội chủ nghĩa và nền văn hóa mới xã hội chủ nghĩa"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VII"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 37
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 114
+      }
+    ],
+    "explanation": "Cương lĩnh năm 1991 (thông qua tại Đại hội VII) xác định 6 đặc trưng cơ bản của xã hội XHCN ở Việt Nam, trong đó đặc trưng thứ nhất là “Do nhân dân lao động làm chủ” (tr. 273). Ba phương án B, C, D chính là 4 đặc trưng cơ bản được nêu trước đó trong đường lối chung của Đại hội IV năm 1976 (tr. 244).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.b",
+      "printedPage": "273",
+      "pdfPage": 132,
+      "pageImages": [
+        "/textbook_pages/p273.webp"
+      ],
+      "verbatimQuote": "Cương lĩnh đã khái quát xu thế phát triển của thế giới, đặc điểm của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam; nêu rõ xã hội xã hội chủ nghĩa mà nhân dân ta xây dựng là một xã hội có sáu đặc trưng cơ bản: “Do nhân dân lao động làm chủ...”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q232",
+    "question": "Điểm mới nổi bật bao trùm của Đại hội VII (1991) là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Thông qua hai văn kiện quan trọng: Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội và Chiến lược ổn định, phát triển kinh tế - xã hội đến năm 2000"
+      },
+      {
+        "id": "opt_2",
+        "text": "Lần đầu tiên Đại hội nêu rõ 6 đặc trưng cơ bản và 7 phương hướng lớn của xã hội xã hội chủ nghĩa"
+      },
+      {
+        "id": "opt_3",
+        "text": "Lần đầu tiên đưa ra chủ trương tự đổi mới, tự chỉnh đốn Đảng; học tập và làm theo tư tưởng Hồ Chí Minh"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chủ trương mở rộng đa dạng hóa, đa phương hóa quan hệ đối ngoại cả về chính trị, kinh tế, văn hóa; cả về Đảng, Nhà nước và các đoàn thể nhân dân"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VII"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 38
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 44
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 116
+      }
+    ],
+    "explanation": "Theo Giáo trình 2021 (tr. 272), ngoài các văn kiện chính, điểm mới nổi bật bao trùm của Đại hội VII (6/1991) là thông qua hai văn kiện chiến lược: Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (Cương lĩnh năm 1991) và Chiến lược ổn định và phát triển kinh tế - xã hội đến năm 2000. Các nội dung ở B là chi tiết thuộc Cương lĩnh 1991, còn C thuộc HNTW 3 khóa VII (1992) và giai đoạn sau.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.b",
+      "printedPage": "272",
+      "pdfPage": 132,
+      "pageImages": [
+        "/textbook_pages/p272.webp"
+      ],
+      "verbatimQuote": "Ngoài các văn kiện chính, điểm mới nổi bật của Đại hội VII là thông qua hai văn kiện quan trọng: Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội và Chiến lược ổn định và phát triển kinh tế - xã hội đến năm 2000.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q233",
+    "question": "Để đáp ứng yêu cầu tạo nguồn nhân lực có chất lượng trong thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa, Hội nghị Trung ương 2 khóa VIII (12/1996) đã ban hành hai nghị quyết quan trọng nhấn mạnh nội dung nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Coi giáo dục - đào tạo cùng với khoa học và công nghệ là quốc sách hàng đầu, là nhân tố quyết định tăng trưởng kinh tế và phát triển xã hội"
+      },
+      {
+        "id": "opt_2",
+        "text": "Ban hành Nghị quyết xây dựng và phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc"
+      },
+      {
+        "id": "opt_3",
+        "text": "Phát triển giáo dục - đào tạo gắn với nhu cầu phát triển kinh tế - xã hội, những tiến bộ khoa học - công nghệ và củng cố quốc phòng, an ninh"
+      },
+      {
+        "id": "opt_4",
+        "text": "Vận dụng sáng tạo và phát triển chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, kế thừa những giá trị văn hóa truyền thống của dân tộc, tiếp thu tinh hoa trí tuệ của nhân loại"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VIII"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 40
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 123
+      }
+    ],
+    "explanation": "Hội nghị Trung ương 2 khóa VIII (12/1996) đã ban hành hai nghị quyết về định hướng chiến lược phát triển giáo dục - đào tạo và khoa học - công nghệ đến năm 2000, khái quát tư tưởng lớn coi giáo dục - đào tạo cùng với khoa học và công nghệ là quốc sách hàng đầu. Phương án B thuộc Hội nghị Trung ương 5 khóa VIII (7/1998); C và D chỉ phản ánh từng ý riêng lẻ của một trong hai nghị quyết.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.a",
+      "printedPage": "292-293",
+      "pdfPage": 142,
+      "pageImages": [
+        "/textbook_pages/p292.webp",
+        "/textbook_pages/p293.webp"
+      ],
+      "verbatimQuote": "Để đáp ứng yêu cầu tạo nguồn nhân lực có chất lượng trong thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa, Hội nghị Trung ương 2 khóa VIII (12/1996) đã ban hành hai nghị quyết...",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 tr. 292-293 trình bày chi tiết nội dung hai Nghị quyết ngày 24/12/1996 của Hội nghị Trung ương 2 khóa VIII; cụm khái quát 'quốc sách hàng đầu, là nhân tố quyết định tăng trưởng kinh tế và phát triển xã hội' được tổng hợp theo Văn kiện Hội nghị Trung ương 2 khóa VIII."
+    }
+  },
+  {
+    "id": "Q234",
+    "question": "Đại hội IX đã đề ra Chiến lược phát triển kinh tế - xã hội 10 năm tiếp theo (2001 - 2010) với mục tiêu tổng quát là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại; tiếp tục đưa GDP năm 2010 lên gấp đôi so với năm 2000."
+      },
+      {
+        "id": "opt_2",
+        "text": "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại. Đến giữa thế kỷ XXI đưa nước ta trở thành một nước công nghiệp hiện đại có thu nhập cao."
+      },
+      {
+        "id": "opt_3",
+        "text": "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại; tiếp tục đưa GDP năm 2010 lên gấp đôi so với năm 2000. Đến giữa thế kỷ XXI đưa nước ta trở thành một nước công nghiệp hiện đại có thu nhập cao."
+      },
+      {
+        "id": "opt_4",
+        "text": "Đưa nước ta ra khỏi tình trạng kém phát triển, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại; tiếp tục đưa GDP năm 2010 lên gấp đôi so với năm 2000. Đến giữa thế kỷ XXI đưa nước ta trở thành một nước công nghiệp hiện đại có thu nhập cao, đời sống vật chất và tinh thần của nhân dân không ngừng nâng cao."
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-IX"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 42
+      },
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 46
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 130
+      }
+    ],
+    "explanation": "Tại Đại hội IX (4/2001), Chiến lược phát triển kinh tế - xã hội 10 năm 2001 - 2010 xác định mục tiêu tổng quát là đưa nước ta ra khỏi tình trạng kém phát triển, tạo nền tảng để đến năm 2020 cơ bản trở thành nước công nghiệp theo hướng hiện đại và đưa GDP năm 2010 lên gấp đôi năm 2000. Ba phương án nhiễu gán thêm mục tiêu “đến giữa thế kỷ XXI... thu nhập cao” của các kỳ Đại hội XI và XIII.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.b",
+      "printedPage": "297",
+      "pdfPage": 144,
+      "pageImages": [
+        "/textbook_pages/p297.webp"
+      ],
+      "verbatimQuote": "Đại hội đã đề ra Chiến lược phát triển kinh tế - xã hội 10 năm 2001 - 2010 với mục tiêu tổng quát là đưa nước ta ra khỏi tình trạng kém phát triển, tạo nền tảng để đến năm 2020, nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại; tiếp tục đưa GDP năm 2010 lên gấp đôi so với năm 2000.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q235",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội được Đại hội XI thông qua đã bổ sung hai đặc trưng bao trùm, tổng quát là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "“Dân giàu, nước mạnh, dân chủ, công bằng, văn minh”; “có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo”"
+      },
+      {
+        "id": "opt_2",
+        "text": "“Dân giàu, nước mạnh, công bằng, dân chủ, văn minh”; “có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo”"
+      },
+      {
+        "id": "opt_3",
+        "text": "“Nước mạnh, dân giàu, dân chủ, công bằng, văn minh”; “có Nhà nước pháp quyền cộng sản chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo”"
+      },
+      {
+        "id": "opt_4",
+        "text": "“Dân giàu, nước mạnh, dân chủ, công bằng, văn minh”; “có Nhà nước pháp quyền cộng sản chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo”"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XI"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 46
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 148
+      }
+    ],
+    "explanation": "Cương lĩnh (bổ sung, phát triển năm 2011) tại Đại hội XI xác định 8 đặc trưng của xã hội XHCN, trong đó hai đặc trưng bao trùm, tổng quát được bổ sung là: “Dân giàu, nước mạnh, dân chủ, công bằng, văn minh” (đưa “dân chủ” lên trước “công bằng”) và “có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo”. Các phương án khác đảo thứ tự “công bằng, dân chủ” (thuộc ĐH X) hoặc viết sai thành “cộng sản chủ nghĩa”.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "339-340",
+      "pdfPage": 165,
+      "pageImages": [
+        "/textbook_pages/p339.webp",
+        "/textbook_pages/p340.webp"
+      ],
+      "verbatimQuote": "Cương lĩnh năm 2011 có bổ sung hai đặc trưng bao trùm, tổng quát: “Dân giàu, nước mạnh, dân chủ, công bằng, văn minh”, “có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q236",
+    "question": "Khẩu hiệu của Đại hội đại biểu toàn quốc lần thứ XII của Đảng là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đoàn kết - Dân chủ - Kỷ cương - Đổi mới"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đoàn kết - Dân chủ - Đổi mới - Sáng tạo"
+      },
+      {
+        "id": "opt_3",
+        "text": "Dân chủ - Kỷ cương - Đổi mới - Sáng tạo"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đoàn kết - Kỷ cương - Đổi mới - Sáng tạo"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XII"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 47
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 153
+      }
+    ],
+    "explanation": "Đại hội XII của Đảng (1/2016) được xác định là Đại hội “Đoàn kết - Dân chủ - Kỷ cương - Đổi mới”. Các phương án nhiễu thay chữ “Kỷ cương” hoặc “Dân chủ” bằng “Sáng tạo” (phương châm của Đại hội XIII năm 2021 là “Đoàn kết - Dân chủ - Kỷ cương - Sáng tạo - Phát triển”).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "367",
+      "pdfPage": 179,
+      "pageImages": [
+        "/textbook_pages/p367.webp"
+      ],
+      "verbatimQuote": "Đại hội XII của Đảng là Đại hội “Đoàn kết - Dân chủ - Kỷ cương - Đổi mới”, tăng cường xây dựng Đảng trong sạch, vững mạnh; phát huy sức mạnh toàn dân tộc, dân chủ xã hội chủ nghĩa...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q237",
+    "question": "Đại hội XIII của Đảng đã xác định mục tiêu cụ thể đến năm 2025, kỷ niệm 50 năm giải phóng miền Nam, thống nhất đất nước:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Việt Nam là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp"
+      },
+      {
+        "id": "opt_2",
+        "text": "Việt Nam là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao"
+      },
+      {
+        "id": "opt_3",
+        "text": "Việt Nam là nước phát triển, có công nghiệp hiện đại, thu nhập cao"
+      },
+      {
+        "id": "opt_4",
+        "text": "Việt Nam là nước phát triển, công nghiệp hiện đại, thu nhập trung bình cao"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XIII"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 49
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 160
+      }
+    ],
+    "explanation": "Theo Đại hội XIII (2021), mục tiêu cụ thể đến năm 2025 là: Việt Nam là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp. Phương án B là mục tiêu đến năm 2030, còn C là mục tiêu đến năm 2045.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.e",
+      "printedPage": "407",
+      "pdfPage": 199,
+      "pageImages": [
+        "/textbook_pages/p407.webp"
+      ],
+      "verbatimQuote": "Phấn đấu đến năm 2025, Việt Nam là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp; đến năm 2030, là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao; đến năm 2045, trở thành nước phát triển, thu nhập cao.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q238",
+    "question": "Đại hội XIII của Đảng đã xác định mục tiêu cụ thể đến năm 2030, kỷ niệm 100 năm thành lập Đảng Cộng sản Việt Nam là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Việt Nam là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao"
+      },
+      {
+        "id": "opt_2",
+        "text": "Việt Nam là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình cao"
+      },
+      {
+        "id": "opt_3",
+        "text": "Việt Nam là nước phát triển, có công nghiệp hiện đại, thu nhập cao"
+      },
+      {
+        "id": "opt_4",
+        "text": "Việt Nam là nước phát triển, công nghiệp hiện đại, thu nhập trung bình cao"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XIII"
+    ],
+    "examSources": [
+      {
+        "examId": "at17",
+        "examName": "Cuối kỳ AT17",
+        "originalNumber": 50
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 161
+      }
+    ],
+    "explanation": "Đại hội XIII (2021) xác định mục tiêu đến năm 2030 (kỷ niệm 100 năm thành lập Đảng): Việt Nam là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao. Cần phân biệt rõ: năm 2025 mới là “theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp”, còn năm 2045 mới là “nước phát triển, thu nhập cao”.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.e",
+      "printedPage": "407",
+      "pdfPage": 199,
+      "pageImages": [
+        "/textbook_pages/p407.webp"
+      ],
+      "verbatimQuote": "...đến năm 2030, là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao; đến năm 2045, trở thành nước phát triển, thu nhập cao.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q239",
+    "question": "Mục tiêu nhất quán trong cương lĩnh và đường lối cách mạng của Đảng Cộng sản Việt Nam từ khi ra đời đến nay là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Kiên định mục tiêu độc lập dân tộc và chủ nghĩa xã hội"
+      },
+      {
+        "id": "opt_2",
+        "text": "Kiên định và vận dụng, phát triển sáng tạo tư tưởng Hồ Chí Minh"
+      },
+      {
+        "id": "opt_3",
+        "text": "Kiên định đường lối đổi mới của Đảng"
+      },
+      {
+        "id": "opt_4",
+        "text": "Kiên định xây dựng chủ nghĩa xã hội"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 16
+      }
+    ],
+    "explanation": "Trong suốt tiến trình cách mạng từ Cương lĩnh chính trị đầu tiên (2/1930) đến công cuộc đổi mới và Đại hội XI, XIII, mục tiêu nhất quán và xuyên suốt của Đảng là kiên định mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội (tr. 298, 349). Ba phương án còn lại chưa phản ánh đầy đủ cặp mục tiêu chiến lược xuyên suốt này hoặc chỉ nói về nền tảng tư tưởng/đường lối.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.b & II.2.d",
+      "printedPage": "298, 349",
+      "pdfPage": 145,
+      "pageImages": [
+        "/textbook_pages/p298.webp",
+        "/textbook_pages/p349.webp"
+      ],
+      "verbatimQuote": "Trong quá trình đổi mới phải kiên trì mục tiêu độc lập dân tộc và chủ nghĩa xã hội trên nền tảng chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q240",
+    "question": "Yếu tố nào góp phần tích cực cung cấp luận cứ cho việc xây dựng đường lối, chính sách, bảo vệ, phát triển nền tảng tư tưởng của Đảng, xây dựng, phát triển kinh tế, văn hóa, xã hội, con người Việt Nam và bảo vệ Tổ quốc?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Khoa học kỹ thuật, khoa học công nghệ"
+      },
+      {
+        "id": "opt_2",
+        "text": "Khoa học xã hội và nhân văn, khoa học lý luận chính trị"
+      },
+      {
+        "id": "opt_3",
+        "text": "Khoa học xã hội và nhân văn, khoa học công nghệ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Khoa học công nghệ, khoa học lý luận chính trị"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 28
+      }
+    ],
+    "explanation": "Theo tổng kết thành tựu đổi mới trong Giáo trình 2021 (tr. 397), “Khoa học xã hội và nhân văn, khoa học lý luận chính trị” là lĩnh vực góp phần tích cực cung cấp luận cứ cho việc xây dựng đường lối, chính sách và bảo vệ, phát triển nền tảng tư tưởng của Đảng. Trong khi đó, khoa học tự nhiên, kỹ thuật và công nghệ đóng góp trực tiếp vào năng suất lao động, sản phẩm và bảo vệ môi trường.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.3.a",
+      "printedPage": "397",
+      "pdfPage": 194,
+      "pageImages": [
+        "/textbook_pages/p397.webp"
+      ],
+      "verbatimQuote": "Khoa học xã hội và nhân văn, khoa học lý luận chính trị góp phần tích cực cung cấp luận cứ cho việc xây dựng đường lối, chính sách, bảo vệ, phát triển nền tảng tư tưởng của Đảng, xây dựng, phát triển kinh tế, văn hóa, xã hội, con người Việt Nam và bảo vệ Tổ quốc.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q241",
+    "question": "Điền vào chỗ chấm: “Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa có nhiều tiến bộ, tổ chức bộ máy nhà nước tiếp tục được hoàn thiện, hoạt động hiệu lực và hiệu quả hơn; bảo đảm thực hiện đồng bộ các quyền ...” (Trích Văn kiện Đại hội đại biểu toàn quốc lần thứ XIII).",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "hợp pháp, hành pháp và tư pháp"
+      },
+      {
+        "id": "opt_2",
+        "text": "hành pháp, lập pháp và tư pháp"
+      },
+      {
+        "id": "opt_3",
+        "text": "hành pháp, tư pháp và lập pháp"
+      },
+      {
+        "id": "opt_4",
+        "text": "lập pháp, hành pháp và tư pháp"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XIII"
+    ],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 29
+      }
+    ],
+    "explanation": "Văn kiện Đại hội XIII (trích trong Giáo trình 2021, tr. 400) khẳng định việc xây dựng Nhà nước pháp quyền XHCN bảo đảm thực hiện đồng bộ ba quyền theo đúng trình tự hiến định: “lập pháp, hành pháp và tư pháp”. Các phương án nhiễu đảo sai thứ tự quyền hoặc thay “lập pháp” bằng “hợp pháp”.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.3.a",
+      "printedPage": "400",
+      "pdfPage": 196,
+      "pageImages": [
+        "/textbook_pages/p400.webp"
+      ],
+      "verbatimQuote": "“Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa có nhiều tiến bộ, tổ chức bộ máy nhà nước tiếp tục được hoàn thiện, hoạt động hiệu lực và hiệu quả hơn; bảo đảm thực hiện đồng bộ các quyền lập pháp, hành pháp và tư pháp”.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q242",
+    "question": "Một trong những nguyên nhân chủ quan dẫn tới những hạn chế, khuyết điểm của đất nước qua 35 năm đổi mới đã được Đại hội XIII của Đảng chỉ ra là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Đánh giá, sử dụng, bố trí cán bộ còn nể nang, cục bộ; chưa quan tâm đến việc xây dựng cơ chế, chính sách để trọng dụng người có đức, có tài"
+      },
+      {
+        "id": "opt_2",
+        "text": "Đánh giá, sử dụng, bố trí cán bộ trong quá trình công tác còn nể nang, cục bộ; chưa quan tâm đến việc xây dựng cơ chế, chính sách để trọng dụng người có đức, có tài"
+      },
+      {
+        "id": "opt_3",
+        "text": "Đánh giá, sử dụng, bố trí cán bộ tầm chiến lược còn nể nang, cục bộ; chưa quan tâm đến việc xây dựng cơ chế, chính sách để trọng dụng người có đức, có tài"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đánh giá, sử dụng, bố trí cán bộ cấp trung và cao cấp còn nể nang, cục bộ; chưa quan tâm đến việc xây dựng cơ chế, chính sách để trọng dụng người có đức, có tài"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XIII"
+    ],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 31
+      }
+    ],
+    "explanation": "Trong phần phân tích nguyên nhân chủ quan của hạn chế, khuyết điểm qua 35 năm đổi mới (tr. 404), giáo trình nêu nguyên văn: “Đánh giá, sử dụng, bố trí cán bộ còn nể nang, cục bộ; chưa quan tâm đến việc xây dựng cơ chế, chính sách để trọng dụng người có đức, có tài”. Ba phương án nhiễu chèn thêm các cụm giới hạn đối tượng cán bộ không có trong văn bản.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.3.c",
+      "printedPage": "404",
+      "pdfPage": 198,
+      "pageImages": [
+        "/textbook_pages/p404.webp"
+      ],
+      "verbatimQuote": "Đánh giá, sử dụng, bố trí cán bộ còn nể nang, cục bộ; chưa quan tâm đến việc xây dựng cơ chế, chính sách để trọng dụng người có đức, có tài.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q243",
+    "question": "Hội nghị lần thứ 4 Ban Chấp hành Trung ương Đảng khóa XII đã họp và quyết nghị về vấn đề nào dưới đây?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Xây dựng, chỉnh đốn Đảng; ngăn chặn, đẩy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống, những biểu hiện “tự diễn biến”, “tự chuyển hóa” trong nội bộ."
+      },
+      {
+        "id": "opt_2",
+        "text": "Tăng cường xây dựng, chỉnh đốn Đảng; ngăn chặn, đẩy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống, những biểu hiện “tự diễn biến”, “tự chuyển hóa” trong nội bộ."
+      },
+      {
+        "id": "opt_3",
+        "text": "Chỉnh đốn Đảng và hệ thống chính trị; kiên quyết ngăn chặn, đẩy lùi, xử lý nghiêm cán bộ, đảng viên suy thoái về tư tưởng chính trị, đạo đức, lối sống, biểu hiện “tự diễn biến”, “tự chuyển hóa”."
+      },
+      {
+        "id": "opt_4",
+        "text": "Đẩy mạnh xây dựng, chỉnh đốn Đảng và hệ thống chính trị; kiên quyết ngăn chặn, đẩy lùi, xử lý nghiêm cán bộ, đảng viên suy thoái về tư tưởng chính trị, đạo đức, lối sống, biểu hiện “tự diễn biến”, “tự chuyển hóa”."
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XII"
+    ],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 32
+      }
+    ],
+    "explanation": "Hội nghị Trung ương 4 khóa XII (10/2016) đã ban hành Nghị quyết số 04-NQ/TW ngày 30/10/2016 về “tăng cường xây dựng, chỉnh đốn Đảng; ngăn chặn, đẩy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống, những biểu hiện ‘tự diễn biến’, ‘tự chuyển hóa’ trong nội bộ” (tr. 381). Phương án A thiếu chữ “Tăng cường”, còn C và D dùng cụm từ “hệ thống chính trị; kiên quyết... xử lý nghiêm” thuộc Kết luận Hội nghị Trung ương 4 khóa XIII (10/2021).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "381",
+      "pdfPage": 186,
+      "pageImages": [
+        "/textbook_pages/p381.webp"
+      ],
+      "verbatimQuote": "Hội nghị Trung ương 4 khóa XII ra Nghị quyết số 04-NQ/TW ngày 30/10/2016 về tăng cường xây dựng, chỉnh đốn Đảng; ngăn chặn, đẩy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống, những biểu hiện “tự diễn biến”, “tự chuyển hóa” trong nội bộ.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q244",
+    "question": "Đại hội đại biểu toàn quốc lần thứ IV xác định đường lối xây dựng, phát triển kinh tế, trong đó nổi bật là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Coi phát triển nông nghiệp là mặt trận hàng đầu trên cơ sở phát triển công nghiệp nhẹ và sản xuất hàng tiêu dùng"
+      },
+      {
+        "id": "opt_2",
+        "text": "Kết hợp phát triển nông nghiệp và công nghiệp nhẹ, trên cơ sở phát triển công nghiệp nặng một cách hợp lý"
+      },
+      {
+        "id": "opt_3",
+        "text": "Tập trung vào sản xuất ba chương trình kinh tế lớn: lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu"
+      },
+      {
+        "id": "opt_4",
+        "text": "Ưu tiên phát triển công nghiệp nặng một cách hợp lý trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-IV"
+    ],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 38
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 81
+      }
+    ],
+    "explanation": "Đại hội IV (12/1976) xác định đường lối xây dựng, phát triển kinh tế nổi bật là đẩy mạnh công nghiệp hóa XHCN bằng “ưu tiên phát triển công nghiệp nặng một cách hợp lý trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ”. Phương án A thuộc định hướng của Đại hội V (1982), còn C là ba chương trình kinh tế lớn của Đại hội VI (1986).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.1.b",
+      "printedPage": "245",
+      "pdfPage": 118,
+      "pageImages": [
+        "/textbook_pages/p245.webp"
+      ],
+      "verbatimQuote": "Đại hội xác định đường lối xây dựng, phát triển kinh tế, trong đó nổi bật là: Đẩy mạnh công nghiệp hóa xã hội chủ nghĩa bằng ưu tiên phát triển công nghiệp nặng một cách hợp lý trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ, xây dựng cơ cấu kinh tế công - nông nghiệp...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q245",
+    "question": "Đại hội đại biểu toàn quốc lần thứ V đã khẳng định:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Nước ta đang ở chặng đường đầu tiên của thời kỳ quá độ lên chủ nghĩa xã hội với những khó khăn về kinh tế, chính trị, văn hóa, xã hội"
+      },
+      {
+        "id": "opt_2",
+        "text": "Nước ta đang ở chặng đường đầu tiên của thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước"
+      },
+      {
+        "id": "opt_3",
+        "text": "Nước ta đang ở chặng đường đầu tiên của thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa gắn với kinh tế tri thức"
+      },
+      {
+        "id": "opt_4",
+        "text": "Nước ta đang ở chặng đường đầu tiên của thời kỳ khu vực hóa, quốc tế hóa"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-V"
+    ],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 39
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 86
+      }
+    ],
+    "explanation": "Một điểm mới quan trọng của Đại hội V (1982) là khẳng định nước ta đang ở chặng đường đầu tiên của thời kỳ quá độ lên chủ nghĩa xã hội với nhiều khó khăn về kinh tế, chính trị, văn hóa, xã hội (tr. 252). Các cụm từ “đẩy mạnh công nghiệp hóa, hiện đại hóa” và “kinh tế tri thức” chỉ xuất hiện từ Đại hội VIII (1996) và Đại hội X (2006).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.2.a",
+      "printedPage": "252",
+      "pdfPage": 122,
+      "pageImages": [
+        "/textbook_pages/p252.webp"
+      ],
+      "verbatimQuote": "Khẳng định nước ta đang ở chặng đường đầu tiên của thời kỳ quá độ lên chủ nghĩa xã hội với những khó khăn về kinh tế, chính trị, văn hóa, xã hội; đó là thời kỳ khó khăn, phức tạp, lâu dài, phải trải qua nhiều chặng đường.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q246",
+    "question": "Đại hội V của Đảng xác định nhiệm vụ của chặng đường đầu tiên trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta là gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Giữ ổn định, tiến lên cải thiện một bước đời sống tình cảm của nhân dân. Tiếp tục xây dựng cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội, chủ yếu nhằm thúc đẩy sản xuất nông nghiệp, hàng tiêu dùng và xuất khẩu, đáp ứng nhu cầu của công cuộc phòng thủ đất nước, củng cố quốc phòng, giữ vững an ninh, trật tự xã hội"
+      },
+      {
+        "id": "opt_2",
+        "text": "Giữ ổn định, tiến lên cải thiện một bước đời sống vật chất và tinh thần của nhân dân. Tiếp tục xây dựng cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội, chủ yếu nhằm thúc đẩy sản xuất nông nghiệp, hàng tiêu dùng và xuất khẩu, đáp ứng nhu cầu của công cuộc phòng thủ đất nước, củng cố quốc phòng, giữ vững an ninh, trật tự xã hội"
+      },
+      {
+        "id": "opt_3",
+        "text": "Giữ ổn định, tiến lên cải thiện một bước đời sống vật chất và tinh thần của nhân dân. Tiếp tục xây dựng cơ sở khoa học - kỹ thuật của chủ nghĩa xã hội, chủ yếu nhằm thúc đẩy sản xuất nông nghiệp, hàng tiêu dùng và xuất khẩu, đáp ứng nhu cầu của công cuộc phòng thủ đất nước, củng cố quốc phòng, giữ vững an ninh, trật tự xã hội"
+      },
+      {
+        "id": "opt_4",
+        "text": "Giữ ổn định, tiến lên cải thiện một bước đời sống vật chất và tinh thần của nhân dân. Tiếp tục xây dựng cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội, chủ yếu nhằm thúc đẩy phát triển công nghiệp nặng, đáp ứng nhu cầu của công cuộc phòng thủ đất nước, củng cố quốc phòng, giữ vững an ninh, trật tự xã hội"
+      }
+    ],
+    "correctOptionId": "opt_2",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-V"
+    ],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 40
+      }
+    ],
+    "explanation": "Theo Giáo trình 2021 (tr. 253), nhiệm vụ chặng đường trước mắt do Đại hội V đề ra là giữ ổn định, tiến lên cải thiện một bước đời sống vật chất và tinh thần của nhân dân, tiếp tục xây dựng cơ sở vật chất - kỹ thuật của CNXH chủ yếu nhằm thúc đẩy sản xuất nông nghiệp, hàng tiêu dùng và xuất khẩu. Các phương án nhiễu đánh tráo “vật chất và tinh thần” thành “tình cảm”, “cơ sở vật chất” thành “khoa học”, hoặc đổi mục tiêu sang “công nghiệp nặng”.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.2.a",
+      "printedPage": "253",
+      "pdfPage": 122,
+      "pageImages": [
+        "/textbook_pages/p253.webp"
+      ],
+      "verbatimQuote": "Nhiệm vụ của chặng đường trước mắt là giữ ổn định, tiến lên cải thiện một bước đời sống vật chất và tinh thần của nhân dân. Tiếp tục xây dựng cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội, chủ yếu nhằm thúc đẩy sản xuất nông nghiệp, hàng tiêu dùng và xuất khẩu, đáp ứng nhu cầu của công cuộc phòng thủ đất nước, củng cố quốc phòng, giữ vững an ninh, trật tự xã hội.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q247",
+    "question": "Tại Đại hội VI, Đảng đã cụ thể hóa nội dung công nghiệp hóa trong chặng đường đầu tiên là:",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Chú trọng ba chương trình kinh tế lớn về lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu"
+      },
+      {
+        "id": "opt_2",
+        "text": "Chú trọng đẩy mạnh công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn"
+      },
+      {
+        "id": "opt_3",
+        "text": "Chú trọng đẩy mạnh công nghiệp hóa, hiện đại hóa gắn với phát triển kinh tế tri thức"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chú trọng xây dựng ngành công nghiệp nặng dựa trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VI"
+    ],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 42
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 106
+      }
+    ],
+    "explanation": "Đại hội VI (12/1986) xác định mục tiêu bước đầu tạo ra cơ cấu kinh tế hợp lý, đặc biệt chú trọng thực hiện ba chương trình kinh tế lớn là lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu, coi đó là sự cụ thể hóa nội dung công nghiệp hóa trong chặng đường đầu của thời kỳ quá độ (tr. 262). Các phương án B, C thuộc giai đoạn CNH-HĐH sau Đại hội VIII, còn D là đường lối của Đại hội IV.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.a",
+      "printedPage": "262",
+      "pdfPage": 127,
+      "pageImages": [
+        "/textbook_pages/p262.webp"
+      ],
+      "verbatimQuote": "...trong đó đặc biệt chú trọng ba chương trình kinh tế lớn là lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu, coi đó là sự cụ thể hóa nội dung công nghiệp hóa trong chặng đường đầu của thời kỳ quá độ.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q248",
+    "question": "Điền tiếp cụm từ để hoàn thiện mệnh đề về bối cảnh Đại hội VI (1986): “Đổi mới đã trở thành ...” (Giáo trình Lịch sử ĐCSVN 2021, tr. 260).",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Xu thế của thời đại"
+      },
+      {
+        "id": "opt_2",
+        "text": "Quá trình tất yếu"
+      },
+      {
+        "id": "opt_3",
+        "text": "Xu thế cấp bách"
+      },
+      {
+        "id": "opt_4",
+        "text": "Xu thế tất yếu"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VI"
+    ],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 43
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 108
+      }
+    ],
+    "explanation": "Khi trình bày bối cảnh lịch sử diễn ra Đại hội VI (12/1986), Giáo trình 2021 (tr. 260) nêu rõ xu thế đối thoại đang dần thay thế xu thế đối đầu và khẳng định: “Đổi mới đã trở thành xu thế của thời đại” (cùng với việc ở trong nước “Đổi mới đã trở thành đòi hỏi bức thiết của tình hình đất nước” ở tr. 261). Ba cụm từ còn lại không đúng nguyên văn giáo trình.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.1.a",
+      "printedPage": "260",
+      "pdfPage": 126,
+      "pageImages": [
+        "/textbook_pages/p260.webp"
+      ],
+      "verbatimQuote": "Xu thế đối thoại trên thế giới đang dần thay thế xu thế đối đầu. Đổi mới đã trở thành xu thế của thời đại.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q249",
+    "question": "Chọn phương án chính xác nhất điền vào khoảng trống để hoàn thiện bài học của Đại hội VIII (1996): “Kết hợp chặt chẽ ngay từ đầu đổi mới kinh tế với đổi mới chính trị, ..., đồng thời từng bước ...”.",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Lấy đổi mới kinh tế làm trọng tâm - đổi mới về chính trị"
+      },
+      {
+        "id": "opt_2",
+        "text": "Lấy đổi mới về chính trị làm trọng tâm - đổi mới về kinh tế"
+      },
+      {
+        "id": "opt_3",
+        "text": "Lấy đổi mới kinh tế làm then chốt - đổi mới về chính trị"
+      },
+      {
+        "id": "opt_4",
+        "text": "Chú trọng đổi mới về chính trị - đổi mới về kinh tế"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-VIII"
+    ],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 45
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 122
+      }
+    ],
+    "explanation": "Bài học thứ hai trong 6 bài học chủ yếu qua 10 năm đổi mới được Đại hội VIII (1996) tổng kết là: “kết hợp chặt chẽ ngay từ đầu đổi mới kinh tế với đổi mới chính trị, lấy đổi mới kinh tế làm trọng tâm, đồng thời từng bước đổi mới chính trị” (tr. 286). Các phương án nhiễu đảo ngược trọng tâm sang chính trị hoặc nhầm chữ “trọng tâm” thành “then chốt” (nhiệm vụ then chốt là xây dựng Đảng).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.a",
+      "printedPage": "286",
+      "pdfPage": 139,
+      "pageImages": [
+        "/textbook_pages/p286.webp"
+      ],
+      "verbatimQuote": "Hai là, kết hợp chặt chẽ ngay từ đầu đổi mới kinh tế với đổi mới chính trị, lấy đổi mới kinh tế làm trọng tâm, đồng thời từng bước đổi mới chính trị.",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q250",
+    "question": "Thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XII của Đảng, Bộ Chính trị khóa XII ban hành Chỉ thị số 05-CT/TW (5/2016) về vấn đề gì?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Tăng cường xây dựng, chỉnh đốn Đảng; ngăn chặn, đẩy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống của cán bộ, đảng viên"
+      },
+      {
+        "id": "opt_2",
+        "text": "Tăng cường công tác bảo vệ, chăm sóc và nâng cao sức khỏe nhân dân trong tình hình mới"
+      },
+      {
+        "id": "opt_3",
+        "text": "Cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức, lực lượng vũ trang và người lao động trong doanh nghiệp"
+      },
+      {
+        "id": "opt_4",
+        "text": "Đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh"
+      }
+    ],
+    "correctOptionId": "opt_4",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XII"
+    ],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 49
+      }
+    ],
+    "explanation": "Ngày 15/5/2016, Bộ Chính trị khóa XII ban hành Chỉ thị số 05-CT/TW về “Đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh” (tr. 381). Phương án A là nội dung Nghị quyết Trung ương 4 khóa XII (10/2016), B là Nghị quyết Trung ương 6 khóa XII (10/2017) và C là Nghị quyết Trung ương 7 khóa XII (5/2018).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.d",
+      "printedPage": "381",
+      "pdfPage": 186,
+      "pageImages": [
+        "/textbook_pages/p381.webp"
+      ],
+      "verbatimQuote": "Thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XII của Đảng, Bộ Chính trị ban hành Chỉ thị số 05-CT/TW ngày 15/5/2016 về đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh...",
+      "status": "verified"
+    }
+  },
+  {
+    "id": "Q251",
+    "question": "Đại hội XIII của Đảng xác định phương hướng, mục tiêu xây dựng Quân đội như thế nào?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "“Xây dựng Quân đội nhân dân cách mạng, chính quy, tinh nhuệ, từng bước hiện đại, một số quân chủng, binh chủng, lực lượng tiến thẳng lên hiện đại. Đến năm 2025, cơ bản xây dựng Quân đội tinh, gọn, mạnh, tạo tiền đề vững chắc, phấn đấu năm 2030, xây dựng Quân đội nhân dân cách mạng, chính quy, tinh nhuệ, hiện đại; vững mạnh chính trị, tư tưởng, đạo đức, tổ chức và cán bộ”"
+      },
+      {
+        "id": "opt_2",
+        "text": "“Xây dựng Quân đội nhân dân cách mạng, chính quy, tinh nhuệ, từng bước hiện đại, một số quân chủng, binh chủng, lực lượng tiến thẳng lên hiện đại. Đến năm 2030, cơ bản xây dựng Quân đội tinh, gọn, mạnh, tạo tiền đề vững chắc, phấn đấu năm 2055, xây dựng Quân đội nhân dân cách mạng, chính quy, tinh nhuệ, hiện đại; vững mạnh chính trị, tư tưởng, đạo đức, tổ chức và cán bộ”"
+      },
+      {
+        "id": "opt_3",
+        "text": "“Xây dựng Quân đội nhân dân cách mạng, chính quy, tinh nhuệ, từng bước hiện đại. Đến năm 2025, cơ bản xây dựng Quân đội tinh, gọn, mạnh, tạo tiền đề vững chắc, phấn đấu năm 2035, xây dựng Quân đội nhân dân cách mạng, chính quy, tinh nhuệ, hiện đại; vững mạnh về chính trị, tư tưởng, đạo đức, tổ chức và cán bộ”"
+      },
+      {
+        "id": "opt_4",
+        "text": "“Xây dựng Quân đội nhân dân cách mạng, chính quy, tinh nhuệ, từng bước hiện đại, một số quân chủng, binh chủng, lực lượng tiến thẳng lên hiện đại. Đến năm 2025, cơ bản xây dựng Quân đội tinh, gọn, mạnh, tạo tiền đề vững chắc, phấn đấu năm 2030, xây dựng Quân đội nhân dân cách mạng, chính quy, tinh nhuệ, hiện đại”"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-XIII"
+    ],
+    "examSources": [
+      {
+        "examId": "ct8",
+        "examName": "Giữa kỳ CT8",
+        "originalNumber": 50
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 167
+      }
+    ],
+    "explanation": "Văn kiện Đại hội XIII xác định lộ trình xây dựng Quân đội nhân dân và Công an nhân dân: cách mạng, chính quy, tinh nhuệ, từng bước hiện đại (một số lực lượng tiến thẳng lên hiện đại); đến năm 2025 cơ bản tinh, gọn, mạnh và phấn đấu năm 2030 cách mạng, chính quy, tinh nhuệ, hiện đại, vững mạnh về chính trị, tư tưởng, đạo đức, tổ chức và cán bộ. Các phương án nhiễu sai mốc năm (2035, 2055) hoặc thiếu vế cuối.",
+    "citation": {
+      "chapterSection": "Chương 3, Mục II.2.e",
+      "printedPage": "391",
+      "pdfPage": 191,
+      "pageImages": [
+        "/textbook_pages/p391.webp"
+      ],
+      "verbatimQuote": "...xây dựng Quân đội nhân dân, Công an nhân dân cách mạng, chính quy, tinh nhuệ, từng bước hiện đại, một số quân chủng, binh chủng, lực lượng tiến thẳng lên hiện đại, tạo tiền đề vững chắc phấn đấu năm 2030, xây dựng Quân đội nhân dân, Công an nhân dân cách mạng, chính quy, tinh nhuệ, hiện đại...",
+      "status": "needs_verification",
+      "note": "Giáo trình 2021 tr. 391 nêu mục tiêu đến năm 2030 xây dựng Quân đội nhân dân cách mạng, chính quy, tinh nhuệ, hiện đại; mốc trung gian năm 2025 ('tinh, gọn, mạnh') và vế 'vững mạnh chính trị, tư tưởng, đạo đức, tổ chức và cán bộ' trích đầy đủ theo Văn kiện Đại hội XIII."
+    }
+  },
+  {
+    "id": "Q252",
+    "question": "Tại Đại hội IV của Đảng, ở lĩnh vực kinh tế, Đảng đã đề ra chủ trương trọng tâm nào dưới đây?",
+    "options": [
+      {
+        "id": "opt_1",
+        "text": "Phát triển công nghiệp nặng trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ"
+      },
+      {
+        "id": "opt_2",
+        "text": "Coi phát triển nông nghiệp là mặt trận hàng đầu"
+      },
+      {
+        "id": "opt_3",
+        "text": "Kết hợp phát triển nông nghiệp và công nghiệp nhẹ"
+      },
+      {
+        "id": "opt_4",
+        "text": "Coi trọng phát triển công nghiệp nhẹ"
+      }
+    ],
+    "correctOptionId": "opt_1",
+    "chapter": 3,
+    "chapterTitle": "Chương 3 (1975 - nay)",
+    "congressTags": [
+      "DH-IV"
+    ],
+    "examSources": [
+      {
+        "examId": "kthp-2020-2021",
+        "examName": "KTHP 2020–2021",
+        "originalNumber": 1
+      },
+      {
+        "examId": "bank-238",
+        "examName": "Ngân hàng 238 câu",
+        "originalNumber": 58
+      }
+    ],
+    "explanation": "Trong đường lối kinh tế của Đại hội IV (12/1976), Đảng chủ trương đẩy mạnh công nghiệp hóa XHCN bằng ưu tiên phát triển công nghiệp nặng một cách hợp lý trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ (tr. 245). Còn chủ trương “coi nông nghiệp là mặt trận hàng đầu” được điều chỉnh từ Đại hội V (1982).",
+    "citation": {
+      "chapterSection": "Chương 3, Mục I.1.b",
+      "printedPage": "245",
+      "pdfPage": 118,
+      "pageImages": [
+        "/textbook_pages/p245.webp"
+      ],
+      "verbatimQuote": "Đại hội xác định đường lối xây dựng, phát triển kinh tế, trong đó nổi bật là: Đẩy mạnh công nghiệp hóa xã hội chủ nghĩa bằng ưu tiên phát triển công nghiệp nặng một cách hợp lý trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ, xây dựng cơ cấu kinh tế công - nông nghiệp...",
+      "status": "verified"
+    }
+  }
+]
