@@ -4,17 +4,23 @@ import type {
   CongressTag,
   EssayUserProgress,
   ExamSessionRecord,
+  SavedQuizSession,
+  UiResumeState,
   UserStudyProgress,
 } from './types/schema';
 import { loadAllDatasets, type AppDataset } from './utils/dataLoader';
 import {
   appendExamHistory,
+  deleteSavedQuizSession,
   loadStudyProgress,
   recordQuestionAttempt,
   saveStudyProgress,
+  setActiveQuizSessionKey,
   toggleFlashcardKnown,
   toggleStarredQuestion,
   updateEssayUserProgress,
+  updateUiResumeState,
+  upsertSavedQuizSession,
 } from './utils/storage';
 import { Navbar } from './components/Navbar';
 import { GlobalSearchModal, type AppTab } from './components/GlobalSearchModal';
@@ -27,15 +33,38 @@ import { FlashcardsPage } from './pages/FlashcardsPage';
 import { EssaysPage } from './pages/EssaysPage';
 
 export const App: React.FC = () => {
-  const [activeTab, setActiveTab] = useState<AppTab>('dashboard');
-  const [dataset, setDataset] = useState<AppDataset | null>(null);
   const [progress, setProgress] = useState<UserStudyProgress>(() => loadStudyProgress());
+  const [activeTab, setActiveTabState] = useState<AppTab>(
+    () => progress.uiState?.activeTab ?? 'dashboard'
+  );
+  const [dataset, setDataset] = useState<AppDataset | null>(null);
 
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [isBackupOpen, setIsBackupOpen] = useState(false);
   const [textbookModal, setTextbookModal] = useState<TextbookModalState | null>(null);
   const [quizPreset, setQuizPreset] = useState<QuizPresetLaunch | null>(null);
   const [initialEssayId, setInitialEssayId] = useState<string | null>(null);
+
+  const updateProgress = useCallback(
+    (updater: (prev: UserStudyProgress) => UserStudyProgress) => {
+      setProgress((prev) => {
+        const next = updater(prev);
+        if (next !== prev) {
+          saveStudyProgress(next);
+        }
+        return next;
+      });
+    },
+    []
+  );
+
+  const setActiveTab = useCallback(
+    (tab: AppTab) => {
+      setActiveTabState(tab);
+      updateProgress((prev) => updateUiResumeState(prev, { activeTab: tab }));
+    },
+    [updateProgress]
+  );
 
   // Tải 6 file JSON từ public/data/
   useEffect(() => {
@@ -76,38 +105,75 @@ export const App: React.FC = () => {
   }, []);
 
   const handleToggleTheme = useCallback(() => {
-    setProgress((prev) => ({
+    updateProgress((prev) => ({
       ...prev,
       theme: prev.theme === 'dark' ? 'light' : 'dark',
     }));
-  }, []);
+  }, [updateProgress]);
 
   const handleAnswerAttempt = useCallback(
     (questionId: string, selectedOptionId: string, isCorrect: boolean) => {
-      setProgress((prev) =>
+      updateProgress((prev) =>
         recordQuestionAttempt(prev, questionId, selectedOptionId, isCorrect)
       );
     },
-    []
+    [updateProgress]
   );
 
-  const handleToggleStar = useCallback((questionId: string) => {
-    setProgress((prev) => toggleStarredQuestion(prev, questionId));
-  }, []);
+  const handleToggleStar = useCallback(
+    (questionId: string) => {
+      updateProgress((prev) => toggleStarredQuestion(prev, questionId));
+    },
+    [updateProgress]
+  );
 
-  const handleCompleteExam = useCallback((record: ExamSessionRecord) => {
-    setProgress((prev) => appendExamHistory(prev, record));
-  }, []);
+  const handleCompleteExam = useCallback(
+    (record: ExamSessionRecord) => {
+      updateProgress((prev) => appendExamHistory(prev, record));
+    },
+    [updateProgress]
+  );
 
-  const handleToggleFlashcardKnown = useCallback((id: string) => {
-    setProgress((prev) => toggleFlashcardKnown(prev, id));
-  }, []);
+  const handleSaveQuizSession = useCallback(
+    (session: SavedQuizSession) => {
+      updateProgress((prev) => upsertSavedQuizSession(prev, session, true));
+    },
+    [updateProgress]
+  );
+
+  const handleClearSavedQuizSession = useCallback(
+    (sessionKey: string) => {
+      updateProgress((prev) => deleteSavedQuizSession(prev, sessionKey));
+    },
+    [updateProgress]
+  );
+
+  const handleSetActiveSessionKey = useCallback(
+    (sessionKey: string | null) => {
+      updateProgress((prev) => setActiveQuizSessionKey(prev, sessionKey));
+    },
+    [updateProgress]
+  );
+
+  const handleToggleFlashcardKnown = useCallback(
+    (id: string) => {
+      updateProgress((prev) => toggleFlashcardKnown(prev, id));
+    },
+    [updateProgress]
+  );
 
   const handleUpdateEssayProgress = useCallback(
     (essayId: string, patch: Partial<EssayUserProgress>) => {
-      setProgress((prev) => updateEssayUserProgress(prev, essayId, patch));
+      updateProgress((prev) => updateEssayUserProgress(prev, essayId, patch));
     },
-    []
+    [updateProgress]
+  );
+
+  const handleUpdateUiState = useCallback(
+    (patch: Partial<UiResumeState>) => {
+      updateProgress((prev) => updateUiResumeState(prev, patch));
+    },
+    [updateProgress]
   );
 
   const handleOpenTextbook = useCallback(
@@ -128,9 +194,20 @@ export const App: React.FC = () => {
     []
   );
 
-  const handleLaunchQuizPreset = useCallback((preset: QuizPresetLaunch) => {
-    setQuizPreset(preset);
-    setActiveTab('quiz');
+  const handleLaunchQuizPreset = useCallback(
+    (preset: QuizPresetLaunch) => {
+      setQuizPreset(preset);
+      setActiveTab('quiz');
+    },
+    [setActiveTab]
+  );
+
+  const handleReplaceProgress = useCallback((next: UserStudyProgress) => {
+    saveStudyProgress(next);
+    setProgress(next);
+    if (next.uiState?.activeTab) {
+      setActiveTabState(next.uiState.activeTab);
+    }
   }, []);
 
   return (
@@ -177,6 +254,9 @@ export const App: React.FC = () => {
                 onToggleStar={handleToggleStar}
                 onAnswerAttempt={handleAnswerAttempt}
                 onCompleteExam={handleCompleteExam}
+                onSaveSession={handleSaveQuizSession}
+                onClearSavedSession={handleClearSavedQuizSession}
+                onSetActiveSessionKey={handleSetActiveSessionKey}
                 onOpenTextbook={handleOpenTextbook}
               />
             )}
@@ -196,6 +276,8 @@ export const App: React.FC = () => {
               <FlashcardsPage
                 flashcards={dataset.flashcards}
                 knownIds={progress.flashcardKnownIds}
+                uiState={progress.uiState}
+                onUpdateUiState={handleUpdateUiState}
                 onToggleKnown={handleToggleFlashcardKnown}
                 onOpenTextbook={handleOpenTextbook}
               />
@@ -207,6 +289,8 @@ export const App: React.FC = () => {
                 comparisons={dataset.comparisons}
                 essayProgressMap={progress.essayProgress}
                 initialEssayId={initialEssayId}
+                uiState={progress.uiState}
+                onUpdateUiState={handleUpdateUiState}
                 onClearInitialEssay={() => setInitialEssayId(null)}
                 onUpdateEssayProgress={handleUpdateEssayProgress}
                 onOpenTextbook={handleOpenTextbook}
@@ -250,7 +334,7 @@ export const App: React.FC = () => {
         isOpen={isBackupOpen}
         onClose={() => setIsBackupOpen(false)}
         progress={progress}
-        onReplaceProgress={setProgress}
+        onReplaceProgress={handleReplaceProgress}
       />
 
       <TextbookPageModal

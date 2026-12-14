@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   AlertCircle,
   ArrowLeft,
@@ -13,7 +13,12 @@ import {
   Star,
   XCircle,
 } from 'lucide-react';
-import type { ExamSessionRecord, Question, QuestionOption } from '../types/schema';
+import type {
+  ExamSessionRecord,
+  Question,
+  QuestionOption,
+  SavedQuizSession,
+} from '../types/schema';
 import { OPTION_DISPLAY_LABELS } from '../utils/constants';
 import { fisherYatesShuffle } from '../utils/shuffle';
 import { CitationBox } from './CitationBox';
@@ -21,6 +26,7 @@ import { CitationBox } from './CitationBox';
 export type QuizSessionMode = 'practice' | 'exam';
 
 export interface QuizSessionConfig {
+  sessionKey: string;
   title: string;
   mode: QuizSessionMode;
   historyMode: ExamSessionRecord['mode'];
@@ -36,10 +42,13 @@ interface ShuffledQuestionItem {
 
 interface QuizEngineProps {
   config: QuizSessionConfig;
+  savedSession?: SavedQuizSession | null;
   starredIds: string[];
   onToggleStar: (questionId: string) => void;
   onAnswerAttempt: (questionId: string, selectedOptionId: string, isCorrect: boolean) => void;
   onCompleteExam: (record: ExamSessionRecord) => void;
+  onSaveSession: (session: SavedQuizSession) => void;
+  onClearSavedSession: (sessionKey: string) => void;
   onExit: () => void;
   onOpenTextbook: (payload: {
     chapterSection: string;
@@ -55,52 +64,253 @@ function formatTime(seconds: number): string {
   return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
 }
 
+function buildFreshItems(
+  questions: Question[],
+  shuffleOrder: boolean
+): ShuffledQuestionItem[] {
+  const orderedQuestions = shuffleOrder
+    ? fisherYatesShuffle(questions)
+    : [...questions];
+
+  return orderedQuestions.map((q) => ({
+    question: q,
+    shuffledOptions: fisherYatesShuffle(q.options),
+  }));
+}
+
+function restoreItemsFromSaved(
+  questions: Question[],
+  saved: SavedQuizSession
+): ShuffledQuestionItem[] | null {
+  const qMap = new Map(questions.map((q) => [q.id, q]));
+  const restored: ShuffledQuestionItem[] = [];
+  const seen = new Set<string>();
+
+  for (const qId of saved.questionIds) {
+    const q = qMap.get(qId);
+    if (!q || seen.has(qId)) continue;
+    seen.add(qId);
+
+    const optOrder = saved.optionOrders[qId];
+    let shuffledOptions: QuestionOption[];
+    if (optOrder && optOrder.length === q.options.length) {
+      const optMap = new Map(q.options.map((o) => [o.id, o]));
+      const mapped = optOrder
+        .map((id) => optMap.get(id))
+        .filter((o): o is QuestionOption => Boolean(o));
+      shuffledOptions =
+        mapped.length === q.options.length ? mapped : fisherYatesShuffle(q.options);
+    } else {
+      shuffledOptions = fisherYatesShuffle(q.options);
+    }
+
+    restored.push({ question: q, shuffledOptions });
+  }
+
+  if (restored.length === 0) return null;
+
+  // Với chế độ luyện tập, bổ sung câu mới (nếu có) vào cuối để không sót
+  if (saved.mode === 'practice' && restored.length < questions.length) {
+    const extra = questions.filter((q) => !seen.has(q.id));
+    for (const q of extra) {
+      restored.push({
+        question: q,
+        shuffledOptions: fisherYatesShuffle(q.options),
+      });
+    }
+  }
+
+  return restored;
+}
+
 export const QuizEngine: React.FC<QuizEngineProps> = ({
   config,
+  savedSession,
   starredIds,
   onToggleStar,
   onAnswerAttempt,
   onCompleteExam,
+  onSaveSession,
+  onClearSavedSession,
   onExit,
   onOpenTextbook,
 }) => {
-  const [shuffleQuestionOrder, setShuffleQuestionOrder] = useState(true);
-  const [sessionSeed, setSessionSeed] = useState(0);
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [answers, setAnswers] = useState<Record<string, string>>({});
-  const [flaggedIds, setFlaggedIds] = useState<string[]>([]);
-  const [isSubmitted, setIsSubmitted] = useState(false);
+  const initialSeconds = (config.durationMinutes ?? 45) * 60;
+
+  const [initialBundle] = useState(() => {
+    if (savedSession && savedSession.sessionKey === config.sessionKey) {
+      const restoredItems = restoreItemsFromSaved(config.questions, savedSession);
+      if (restoredItems) {
+        return {
+          items: restoredItems,
+          shuffleQuestionOrder: savedSession.shuffleQuestionOrder,
+          currentIndex: Math.min(savedSession.currentIndex, restoredItems.length - 1),
+          answers: savedSession.answers,
+          flaggedIds: savedSession.flaggedIds,
+          isSubmitted: savedSession.isSubmitted,
+          remainingSeconds: savedSession.remainingSeconds,
+          resumed: Object.keys(savedSession.answers).length > 0 || savedSession.currentIndex > 0,
+        };
+      }
+    }
+    return {
+      items: buildFreshItems(config.questions, true),
+      shuffleQuestionOrder: true,
+      currentIndex: 0,
+      answers: {} as Record<string, string>,
+      flaggedIds: [] as string[],
+      isSubmitted: false,
+      remainingSeconds: initialSeconds,
+      resumed: false,
+    };
+  });
+
+  const [items, setItems] = useState<ShuffledQuestionItem[]>(initialBundle.items);
+  const [shuffleQuestionOrder, setShuffleQuestionOrder] = useState(
+    initialBundle.shuffleQuestionOrder
+  );
+  const [currentIndex, setCurrentIndex] = useState(initialBundle.currentIndex);
+  const [answers, setAnswers] = useState<Record<string, string>>(initialBundle.answers);
+  const [flaggedIds, setFlaggedIds] = useState<string[]>(initialBundle.flaggedIds);
+  const [isSubmitted, setIsSubmitted] = useState(initialBundle.isSubmitted);
   const [showSubmitConfirm, setShowSubmitConfirm] = useState(false);
   const [reviewFilter, setReviewFilter] = useState<'all' | 'wrong' | 'flagged'>('all');
+  const [remainingSeconds, setRemainingSeconds] = useState(initialBundle.remainingSeconds);
 
-  const initialSeconds = (config.durationMinutes ?? 45) * 60;
-  const [remainingSeconds, setRemainingSeconds] = useState(initialSeconds);
+  const buildSnapshot = useCallback(
+    (overrideRemaining?: number): SavedQuizSession => {
+      const optionOrders: Record<string, string[]> = {};
+      for (const it of items) {
+        optionOrders[it.question.id] = it.shuffledOptions.map((o) => o.id);
+      }
+      return {
+        sessionKey: config.sessionKey,
+        title: config.title,
+        mode: config.mode,
+        historyMode: config.historyMode,
+        durationMinutes: config.durationMinutes,
+        allowOriginalOrderToggle: config.allowOriginalOrderToggle,
+        shuffleQuestionOrder,
+        questionIds: items.map((it) => it.question.id),
+        optionOrders,
+        currentIndex,
+        answers,
+        flaggedIds,
+        isSubmitted,
+        remainingSeconds: overrideRemaining ?? remainingSeconds,
+        updatedAt: new Date().toISOString(),
+      };
+    },
+    [
+      items,
+      config.sessionKey,
+      config.title,
+      config.mode,
+      config.historyMode,
+      config.durationMinutes,
+      config.allowOriginalOrderToggle,
+      shuffleQuestionOrder,
+      currentIndex,
+      answers,
+      flaggedIds,
+      isSubmitted,
+      remainingSeconds,
+    ]
+  );
 
-  // Xây dựng bộ câu hỏi đã shuffle:
-  // Tầng 1: Fisher-Yates danh sách câu (mặc định luôn bật; chỉ cho tắt ở chế độ tra cứu)
-  // Tầng 2: Fisher-Yates 4 phương án A/B/C/D cho 100% câu hỏi (BẮT BUỘC không tắt)
-  const items: ShuffledQuestionItem[] = useMemo(() => {
-    const orderedQuestions = shuffleQuestionOrder
-      ? fisherYatesShuffle(config.questions)
-      : [...config.questions];
+  const latestSnapshotRef = useRef<SavedQuizSession>(buildSnapshot());
+  latestSnapshotRef.current = buildSnapshot();
 
-    return orderedQuestions.map((q) => ({
-      question: q,
-      shuffledOptions: fisherYatesShuffle(q.options),
-    }));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [config.questions, shuffleQuestionOrder, sessionSeed]);
-
-  // Reset khi đổi config hoặc seed
+  // Tự động lưu tiến độ phiên làm bài mỗi khi trả lời, chuyển câu, gắn cờ hoặc nộp bài
   useEffect(() => {
-    setCurrentIndex(0);
-    setAnswers({});
-    setFlaggedIds([]);
-    setIsSubmitted(false);
-    setShowSubmitConfirm(false);
-    setReviewFilter('all');
-    setRemainingSeconds((config.durationMinutes ?? 45) * 60);
-  }, [config, sessionSeed]);
+    if (items.length === 0) return;
+    onSaveSession(buildSnapshot());
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [items, shuffleQuestionOrder, currentIndex, answers, flaggedIds, isSubmitted]);
+
+  // Lưu định kỳ bộ đếm giờ thi thử & lưu ngay khi đóng/ẩn tab
+  useEffect(() => {
+    if (config.mode === 'exam' && !isSubmitted && remainingSeconds % 3 === 0) {
+      onSaveSession(latestSnapshotRef.current);
+    }
+  }, [config.mode, isSubmitted, remainingSeconds, onSaveSession]);
+
+  useEffect(() => {
+    const flush = () => {
+      if (items.length > 0) {
+        onSaveSession(latestSnapshotRef.current);
+      }
+    };
+    const onVisibility = () => {
+      if (document.visibilityState === 'hidden') flush();
+    };
+    window.addEventListener('pagehide', flush);
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      window.removeEventListener('pagehide', flush);
+      document.removeEventListener('visibilitychange', onVisibility);
+    };
+  }, [items.length, onSaveSession]);
+
+  const handleRestartSession = useCallback(
+    (nextShuffleOrder = shuffleQuestionOrder) => {
+      const freshItems = buildFreshItems(config.questions, nextShuffleOrder);
+      setShuffleQuestionOrder(nextShuffleOrder);
+      setItems(freshItems);
+      setCurrentIndex(0);
+      setAnswers({});
+      setFlaggedIds([]);
+      setIsSubmitted(false);
+      setShowSubmitConfirm(false);
+      setReviewFilter('all');
+      setRemainingSeconds(initialSeconds);
+
+      const optionOrders: Record<string, string[]> = {};
+      for (const it of freshItems) {
+        optionOrders[it.question.id] = it.shuffledOptions.map((o) => o.id);
+      }
+      onSaveSession({
+        sessionKey: config.sessionKey,
+        title: config.title,
+        mode: config.mode,
+        historyMode: config.historyMode,
+        durationMinutes: config.durationMinutes,
+        allowOriginalOrderToggle: config.allowOriginalOrderToggle,
+        shuffleQuestionOrder: nextShuffleOrder,
+        questionIds: freshItems.map((it) => it.question.id),
+        optionOrders,
+        currentIndex: 0,
+        answers: {},
+        flaggedIds: [],
+        isSubmitted: false,
+        remainingSeconds: initialSeconds,
+        updatedAt: new Date().toISOString(),
+      });
+    },
+    [
+      shuffleQuestionOrder,
+      config,
+      initialSeconds,
+      onSaveSession,
+    ]
+  );
+
+  const handleExitClick = useCallback(() => {
+    if (config.mode === 'exam' && isSubmitted) {
+      onClearSavedSession(config.sessionKey);
+    } else if (items.length > 0) {
+      onSaveSession(latestSnapshotRef.current);
+    }
+    onExit();
+  }, [
+    config.mode,
+    config.sessionKey,
+    isSubmitted,
+    items.length,
+    onClearSavedSession,
+    onSaveSession,
+    onExit,
+  ]);
 
   const handleFinalizeExam = useCallback(() => {
     if (isSubmitted) return;
@@ -297,7 +507,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
         <div className="flex items-center gap-3 min-w-0">
           <button
             type="button"
-            onClick={onExit}
+            onClick={handleExitClick}
             className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 px-2.5 py-1.5 text-xs font-semibold text-stone-700 hover:bg-stone-100 dark:border-stone-700 dark:text-stone-200 dark:hover:bg-stone-800"
           >
             <ArrowLeft className="h-4 w-4" />
@@ -323,6 +533,9 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
                   </span>
                 </>
               )}
+              <span className="hidden md:inline text-stone-400 dark:text-stone-500">
+                • Tự động lưu tiến độ
+              </span>
             </div>
           </div>
         </div>
@@ -331,10 +544,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
           {config.allowOriginalOrderToggle && !isSubmitted && (
             <button
               type="button"
-              onClick={() => {
-                setShuffleQuestionOrder((v) => !v);
-                setSessionSeed((s) => s + 1);
-              }}
+              onClick={() => handleRestartSession(!shuffleQuestionOrder)}
               className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition ${
                 shuffleQuestionOrder
                   ? 'border-crimson-200 bg-crimson-50 text-crimson-700 dark:border-crimson-800 dark:bg-crimson-950/50 dark:text-crimson-300'
@@ -349,7 +559,7 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
 
           <button
             type="button"
-            onClick={() => setSessionSeed((s) => s + 1)}
+            onClick={() => handleRestartSession()}
             className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs font-medium text-stone-700 hover:bg-stone-50 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-200 dark:hover:bg-stone-700"
             title="Làm lượt mới & xáo lại toàn bộ câu và đáp án"
           >

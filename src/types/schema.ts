@@ -278,6 +278,34 @@ export interface EssayUserProgress {
   updatedAt: string;
 }
 
+export type AppTabId = 'dashboard' | 'quiz' | 'congresses' | 'flashcards' | 'essays';
+
+export interface SavedQuizSession {
+  sessionKey: string;
+  title: string;
+  mode: 'practice' | 'exam';
+  historyMode: ExamSessionRecord['mode'];
+  durationMinutes?: number;
+  allowOriginalOrderToggle?: boolean;
+  shuffleQuestionOrder: boolean;
+  questionIds: string[];
+  optionOrders: Record<string, string[]>;
+  currentIndex: number;
+  answers: Record<string, string>;
+  flaggedIds: string[];
+  isSubmitted: boolean;
+  remainingSeconds: number;
+  updatedAt: string;
+}
+
+export interface UiResumeState {
+  activeTab?: AppTabId;
+  essaySubTab?: 'essays' | 'comparisons';
+  selectedEssayId?: string | null;
+  flashcardMode?: 'deck' | 'timeline';
+  flashcardIdx?: number;
+}
+
 export interface UserStudyProgress {
   version: 1;
   updatedAt: string;
@@ -287,4 +315,7 @@ export interface UserStudyProgress {
   examHistory: ExamSessionRecord[];
   essayProgress: Record<string, EssayUserProgress>;
   flashcardKnownIds: string[];
+  activeQuizSessionKey?: string | null;
+  savedQuizSessions?: Record<string, SavedQuizSession>;
+  uiState?: UiResumeState;
 }

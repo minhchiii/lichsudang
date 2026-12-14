@@ -9,7 +9,12 @@ import {
   RotateCw,
   Shuffle,
 } from 'lucide-react';
-import type { ChapterId, FlashcardItem, FlashcardType } from '../types/schema';
+import type {
+  ChapterId,
+  FlashcardItem,
+  FlashcardType,
+  UiResumeState,
+} from '../types/schema';
 import { CHAPTER_META, FLASHCARD_TYPE_LABELS } from '../utils/constants';
 import { fisherYatesShuffle } from '../utils/shuffle';
 import { resolveCitationPageImages } from '../utils/textbookPages';
@@ -17,6 +22,8 @@ import { resolveCitationPageImages } from '../utils/textbookPages';
 interface FlashcardsPageProps {
   flashcards: FlashcardItem[];
   knownIds: string[];
+  uiState?: UiResumeState;
+  onUpdateUiState?: (patch: Partial<UiResumeState>) => void;
   onToggleKnown: (id: string) => void;
   onOpenTextbook: (payload: {
     chapterSection: string;
@@ -29,15 +36,19 @@ interface FlashcardsPageProps {
 export const FlashcardsPage: React.FC<FlashcardsPageProps> = ({
   flashcards,
   knownIds,
+  uiState,
+  onUpdateUiState,
   onToggleKnown,
   onOpenTextbook,
 }) => {
-  const [mode, setMode] = useState<'deck' | 'timeline'>('deck');
+  const [mode, setMode] = useState<'deck' | 'timeline'>(
+    uiState?.flashcardMode === 'timeline' ? 'timeline' : 'deck'
+  );
   const [chapterFilter, setChapterFilter] = useState<'all' | ChapterId>('all');
   const [typeFilter, setTypeFilter] = useState<'all' | FlashcardType>('all');
   const [onlyUnknown, setOnlyUnknown] = useState(false);
   const [shuffleSeed, setShuffleSeed] = useState(0);
-  const [currentIdx, setCurrentIdx] = useState(0);
+  const [currentIdx, setCurrentIdx] = useState(uiState?.flashcardIdx ?? 0);
   const [flipped, setFlipped] = useState(false);
 
   const filtered = useMemo(() => {
@@ -54,10 +65,27 @@ export const FlashcardsPage: React.FC<FlashcardsPageProps> = ({
     return shuffleSeed > 0 ? fisherYatesShuffle(base) : base;
   }, [flashcards, chapterFilter, typeFilter, onlyUnknown, knownIds, mode, shuffleSeed]);
 
+  const isFirstFilterRun = React.useRef(true);
   useEffect(() => {
+    if (isFirstFilterRun.current) {
+      isFirstFilterRun.current = false;
+      if (currentIdx >= filtered.length && filtered.length > 0) {
+        setCurrentIdx(0);
+      }
+      return;
+    }
     setCurrentIdx(0);
     setFlipped(false);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chapterFilter, typeFilter, onlyUnknown, mode, shuffleSeed]);
+
+  useEffect(() => {
+    onUpdateUiState?.({
+      flashcardMode: mode,
+      flashcardIdx: currentIdx,
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mode, currentIdx]);
 
   const activeCard = filtered[currentIdx];
 

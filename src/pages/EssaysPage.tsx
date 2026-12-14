@@ -19,6 +19,7 @@ import type {
   EssayQuestion,
   EssaySourceId,
   EssayUserProgress,
+  UiResumeState,
 } from '../types/schema';
 import { CHAPTER_META, ESSAY_CATEGORY_LABELS } from '../utils/constants';
 import { resolveCitationPageImages } from '../utils/textbookPages';
@@ -29,6 +30,8 @@ interface EssaysPageProps {
   comparisons: ComparisonTable[];
   essayProgressMap: Record<string, EssayUserProgress>;
   initialEssayId?: string | null;
+  uiState?: UiResumeState;
+  onUpdateUiState?: (patch: Partial<UiResumeState>) => void;
   onClearInitialEssay: () => void;
   onUpdateEssayProgress: (essayId: string, patch: Partial<EssayUserProgress>) => void;
   onOpenTextbook: (payload: {
@@ -80,16 +83,22 @@ export const EssaysPage: React.FC<EssaysPageProps> = ({
   comparisons,
   essayProgressMap,
   initialEssayId,
+  uiState,
+  onUpdateUiState,
   onClearInitialEssay,
   onUpdateEssayProgress,
   onOpenTextbook,
 }) => {
-  const [subTab, setSubTab] = useState<'essays' | 'comparisons'>('essays');
+  const [subTab, setSubTab] = useState<'essays' | 'comparisons'>(
+    uiState?.essaySubTab === 'comparisons' ? 'comparisons' : 'essays'
+  );
   const [chapterFilter, setChapterFilter] = useState<'all' | ChapterId>('all');
   const [categoryFilter, setCategoryFilter] = useState<'all' | EssayCategory>('all');
   const [sourceFilter, setSourceFilter] = useState<'all' | EssaySourceId>('all');
   const [searchQuery, setSearchQuery] = useState('');
-  const [selectedEssayId, setSelectedEssayId] = useState<string | null>(null);
+  const [selectedEssayId, setSelectedEssayId] = useState<string | null>(
+    uiState?.selectedEssayId ?? null
+  );
 
   const [showStandardOutline, setShowStandardOutline] = useState(true);
   const [highlightKeywords, setHighlightKeywords] = useState(true);
@@ -134,6 +143,14 @@ export const EssaysPage: React.FC<EssaysPageProps> = ({
     filteredEssays.find((e) => e.id === selectedEssayId) ??
     essays.find((e) => e.id === selectedEssayId) ??
     null;
+
+  useEffect(() => {
+    onUpdateUiState?.({
+      essaySubTab: subTab,
+      selectedEssayId,
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [subTab, selectedEssayId]);
 
   const activeUserProgress: EssayUserProgress = activeEssay
     ? essayProgressMap[activeEssay.id] ?? {

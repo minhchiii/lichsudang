@@ -16,6 +16,7 @@ import type {
   ExamSessionRecord,
   ExamSet,
   Question,
+  SavedQuizSession,
   UserStudyProgress,
 } from '../types/schema';
 import { ALL_CONGRESS_TAGS, CHAPTER_META } from '../utils/constants';
@@ -38,12 +39,46 @@ interface QuizPageProps {
   onToggleStar: (questionId: string) => void;
   onAnswerAttempt: (questionId: string, selectedOptionId: string, isCorrect: boolean) => void;
   onCompleteExam: (record: ExamSessionRecord) => void;
+  onSaveSession: (session: SavedQuizSession) => void;
+  onClearSavedSession: (sessionKey: string) => void;
+  onSetActiveSessionKey: (sessionKey: string | null) => void;
   onOpenTextbook: (payload: {
     chapterSection: string;
     printedPage: string;
     pageImages: string[];
     quote: string;
   }) => void;
+}
+
+function buildConfigFromSaved(
+  saved: SavedQuizSession,
+  allQuestions: Question[]
+): QuizSessionConfig | null {
+  const qMap = new Map(allQuestions.map((q) => [q.id, q]));
+  let sessionQuestions: Question[];
+
+  if (saved.sessionKey === 'bank-all') {
+    sessionQuestions = allQuestions;
+  } else if (saved.sessionKey.startsWith('chapter-')) {
+    const chNum = Number.parseInt(saved.sessionKey.replace('chapter-', ''), 10);
+    sessionQuestions = allQuestions.filter((q) => q.chapter === chNum);
+  } else {
+    sessionQuestions = saved.questionIds
+      .map((id) => qMap.get(id))
+      .filter((q): q is Question => Boolean(q));
+  }
+
+  if (sessionQuestions.length === 0) return null;
+
+  return {
+    sessionKey: saved.sessionKey,
+    title: saved.title,
+    mode: saved.mode,
+    historyMode: saved.historyMode,
+    durationMinutes: saved.durationMinutes,
+    questions: sessionQuestions,
+    allowOriginalOrderToggle: saved.allowOriginalOrderToggle,
+  };
 }
 
 export const QuizPage: React.FC<QuizPageProps> = ({
@@ -55,12 +90,25 @@ export const QuizPage: React.FC<QuizPageProps> = ({
   onToggleStar,
   onAnswerAttempt,
   onCompleteExam,
+  onSaveSession,
+  onClearSavedSession,
+  onSetActiveSessionKey,
   onOpenTextbook,
 }) => {
   const [activeSession, setActiveSession] = useState<QuizSessionConfig | null>(null);
   const [selectedCongressTags, setSelectedCongressTags] = useState<CongressTag[]>([]);
   const [examCount, setExamCount] = useState<40 | 50>(40);
   const [examMinutes, setExamMinutes] = useState<number>(45);
+
+  const savedSessions = progress.savedQuizSessions ?? {};
+
+  const openSession = (config: QuizSessionConfig, resetExisting = false) => {
+    if (resetExisting) {
+      onClearSavedSession(config.sessionKey);
+    }
+    onSetActiveSessionKey(config.sessionKey);
+    setActiveSession(config);
+  };
 
   const wrongQuestions = useMemo(
     () =>
@@ -81,26 +129,54 @@ export const QuizPage: React.FC<QuizPageProps> = ({
     [questions]
   );
 
-  const startExamSimulator = (count: 40 | 50, minutes: number) => {
+  const startExamSimulator = (count: 40 | 50, minutes: number, resetExisting = true) => {
+    const sessionKey = `exam-sim-${count}-${minutes}`;
+    const existing = savedSessions[sessionKey];
+    if (!resetExisting && existing && !existing.isSubmitted) {
+      const cfg = buildConfigFromSaved(existing, questions);
+      if (cfg) {
+        openSession(cfg, false);
+        return;
+      }
+    }
     const picked = fisherYatesShuffle(questions).slice(0, Math.min(count, questions.length));
-    setActiveSession({
-      title: `Phòng thi thử KMA (${picked.length} câu - ${minutes} phút)`,
-      mode: 'exam',
-      historyMode: 'thi-thu-kma',
-      durationMinutes: minutes,
-      questions: picked,
-      allowOriginalOrderToggle: false,
-    });
+    openSession(
+      {
+        sessionKey,
+        title: `Phòng thi thử KMA (${picked.length} câu - ${minutes} phút)`,
+        mode: 'exam',
+        historyMode: 'thi-thu-kma',
+        durationMinutes: minutes,
+        questions: picked,
+        allowOriginalOrderToggle: false,
+      },
+      true
+    );
   };
+
+  // Khôi phục phiên đang làm dở nếu người dùng F5 / mở lại web
+  useEffect(() => {
+    if (activeSession || presetLaunch || questions.length === 0) return;
+    const activeKey = progress.activeQuizSessionKey;
+    if (!activeKey) return;
+    const saved = savedSessions[activeKey];
+    if (!saved) return;
+    const cfg = buildConfigFromSaved(saved, questions);
+    if (cfg) {
+      setActiveSession(cfg);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [questions.length, progress.activeQuizSessionKey]);
 
   // Xử lý khi nhảy thẳng từ Dashboard / Congresses / GlobalSearch
   useEffect(() => {
     if (!presetLaunch || questions.length === 0) return;
 
     if (presetLaunch.type === 'exam-sim-40') {
-      startExamSimulator(40, 45);
+      startExamSimulator(40, 45, true);
     } else if (presetLaunch.type === 'congress-all') {
-      setActiveSession({
+      openSession({
+        sessionKey: 'congress-all',
         title: 'Chuyên đề 13 kỳ Đại hội Đảng (~70% trọng tâm thi)',
         mode: 'practice',
         historyMode: 'chuyen-de-dai-hoi',
@@ -110,7 +186,8 @@ export const QuizPage: React.FC<QuizPageProps> = ({
     } else if (presetLaunch.type === 'congress-single' && presetLaunch.congressTag) {
       const tag = presetLaunch.congressTag;
       const filtered = questions.filter((q) => q.congressTags.includes(tag));
-      setActiveSession({
+      openSession({
+        sessionKey: `congress-${tag}`,
         title: `Luyện trắc nghiệm chuyên đề ${tag}`,
         mode: 'practice',
         historyMode: 'chuyen-de-dai-hoi',
@@ -124,7 +201,8 @@ export const QuizPage: React.FC<QuizPageProps> = ({
         const list = found.questionIds
           .map((id) => qMap.get(id))
           .filter((q): q is Question => Boolean(q));
-        setActiveSession({
+        openSession({
+          sessionKey: `examset-${found.id}-practice`,
           title: found.title,
           mode: 'practice',
           historyMode: 'de-goc',
@@ -133,23 +211,31 @@ export const QuizPage: React.FC<QuizPageProps> = ({
         });
       }
     } else if (presetLaunch.type === 'wrong') {
-      setActiveSession({
-        title: 'Ôn lại các câu từng làm sai',
-        mode: 'practice',
-        historyMode: 'chuong',
-        questions: wrongQuestions,
-        allowOriginalOrderToggle: false,
-      });
+      openSession(
+        {
+          sessionKey: 'wrong-questions',
+          title: 'Ôn lại các câu từng làm sai',
+          mode: 'practice',
+          historyMode: 'chuong',
+          questions: wrongQuestions,
+          allowOriginalOrderToggle: false,
+        },
+        true
+      );
     } else if (presetLaunch.type === 'question-id' && presetLaunch.questionId) {
       const target = questions.find((q) => q.id === presetLaunch.questionId);
       if (target) {
-        setActiveSession({
-          title: `Tra cứu câu ${target.id}`,
-          mode: 'practice',
-          historyMode: 'chuong',
-          questions: [target],
-          allowOriginalOrderToggle: false,
-        });
+        openSession(
+          {
+            sessionKey: `lookup-${target.id}`,
+            title: `Tra cứu câu ${target.id}`,
+            mode: 'practice',
+            historyMode: 'chuong',
+            questions: [target],
+            allowOriginalOrderToggle: false,
+          },
+          true
+        );
       }
     }
     onClearPreset();
@@ -157,14 +243,22 @@ export const QuizPage: React.FC<QuizPageProps> = ({
   }, [presetLaunch, questions]);
 
   if (activeSession) {
+    const savedForActive = savedSessions[activeSession.sessionKey] ?? null;
     return (
       <QuizEngine
+        key={activeSession.sessionKey}
         config={activeSession}
+        savedSession={savedForActive}
         starredIds={progress.starredQuestionIds}
         onToggleStar={onToggleStar}
         onAnswerAttempt={onAnswerAttempt}
         onCompleteExam={onCompleteExam}
-        onExit={() => setActiveSession(null)}
+        onSaveSession={onSaveSession}
+        onClearSavedSession={onClearSavedSession}
+        onExit={() => {
+          onSetActiveSessionKey(null);
+          setActiveSession(null);
+        }}
         onOpenTextbook={onOpenTextbook}
       />
     );
@@ -252,57 +346,103 @@ export const QuizPage: React.FC<QuizPageProps> = ({
               </div>
             </div>
 
-            <button
-              type="button"
-              disabled={questions.length === 0}
-              onClick={() => startExamSimulator(examCount, examMinutes)}
-              className="flex w-full items-center justify-center gap-2 rounded-xl bg-amber-400 px-4 py-2.5 text-sm font-bold text-stone-950 shadow transition hover:bg-amber-300 disabled:opacity-50"
-            >
-              <Play className="h-4 w-4 fill-current" />
-              Bắt đầu thi thử ngay
-            </button>
+            {(() => {
+              const simKey = `exam-sim-${examCount}-${examMinutes}`;
+              const simSaved = savedSessions[simKey];
+              const hasPendingSim =
+                simSaved && !simSaved.isSubmitted && Object.keys(simSaved.answers).length > 0;
+              return (
+                <div className="space-y-2">
+                  {hasPendingSim && (
+                    <button
+                      type="button"
+                      onClick={() => startExamSimulator(examCount, examMinutes, false)}
+                      className="flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-400 px-4 py-2 text-xs sm:text-sm font-bold text-stone-950 shadow transition hover:bg-emerald-300"
+                    >
+                      <Play className="h-4 w-4 fill-current" />
+                      Tiếp tục đề đang thi ({Object.keys(simSaved.answers).length}/
+                      {simSaved.questionIds.length} câu)
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    disabled={questions.length === 0}
+                    onClick={() => startExamSimulator(examCount, examMinutes, true)}
+                    className="flex w-full items-center justify-center gap-2 rounded-xl bg-amber-400 px-4 py-2.5 text-sm font-bold text-stone-950 shadow transition hover:bg-amber-300 disabled:opacity-50"
+                  >
+                    <Play className="h-4 w-4 fill-current" />
+                    {hasPendingSim ? 'Tạo đề thi thử mới' : 'Bắt đầu thi thử ngay'}
+                  </button>
+                </div>
+              );
+            })()}
           </div>
         </div>
       </section>
 
       {/* Ôn câu sai & Câu đánh dấu sao */}
       <section className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        <button
-          type="button"
-          disabled={questions.length === 0}
-          onClick={() =>
-            setActiveSession({
-              title: `Luyện toàn bộ ngân hàng (${questions.length} câu)`,
-              mode: 'practice',
-              historyMode: 'chuong',
-              questions,
-              allowOriginalOrderToggle: false,
-            })
-          }
-          className="flex items-center justify-between rounded-2xl border border-stone-200 bg-white p-4 text-left shadow-sm transition hover:border-crimson-300 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-crimson-700 disabled:opacity-50"
-        >
-          <div>
-            <div className="text-sm font-bold text-stone-900 dark:text-stone-100">
-              Tất cả ngân hàng câu hỏi
+        {(() => {
+          const allSaved = savedSessions['bank-all'];
+          const allAnswered = allSaved ? Object.keys(allSaved.answers).length : 0;
+          return (
+            <div className="flex items-center justify-between gap-2 rounded-2xl border border-stone-200 bg-white p-4 shadow-sm transition hover:border-crimson-300 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-crimson-700">
+              <button
+                type="button"
+                disabled={questions.length === 0}
+                onClick={() =>
+                  openSession({
+                    sessionKey: 'bank-all',
+                    title: `Luyện toàn bộ ngân hàng (${questions.length} câu)`,
+                    mode: 'practice',
+                    historyMode: 'chuong',
+                    questions,
+                    allowOriginalOrderToggle: false,
+                  })
+                }
+                className="flex flex-1 items-center justify-between text-left disabled:opacity-50"
+              >
+                <div>
+                  <div className="text-sm font-bold text-stone-900 dark:text-stone-100">
+                    Tất cả ngân hàng câu hỏi
+                  </div>
+                  <div className="mt-0.5 text-xs text-stone-500 dark:text-stone-400">
+                    {allAnswered > 0
+                      ? `Đang làm dở ${allAnswered}/${questions.length} câu • Bấm để tiếp tục`
+                      : `${questions.length} câu đã chuẩn hóa & trích dẫn`}
+                  </div>
+                </div>
+                <BookOpen className="h-6 w-6 shrink-0 text-crimson-600 dark:text-crimson-400" />
+              </button>
+              {allAnswered > 0 && (
+                <button
+                  type="button"
+                  onClick={() => onClearSavedSession('bank-all')}
+                  title="Xóa tiến độ phiên này để làm lại từ đầu"
+                  className="rounded-lg border border-stone-200 p-1.5 text-stone-500 hover:bg-stone-100 dark:border-stone-700 dark:text-stone-400 dark:hover:bg-stone-800"
+                >
+                  <RotateCcw className="h-3.5 w-3.5" />
+                </button>
+              )}
             </div>
-            <div className="mt-0.5 text-xs text-stone-500 dark:text-stone-400">
-              {questions.length} câu đã chuẩn hóa & trích dẫn
-            </div>
-          </div>
-          <BookOpen className="h-6 w-6 text-crimson-600 dark:text-crimson-400" />
-        </button>
+          );
+        })()}
 
         <button
           type="button"
           disabled={wrongQuestions.length === 0}
           onClick={() =>
-            setActiveSession({
-              title: `Làm lại câu sai (${wrongQuestions.length} câu)`,
-              mode: 'practice',
-              historyMode: 'chuong',
-              questions: wrongQuestions,
-              allowOriginalOrderToggle: false,
-            })
+            openSession(
+              {
+                sessionKey: 'wrong-questions',
+                title: `Làm lại câu sai (${wrongQuestions.length} câu)`,
+                mode: 'practice',
+                historyMode: 'chuong',
+                questions: wrongQuestions,
+                allowOriginalOrderToggle: false,
+              },
+              true
+            )
           }
           className="flex items-center justify-between rounded-2xl border border-stone-200 bg-white p-4 text-left shadow-sm transition hover:border-red-300 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-red-700 disabled:opacity-50"
         >
@@ -321,13 +461,17 @@ export const QuizPage: React.FC<QuizPageProps> = ({
           type="button"
           disabled={starredQuestions.length === 0}
           onClick={() =>
-            setActiveSession({
-              title: `Câu đã đánh dấu sao (${starredQuestions.length} câu)`,
-              mode: 'practice',
-              historyMode: 'chuong',
-              questions: starredQuestions,
-              allowOriginalOrderToggle: false,
-            })
+            openSession(
+              {
+                sessionKey: 'starred-questions',
+                title: `Câu đã đánh dấu sao (${starredQuestions.length} câu)`,
+                mode: 'practice',
+                historyMode: 'chuong',
+                questions: starredQuestions,
+                allowOriginalOrderToggle: false,
+              },
+              true
+            )
           }
           className="flex items-center justify-between rounded-2xl border border-stone-200 bg-white p-4 text-left shadow-sm transition hover:border-amber-300 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-amber-700 disabled:opacity-50"
         >
@@ -353,6 +497,9 @@ export const QuizPage: React.FC<QuizPageProps> = ({
             const meta = CHAPTER_META[chId];
             const chQuestions = questions.filter((q) => q.chapter === chId);
             const doneCount = chQuestions.filter((q) => progress.questionStats[q.id]).length;
+            const chKey = `chapter-${chId}`;
+            const chSaved = savedSessions[chKey];
+            const chSessionAnswered = chSaved ? Object.keys(chSaved.answers).length : 0;
 
             return (
               <div
@@ -377,22 +524,37 @@ export const QuizPage: React.FC<QuizPageProps> = ({
                     <span>{chQuestions.length} câu</span>
                     <span>Đã làm {doneCount}/{chQuestions.length}</span>
                   </div>
-                  <button
-                    type="button"
-                    disabled={chQuestions.length === 0}
-                    onClick={() =>
-                      setActiveSession({
-                        title: `Luyện ${meta.title}`,
-                        mode: 'practice',
-                        historyMode: 'chuong',
-                        questions: chQuestions,
-                        allowOriginalOrderToggle: false,
-                      })
-                    }
-                    className="w-full rounded-xl bg-crimson-50 py-2 text-xs font-bold text-crimson-800 transition hover:bg-crimson-700 hover:text-white disabled:opacity-40 dark:bg-crimson-950/60 dark:text-crimson-200 dark:hover:bg-crimson-700"
-                  >
-                    Luyện chương này
-                  </button>
+                  <div className="flex gap-1.5">
+                    <button
+                      type="button"
+                      disabled={chQuestions.length === 0}
+                      onClick={() =>
+                        openSession({
+                          sessionKey: chKey,
+                          title: `Luyện ${meta.title}`,
+                          mode: 'practice',
+                          historyMode: 'chuong',
+                          questions: chQuestions,
+                          allowOriginalOrderToggle: false,
+                        })
+                      }
+                      className="flex-1 rounded-xl bg-crimson-50 py-2 text-xs font-bold text-crimson-800 transition hover:bg-crimson-700 hover:text-white disabled:opacity-40 dark:bg-crimson-950/60 dark:text-crimson-200 dark:hover:bg-crimson-700"
+                    >
+                      {chSessionAnswered > 0
+                        ? `Tiếp tục (${chSessionAnswered}/${chQuestions.length})`
+                        : 'Luyện chương này'}
+                    </button>
+                    {chSessionAnswered > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => onClearSavedSession(chKey)}
+                        title="Làm mới lại từ câu 1"
+                        className="rounded-xl border border-stone-200 px-2.5 py-2 text-xs text-stone-500 hover:bg-stone-100 dark:border-stone-700 dark:text-stone-400 dark:hover:bg-stone-800"
+                      >
+                        <RotateCcw className="h-3.5 w-3.5" />
+                      </button>
+                    )}
+                  </div>
                 </div>
               </div>
             );
@@ -426,8 +588,13 @@ export const QuizPage: React.FC<QuizPageProps> = ({
             <button
               type="button"
               disabled={selectedCongressQuestions.length === 0}
-              onClick={() =>
-                setActiveSession({
+              onClick={() => {
+                const cKey =
+                  selectedCongressTags.length === 0
+                    ? 'congress-all'
+                    : `congress-${[...selectedCongressTags].sort().join('_')}`;
+                openSession({
+                  sessionKey: cKey,
                   title:
                     selectedCongressTags.length === 0
                       ? `Chuyên đề Đại hội (Tất cả ${selectedCongressQuestions.length} câu)`
@@ -436,8 +603,8 @@ export const QuizPage: React.FC<QuizPageProps> = ({
                   historyMode: 'chuyen-de-dai-hoi',
                   questions: selectedCongressQuestions,
                   allowOriginalOrderToggle: false,
-                })
-              }
+                });
+              }}
               className="inline-flex items-center gap-1.5 rounded-xl bg-amber-500 px-4 py-2 text-xs sm:text-sm font-bold text-stone-950 shadow-sm hover:bg-amber-400 disabled:opacity-40"
             >
               <Play className="h-3.5 w-3.5 fill-current" />
@@ -486,6 +653,11 @@ export const QuizPage: React.FC<QuizPageProps> = ({
               const setQuestions = set.questionIds
                 .map((id) => qMap.get(id))
                 .filter((q): q is Question => Boolean(q));
+              const practiceKey = `examset-${set.id}-practice`;
+              const practiceSaved = savedSessions[practiceKey];
+              const practiceDone = practiceSaved
+                ? Object.keys(practiceSaved.answers).length
+                : 0;
 
               return (
                 <div
@@ -521,7 +693,8 @@ export const QuizPage: React.FC<QuizPageProps> = ({
                         type="button"
                         disabled={setQuestions.length === 0}
                         onClick={() =>
-                          setActiveSession({
+                          openSession({
+                            sessionKey: practiceKey,
                             title: `${set.shortName} (Luyện tập)`,
                             mode: 'practice',
                             historyMode: 'de-goc',
@@ -531,20 +704,26 @@ export const QuizPage: React.FC<QuizPageProps> = ({
                         }
                         className="rounded-lg border border-crimson-300 px-3 py-1.5 text-xs font-semibold text-crimson-700 hover:bg-crimson-50 disabled:opacity-40 dark:border-crimson-800 dark:text-crimson-300 dark:hover:bg-crimson-950/60"
                       >
-                        Luyện tập
+                        {practiceDone > 0
+                          ? `Tiếp tục (${practiceDone}/${setQuestions.length})`
+                          : 'Luyện tập'}
                       </button>
                       <button
                         type="button"
                         disabled={setQuestions.length === 0}
                         onClick={() =>
-                          setActiveSession({
-                            title: `${set.shortName} (Thi bấm giờ)`,
-                            mode: 'exam',
-                            historyMode: 'de-goc',
-                            durationMinutes: set.durationMinutes,
-                            questions: setQuestions,
-                            allowOriginalOrderToggle: false,
-                          })
+                          openSession(
+                            {
+                              sessionKey: `examset-${set.id}-exam`,
+                              title: `${set.shortName} (Thi bấm giờ)`,
+                              mode: 'exam',
+                              historyMode: 'de-goc',
+                              durationMinutes: set.durationMinutes,
+                              questions: setQuestions,
+                              allowOriginalOrderToggle: false,
+                            },
+                            true
+                          )
                         }
                         className="rounded-lg bg-crimson-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-crimson-800 disabled:opacity-40"
                       >
